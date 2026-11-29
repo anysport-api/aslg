@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
@@ -3419,7 +3419,7 @@
         "match_id": "as_6d9fb02ee3b14728a3914f4e9e699c52",
         "date": "2026-11-29",
         "time": "01:30",
-        "status": "01:30",
+        "status": "FT",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -3431,13 +3431,16 @@
           "name": "圣路易斯城",
           "team_id": "ast_5106ec3699054bceb41e7b1264b34fab"
         },
-        "venue": ""
+        "ht_score": "3-0",
+        "reg_score": "4-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_b9dd4fd8ba374926bcbdeb3f81f4897d",
         "date": "2026-11-29",
-        "time": "03:30",
-        "status": "03:30",
+        "time": "03:45",
+        "status": "Pen.",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -3449,13 +3452,18 @@
           "name": "达拉斯",
           "team_id": "ast_ad5d8ff7cb534e98b6164136f4461a86"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "2-2",
+        "et_score": "0-0",
+        "penalty_score": "3-5",
+        "venue": "",
+        "status_label": "点球决胜"
       },
       {
         "match_id": "as_47cffd108cad41a98d90c64483ee7972",
         "date": "2026-11-28",
         "time": "17:30",
-        "status": "17:30",
+        "status": "FT",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -3467,7 +3475,10 @@
           "name": "芝加哥火焰",
           "team_id": "ast_da8d994a1d814ed18403bec6fdf4e472"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_29b0aac5e9054bbc91e49748b6a10600",
@@ -3494,7 +3505,7 @@
         "match_id": "as_fab20f042f1448e7a7d79b931366bdd2",
         "date": "2026-11-28",
         "time": "19:30",
-        "status": "19:30",
+        "status": "FT",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -3506,13 +3517,16 @@
           "name": "圣荷西地震",
           "team_id": "ast_f05490b0cc8348cdb99adf2d954972e6"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "3-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_53358b9107a347b4bf7cf4355b5b08e1",
         "date": "2026-11-28",
         "time": "21:30",
-        "status": "21:30",
+        "status": "FT",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -3524,7 +3538,10 @@
           "name": "新英格兰革命",
           "team_id": "ast_c83cf9fa7bd646a6976a29b2bad70c29"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_a03a82a50c1b4da3a8f51665e37b0f13",
@@ -3551,7 +3568,7 @@
         "match_id": "as_db972aedac884a278d1d0698957efc5a",
         "date": "2026-11-28",
         "time": "23:30",
-        "status": "23:30",
+        "status": "FT",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -3563,7 +3580,10 @@
           "name": "纳什维尔SC",
           "team_id": "ast_b32e050c02f040edad573378fe9f5fdb"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_bee07629de2648e3b58074a1c5bc9d04",
@@ -14513,8 +14533,8 @@
       {
         "match_id": "as_b9dd4fd8ba374926bcbdeb3f81f4897d",
         "date": "2026-11-29",
-        "time": "03:30",
-        "status": "03:30",
+        "time": "03:45",
+        "status": "Pen.",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -14526,13 +14546,18 @@
           "name": "达拉斯",
           "team_id": "ast_ad5d8ff7cb534e98b6164136f4461a86"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "2-2",
+        "et_score": "0-0",
+        "penalty_score": "3-5",
+        "venue": "",
+        "status_label": "点球决胜"
       },
       {
         "match_id": "as_6d9fb02ee3b14728a3914f4e9e699c52",
         "date": "2026-11-29",
         "time": "01:30",
-        "status": "01:30",
+        "status": "FT",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -14544,121 +14569,10 @@
           "name": "圣路易斯城",
           "team_id": "ast_5106ec3699054bceb41e7b1264b34fab"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_db972aedac884a278d1d0698957efc5a",
-        "date": "2026-11-28",
-        "time": "23:30",
-        "status": "23:30",
-        "league": "美国职业大联盟",
-        "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
-        "season": "2026",
-        "home": {
-          "name": "辛辛那提",
-          "team_id": "ast_9bda9ef9085844ee9b0731df54ab3b39"
-        },
-        "away": {
-          "name": "纳什维尔SC",
-          "team_id": "ast_b32e050c02f040edad573378fe9f5fdb"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_a03a82a50c1b4da3a8f51665e37b0f13",
-        "date": "2026-11-28",
-        "time": "03:00",
-        "status": "FT",
-        "league": "美国职业大联盟",
-        "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
-        "season": "2026",
-        "home": {
-          "name": "皇家盐湖城",
-          "team_id": "ast_48c0a7761d5a4b78b599fe9c5058cf1a"
-        },
-        "away": {
-          "name": "温哥华白帽",
-          "team_id": "ast_cd585f35a35642589bc42a956d1d6c97"
-        },
-        "ht_score": "0-0",
-        "reg_score": "0-1",
+        "ht_score": "3-0",
+        "reg_score": "4-1",
         "venue": "",
         "status_label": "完场"
-      },
-      {
-        "match_id": "as_53358b9107a347b4bf7cf4355b5b08e1",
-        "date": "2026-11-28",
-        "time": "21:30",
-        "status": "21:30",
-        "league": "美国职业大联盟",
-        "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
-        "season": "2026",
-        "home": {
-          "name": "费城乌克兰人",
-          "team_id": "ast_447825428e7c483092149f4315578ce8"
-        },
-        "away": {
-          "name": "新英格兰革命",
-          "team_id": "ast_c83cf9fa7bd646a6976a29b2bad70c29"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_fab20f042f1448e7a7d79b931366bdd2",
-        "date": "2026-11-28",
-        "time": "19:30",
-        "status": "19:30",
-        "league": "美国职业大联盟",
-        "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
-        "season": "2026",
-        "home": {
-          "name": "休斯顿迪纳摩",
-          "team_id": "ast_a0e6679529c048979420d181698cdadf"
-        },
-        "away": {
-          "name": "圣荷西地震",
-          "team_id": "ast_f05490b0cc8348cdb99adf2d954972e6"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_29b0aac5e9054bbc91e49748b6a10600",
-        "date": "2026-11-28",
-        "time": "01:00",
-        "status": "FT",
-        "league": "美国职业大联盟",
-        "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
-        "season": "2026",
-        "home": {
-          "name": "哥伦布机员",
-          "team_id": "ast_79f96dc2ebbc46af944b10133e10ecc3"
-        },
-        "away": {
-          "name": "国际迈阿密",
-          "team_id": "ast_196a75fba261400fb23d00f3b6a28e52"
-        },
-        "ht_score": "0-0",
-        "reg_score": "1-0",
-        "venue": "",
-        "status_label": "完场"
-      },
-      {
-        "match_id": "as_47cffd108cad41a98d90c64483ee7972",
-        "date": "2026-11-28",
-        "time": "17:30",
-        "status": "17:30",
-        "league": "美国职业大联盟",
-        "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
-        "season": "2026",
-        "home": {
-          "name": "夏洛特",
-          "team_id": "ast_cca785f94a9b49e9a93951deece4e3f7"
-        },
-        "away": {
-          "name": "芝加哥火焰",
-          "team_id": "ast_da8d994a1d814ed18403bec6fdf4e472"
-        },
-        "venue": ""
       }
     ]
   },
@@ -17750,13 +17664,13 @@
     }
   },
   "stats": {
-    "matches_completed": 523,
-    "total_goals": 1695,
+    "matches_completed": 529,
+    "total_goals": 1714,
     "avg_goals_per_match": 3.24,
-    "home_wins": 241,
-    "draws": 130,
+    "home_wins": 246,
+    "draws": 131,
     "away_wins": 152,
-    "home_win_pct": 46.1,
+    "home_win_pct": 46.5,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -18573,7 +18487,7 @@
     "teams_all_time": 30,
     "standings_rows_current": 30,
     "matches_current_season": 529,
-    "upcoming_matches": 8
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

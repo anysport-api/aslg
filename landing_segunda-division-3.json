@@ -684,7 +684,7 @@
         "match_id": "as_ce6abdc7084f48939441d55a24226924",
         "date": "2026-11-28",
         "time": "22:00",
-        "status": "22:00",
+        "status": "FT",
         "league": "委内瑞拉乙级联赛",
         "league_id": "asl_e5e650d02d534c0fb607bc168472ea99",
         "season": "2026",
@@ -696,7 +696,10 @@
           "name": "巴尔基西梅托",
           "team_id": "ast_1581060c5f2247988c92fb690d9a2443"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_aa07dcf97b6a4cd4ad03ed3c894d9ca2",
@@ -6372,24 +6375,6 @@
         "ht_score": "-",
         "venue": "",
         "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_ce6abdc7084f48939441d55a24226924",
-        "date": "2026-11-28",
-        "time": "22:00",
-        "status": "22:00",
-        "league": "委内瑞拉乙级联赛",
-        "league_id": "asl_e5e650d02d534c0fb607bc168472ea99",
-        "season": "2026",
-        "home": {
-          "name": "拉拉",
-          "team_id": "ast_09c51ff0526844f783fa96304f32628d"
-        },
-        "away": {
-          "name": "巴尔基西梅托",
-          "team_id": "ast_1581060c5f2247988c92fb690d9a2443"
-        },
-        "venue": ""
       }
     ]
   },
@@ -9843,13 +9828,13 @@
     }
   },
   "stats": {
-    "matches_completed": 269,
-    "total_goals": 726,
-    "avg_goals_per_match": 2.7,
-    "home_wins": 122,
+    "matches_completed": 270,
+    "total_goals": 727,
+    "avg_goals_per_match": 2.69,
+    "home_wins": 123,
     "draws": 66,
     "away_wins": 81,
-    "home_win_pct": 45.4,
+    "home_win_pct": 45.6,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -10447,7 +10432,7 @@
     "teams_all_time": 59,
     "standings_rows_current": 17,
     "matches_current_season": 271,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

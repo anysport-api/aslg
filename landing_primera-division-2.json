@@ -3525,7 +3525,7 @@
         "match_id": "as_d8be220b4814414381163afbcbd40bb2",
         "date": "2026-11-29",
         "time": "01:00",
-        "status": "01:00",
+        "status": "FT",
         "league": "阿根廷甲级联赛",
         "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
         "season": "2026",
@@ -3537,7 +3537,10 @@
           "name": "河床",
           "team_id": "ast_a21ae05042084a41849a463746b31db6"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_65e763db3b544ac4a5c699d79e8574c8",
@@ -3579,7 +3582,7 @@
         "match_id": "as_9b276df93b574059bc710ec986a32b7a",
         "date": "2026-11-28",
         "time": "23:00",
-        "status": "23:00",
+        "status": "Pen.",
         "league": "阿根廷甲级联赛",
         "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
         "season": "2026",
@@ -3591,7 +3594,12 @@
           "name": "独立队",
           "team_id": "ast_575b9943afbd4a4d9e3d6f2301b4871f"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-0",
+        "et_score": "1-1",
+        "penalty_score": "1-3",
+        "venue": "",
+        "status_label": "点球决胜"
       },
       {
         "match_id": "as_fc39624ca09643919049a7567f1a0aed",
@@ -14201,7 +14209,7 @@
         "match_id": "as_d8be220b4814414381163afbcbd40bb2",
         "date": "2026-11-29",
         "time": "01:00",
-        "status": "01:00",
+        "status": "FT",
         "league": "阿根廷甲级联赛",
         "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
         "season": "2026",
@@ -14213,25 +14221,10 @@
           "name": "河床",
           "team_id": "ast_a21ae05042084a41849a463746b31db6"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_9b276df93b574059bc710ec986a32b7a",
-        "date": "2026-11-28",
-        "time": "23:00",
-        "status": "23:00",
-        "league": "阿根廷甲级联赛",
-        "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
-        "season": "2026",
-        "home": {
-          "name": "维莱斯-萨斯菲尔德",
-          "team_id": "ast_d514ac53f5fa4e7ca981f117051f7783"
-        },
-        "away": {
-          "name": "独立队",
-          "team_id": "ast_575b9943afbd4a4d9e3d6f2301b4871f"
-        },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -21848,13 +21841,13 @@
     }
   },
   "stats": {
-    "matches_completed": 503,
-    "total_goals": 1109,
+    "matches_completed": 505,
+    "total_goals": 1110,
     "avg_goals_per_match": 2.2,
     "home_wins": 215,
-    "draws": 146,
-    "away_wins": 142,
-    "home_win_pct": 42.7,
+    "draws": 147,
+    "away_wins": 143,
+    "home_win_pct": 42.6,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -22677,7 +22670,7 @@
     "teams_all_time": 45,
     "standings_rows_current": 30,
     "matches_current_season": 507,
-    "upcoming_matches": 4
+    "upcoming_matches": 3
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

@@ -14,7 +14,7 @@
     "is_cup": true
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_23854b1408744548b29fab0f2ac785f7",
@@ -3517,7 +3517,7 @@
         "match_id": "as_c5a02e112aed47f780ca34f050a67be1",
         "date": "2026-11-28",
         "time": "20:00",
-        "status": "20:00",
+        "status": "FT",
         "league": "解放者杯",
         "league_id": "asl_23854b1408744548b29fab0f2ac785f7",
         "season": "2026",
@@ -3529,7 +3529,10 @@
           "name": "学生队",
           "team_id": "ast_c77af0ea812e43c68bb1c1a42ee5e9e0"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_43acce21e40a4f43aa5ec53c56c8173f",
@@ -6778,26 +6781,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_c5a02e112aed47f780ca34f050a67be1",
-        "date": "2026-11-28",
-        "time": "20:00",
-        "status": "20:00",
-        "league": "解放者杯",
-        "league_id": "asl_23854b1408744548b29fab0f2ac785f7",
-        "season": "2026",
-        "home": {
-          "name": "帕尔梅拉斯",
-          "team_id": "ast_8eac9a6e7be047098cbca582cb2810e6"
-        },
-        "away": {
-          "name": "学生队",
-          "team_id": "ast_c77af0ea812e43c68bb1c1a42ee5e9e0"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -10921,13 +10905,13 @@
     }
   },
   "stats": {
-    "matches_completed": 154,
-    "total_goals": 339,
-    "avg_goals_per_match": 2.2,
-    "home_wins": 69,
+    "matches_completed": 155,
+    "total_goals": 340,
+    "avg_goals_per_match": 2.19,
+    "home_wins": 70,
     "draws": 41,
     "away_wins": 44,
-    "home_win_pct": 44.8,
+    "home_win_pct": 45.2,
     "biggest_win": {
       "margin": 4,
       "match": {
@@ -11738,7 +11722,7 @@
     "teams_all_time": 93,
     "standings_rows_current": 32,
     "matches_current_season": 155,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

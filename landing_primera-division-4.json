@@ -162,15 +162,15 @@
         "position": 1,
         "team_id": "ast_456335a042874375864b6bbe473786d2",
         "team": "Atl. Nacional",
-        "played": 2,
+        "played": 3,
         "wins": 1,
-        "draws": 1,
+        "draws": 2,
         "losses": 0,
-        "goals_for": 3,
-        "goals_against": 1,
+        "goals_for": 4,
+        "goals_against": 2,
         "goal_difference": 2,
-        "points": 4,
-        "form": "WD"
+        "points": 5,
+        "form": "DWD"
       },
       {
         "position": 1,
@@ -190,15 +190,15 @@
         "position": 2,
         "team_id": "ast_344e8de6baa8495a803963313b5b7d0c",
         "team": "Santa Fe",
-        "played": 2,
+        "played": 3,
         "wins": 1,
-        "draws": 0,
+        "draws": 1,
         "losses": 1,
-        "goals_for": 3,
-        "goals_against": 1,
+        "goals_for": 4,
+        "goals_against": 2,
         "goal_difference": 2,
-        "points": 3,
-        "form": "WL"
+        "points": 4,
+        "form": "DWL"
       },
       {
         "position": 2,
@@ -444,16 +444,16 @@
         "position": 1,
         "team_id": "ast_456335a042874375864b6bbe473786d2",
         "team": "国民竞技",
-        "played": 2,
+        "played": 3,
         "wins": 1,
-        "draws": 1,
+        "draws": 2,
         "losses": 0,
-        "goals_for": 3,
-        "goals_against": 1,
+        "goals_for": 4,
+        "goals_against": 2,
         "goal_difference": 2,
-        "points": 4,
-        "form": "WD",
-        "form_label": "胜平"
+        "points": 5,
+        "form": "DWD",
+        "form_label": "平胜平"
       },
       {
         "position": 1,
@@ -474,16 +474,16 @@
         "position": 2,
         "team_id": "ast_344e8de6baa8495a803963313b5b7d0c",
         "team": "圣菲",
-        "played": 2,
+        "played": 3,
         "wins": 1,
-        "draws": 0,
+        "draws": 1,
         "losses": 1,
-        "goals_for": 3,
-        "goals_against": 1,
+        "goals_for": 4,
+        "goals_against": 2,
         "goal_difference": 2,
-        "points": 3,
-        "form": "WL",
-        "form_label": "胜负"
+        "points": 4,
+        "form": "DWL",
+        "form_label": "平胜负"
       },
       {
         "position": 2,
@@ -3249,7 +3249,7 @@
         "match_id": "as_c4393a9ef7d7483096f0f1c21e32d98d",
         "date": "2026-11-29",
         "time": "00:30",
-        "status": "00:30",
+        "status": "FT",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3261,7 +3261,10 @@
           "name": "国民竞技",
           "team_id": "ast_456335a042874375864b6bbe473786d2"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_21fb49cca2374184a08c8fdcd82e443f",
@@ -11869,7 +11872,7 @@
         "match_id": "as_c4393a9ef7d7483096f0f1c21e32d98d",
         "date": "2026-11-29",
         "time": "00:30",
-        "status": "00:30",
+        "status": "FT",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -11881,26 +11884,8 @@
           "name": "国民竞技",
           "team_id": "ast_456335a042874375864b6bbe473786d2"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_3e09937c4f2c42fcb3968dd621dd9996",
-        "date": "2026-11-28",
-        "time": "01:40",
-        "status": "FT",
-        "league": "哥伦比亚甲级联赛",
-        "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
-        "season": "2026",
-        "home": {
-          "name": "米隆纳里奥斯",
-          "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461"
-        },
-        "away": {
-          "name": "美洲队（卡利）",
-          "team_id": "ast_829c97ff50444a71ac8269c744ec46d0"
-        },
-        "ht_score": "0-0",
-        "reg_score": "0-0",
+        "ht_score": "0-1",
+        "reg_score": "1-1",
         "venue": "",
         "status_label": "完场"
       }
@@ -14000,13 +13985,13 @@
     }
   },
   "stats": {
-    "matches_completed": 404,
-    "total_goals": 1011,
+    "matches_completed": 405,
+    "total_goals": 1013,
     "avg_goals_per_match": 2.5,
     "home_wins": 189,
-    "draws": 122,
+    "draws": 123,
     "away_wins": 93,
-    "home_win_pct": 46.8,
+    "home_win_pct": 46.7,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -14033,8 +14018,8 @@
     },
     "leader": {
       "team": "Atl. Nacional",
-      "points": 4,
-      "played": 2
+      "points": 5,
+      "played": 3
     }
   },
   "coverage": {
@@ -14138,15 +14123,15 @@
             "position": 1,
             "team_id": "ast_456335a042874375864b6bbe473786d2",
             "team": "Atl. Nacional",
-            "played": 2,
+            "played": 3,
             "wins": 1,
-            "draws": 1,
+            "draws": 2,
             "losses": 0,
-            "goals_for": 3,
-            "goals_against": 1,
+            "goals_for": 4,
+            "goals_against": 2,
             "goal_difference": 2,
-            "points": 4,
-            "form": "WD"
+            "points": 5,
+            "form": "DWD"
           },
           {
             "position": 1,
@@ -14166,15 +14151,15 @@
             "position": 2,
             "team_id": "ast_344e8de6baa8495a803963313b5b7d0c",
             "team": "Santa Fe",
-            "played": 2,
+            "played": 3,
             "wins": 1,
-            "draws": 0,
+            "draws": 1,
             "losses": 1,
-            "goals_for": 3,
-            "goals_against": 1,
+            "goals_for": 4,
+            "goals_against": 2,
             "goal_difference": 2,
-            "points": 3,
-            "form": "WL"
+            "points": 4,
+            "form": "DWL"
           }
         ],
         "meta": {
@@ -14808,7 +14793,7 @@
     "teams_all_time": 27,
     "standings_rows_current": 20,
     "matches_current_season": 410,
-    "upcoming_matches": 7
+    "upcoming_matches": 6
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

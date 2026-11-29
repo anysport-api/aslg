@@ -665,7 +665,7 @@
         "match_id": "as_5cf994a27c3240fcbc4e736e850c6f2a",
         "date": "2026-11-28",
         "time": "12:00",
-        "status": "12:00",
+        "status": "FT",
         "league": "挪威甲级联赛",
         "league_id": "asl_8066e8ad4a51404b8c72e33bddd842ae",
         "season": "2026",
@@ -677,7 +677,10 @@
           "name": "索格达尔",
           "team_id": "ast_b31094e66b794bdd86a65d4e4edf419a"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_a300fa7c4d9c4c74855869c6cf62b47c",
@@ -5822,24 +5825,6 @@
           "team_id": "ast_168a5854109e415ebce16bbcef0dde9e"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_5cf994a27c3240fcbc4e736e850c6f2a",
-        "date": "2026-11-28",
-        "time": "12:00",
-        "status": "12:00",
-        "league": "挪威甲级联赛",
-        "league_id": "asl_8066e8ad4a51404b8c72e33bddd842ae",
-        "season": "2026",
-        "home": {
-          "name": "比亚尔格",
-          "team_id": "ast_72b9fbb4f9d34912ac54bc467fa23a6f"
-        },
-        "away": {
-          "name": "索格达尔",
-          "team_id": "ast_b31094e66b794bdd86a65d4e4edf419a"
-        },
-        "venue": ""
       }
     ]
   },
@@ -7734,13 +7719,13 @@
     }
   },
   "stats": {
-    "matches_completed": 244,
-    "total_goals": 923,
+    "matches_completed": 245,
+    "total_goals": 926,
     "avg_goals_per_match": 3.78,
     "home_wins": 124,
     "draws": 42,
-    "away_wins": 78,
-    "home_win_pct": 50.8,
+    "away_wins": 79,
+    "home_win_pct": 50.6,
     "biggest_win": {
       "margin": 8,
       "match": {
@@ -8538,7 +8523,7 @@
     "teams_all_time": 36,
     "standings_rows_current": 16,
     "matches_current_season": 246,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

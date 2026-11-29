@@ -3263,7 +3263,7 @@
         "match_id": "as_cb4b203fbcf441af8e50c97a22f3ac45",
         "date": "2026-11-28",
         "time": "12:00",
-        "status": "12:00",
+        "status": "FT",
         "league": "瑞典超级联赛",
         "league_id": "asl_f29a9d3e0c044e43a71d902c15896260",
         "season": "2026",
@@ -3275,7 +3275,10 @@
           "name": "厄斯特松德",
           "team_id": "ast_db9a27e8568b4c4aa2fb058a0da362b7"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "4-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_1171ca071f7c46f9ad7fbc68b5a3a514",
@@ -8313,24 +8316,6 @@
         "away": {
           "name": "奥尔格里特",
           "team_id": "ast_193a5a771dae4f028d46b49eb815a562"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_cb4b203fbcf441af8e50c97a22f3ac45",
-        "date": "2026-11-28",
-        "time": "12:00",
-        "status": "12:00",
-        "league": "瑞典超级联赛",
-        "league_id": "asl_f29a9d3e0c044e43a71d902c15896260",
-        "season": "2026",
-        "home": {
-          "name": "瓦尔贝里",
-          "team_id": "ast_b9e52935906e4ad1ab975cd529b28ef9"
-        },
-        "away": {
-          "name": "厄斯特松德",
-          "team_id": "ast_db9a27e8568b4c4aa2fb058a0da362b7"
         },
         "venue": ""
       }
@@ -13808,13 +13793,13 @@
     }
   },
   "stats": {
-    "matches_completed": 233,
-    "total_goals": 659,
-    "avg_goals_per_match": 2.83,
-    "home_wins": 96,
+    "matches_completed": 234,
+    "total_goals": 664,
+    "avg_goals_per_match": 2.84,
+    "home_wins": 97,
     "draws": 56,
     "away_wins": 81,
-    "home_win_pct": 41.2,
+    "home_win_pct": 41.5,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -14619,7 +14604,7 @@
     "teams_all_time": 35,
     "standings_rows_current": 16,
     "matches_current_season": 242,
-    "upcoming_matches": 9
+    "upcoming_matches": 8
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

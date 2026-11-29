@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_246ba5d5a1d94f57b20ee2fe19bf055a",
@@ -469,7 +469,7 @@
         "match_id": "as_5989c644c13946da83e3b0215f22d840",
         "date": "2026-11-28",
         "time": "09:00",
-        "status": "86",
+        "status": "Pen.",
         "league": "乌兹别克斯坦职业联赛",
         "league_id": "asl_246ba5d5a1d94f57b20ee2fe19bf055a",
         "season": "2026",
@@ -483,7 +483,10 @@
         },
         "ht_score": "0-0",
         "reg_score": "1-1",
-        "venue": ""
+        "et_score": "0-0",
+        "penalty_score": "2-4",
+        "venue": "",
+        "status_label": "点球决胜"
       },
       {
         "match_id": "as_77f3f4fc9a4f494ea40b116e25a947e0",
@@ -4329,28 +4332,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_5989c644c13946da83e3b0215f22d840",
-        "date": "2026-11-28",
-        "time": "09:00",
-        "status": "86",
-        "league": "乌兹别克斯坦职业联赛",
-        "league_id": "asl_246ba5d5a1d94f57b20ee2fe19bf055a",
-        "season": "2026",
-        "home": {
-          "name": "梅塔卢尔贝卡巴德",
-          "team_id": "ast_46df40ef2d1a438caca8f31a3adce015"
-        },
-        "away": {
-          "name": "法尔杜",
-          "team_id": "ast_3d7aa01f06a64905bf50dc058b5a4501"
-        },
-        "ht_score": "0-0",
-        "reg_score": "1-1",
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -5538,7 +5520,7 @@
     "teams_all_time": 16,
     "standings_rows_current": 14,
     "matches_current_season": 184,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

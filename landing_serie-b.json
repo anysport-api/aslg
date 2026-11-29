@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_2bc54b3f02284321a36b593d56b6ef22",
@@ -3217,7 +3217,7 @@
         "match_id": "as_61aceb155e444e349e580194e7375499",
         "date": "2026-11-28",
         "time": "23:00",
-        "status": "23:00",
+        "status": "FT",
         "league": "巴西乙级联赛",
         "league_id": "asl_2bc54b3f02284321a36b593d56b6ef22",
         "season": "2026",
@@ -3229,7 +3229,10 @@
           "name": "克里西乌马",
           "team_id": "ast_7e8eeb7e823749dd8109dc41f2f0730f"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_4f8da510e8b74dd38a18c15855004e89",
@@ -11275,26 +11278,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_61aceb155e444e349e580194e7375499",
-        "date": "2026-11-28",
-        "time": "23:00",
-        "status": "23:00",
-        "league": "巴西乙级联赛",
-        "league_id": "asl_2bc54b3f02284321a36b593d56b6ef22",
-        "season": "2026",
-        "home": {
-          "name": "福塔雷萨",
-          "team_id": "ast_237aa65f4e3a4034a1b798938f91b735"
-        },
-        "away": {
-          "name": "克里西乌马",
-          "team_id": "ast_7e8eeb7e823749dd8109dc41f2f0730f"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -18363,13 +18347,13 @@
     }
   },
   "stats": {
-    "matches_completed": 383,
-    "total_goals": 897,
+    "matches_completed": 384,
+    "total_goals": 899,
     "avg_goals_per_match": 2.34,
-    "home_wins": 174,
+    "home_wins": 175,
     "draws": 100,
     "away_wins": 109,
-    "home_win_pct": 45.4,
+    "home_win_pct": 45.6,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -19193,7 +19177,7 @@
     "teams_all_time": 82,
     "standings_rows_current": 20,
     "matches_current_season": 384,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

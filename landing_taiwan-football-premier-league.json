@@ -2273,7 +2273,7 @@
         "match_id": "as_be851fb488fc452fb2b746ab83fddc78",
         "date": "2026-11-29",
         "time": "10:30",
-        "status": "10:30",
+        "status": "30",
         "league": "中华台北足球超级联赛",
         "league_id": "asl_cb27dcdb1745422e87d148fcf145affc",
         "season": "2026/2027",
@@ -2285,13 +2285,15 @@
           "name": "恒源",
           "team_id": "ast_a91b293e4cae464daa02e1c808e21a92"
         },
+        "ht_score": "1-0",
+        "reg_score": "1-0",
         "venue": ""
       },
       {
         "match_id": "as_eec15e275a584827bd3994f84d148c8b",
         "date": "2026-11-29",
         "time": "08:00",
-        "status": "08:00",
+        "status": "FT",
         "league": "中华台北足球超级联赛",
         "league_id": "asl_cb27dcdb1745422e87d148fcf145affc",
         "season": "2026/2027",
@@ -2303,13 +2305,16 @@
           "name": "Tatung",
           "team_id": "ast_ded3cd9f40ef479ca1fffc95614d6633"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_ed31edbdc1174562850c11071ad9f791",
         "date": "2026-11-29",
         "time": "07:00",
-        "status": "07:00",
+        "status": "FT",
         "league": "中华台北足球超级联赛",
         "league_id": "asl_cb27dcdb1745422e87d148fcf145affc",
         "season": "2026/2027",
@@ -2321,7 +2326,10 @@
           "name": "Taipower",
           "team_id": "ast_d84a285c5b2340cc8b4ddf7fd704332d"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -3957,5 +3965,5 @@
     "matches_current_season": 84,
     "upcoming_matches": 14
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

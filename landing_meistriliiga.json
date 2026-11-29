@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_63319f32aa084688bf195f0230a542a0",
@@ -473,7 +473,7 @@
         "match_id": "as_9e5da36e07df4652be7d25e53f28bdb3",
         "date": "2026-11-28",
         "time": "10:30",
-        "status": "23",
+        "status": "FT",
         "league": "爱沙尼亚超级联赛",
         "league_id": "asl_63319f32aa084688bf195f0230a542a0",
         "season": "2026",
@@ -486,8 +486,9 @@
           "team_id": "ast_3952a9108dfc4ca9b5bb36dcb212b3f6"
         },
         "ht_score": "0-0",
-        "reg_score": "0-0",
-        "venue": ""
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_83ac5d06483948db89ef6612584447e1",
@@ -4291,28 +4292,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_9e5da36e07df4652be7d25e53f28bdb3",
-        "date": "2026-11-28",
-        "time": "10:30",
-        "status": "23",
-        "league": "爱沙尼亚超级联赛",
-        "league_id": "asl_63319f32aa084688bf195f0230a542a0",
-        "season": "2026",
-        "home": {
-          "name": "库雷萨雷",
-          "team_id": "ast_da7e777c45824ec4b67653d7a3016025"
-        },
-        "away": {
-          "name": "维姆西洛维德",
-          "team_id": "ast_3952a9108dfc4ca9b5bb36dcb212b3f6"
-        },
-        "ht_score": "0-0",
-        "reg_score": "0-0",
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -7927,12 +7907,12 @@
   },
   "stats": {
     "matches_completed": 182,
-    "total_goals": 560,
+    "total_goals": 561,
     "avg_goals_per_match": 3.08,
-    "home_wins": 86,
-    "draws": 25,
+    "home_wins": 87,
+    "draws": 24,
     "away_wins": 71,
-    "home_win_pct": 47.3,
+    "home_win_pct": 47.8,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -8730,7 +8710,7 @@
     "teams_all_time": 26,
     "standings_rows_current": 10,
     "matches_current_season": 182,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

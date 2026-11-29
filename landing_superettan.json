@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_386d6d6532dc48b48bf8deb8fc2c3c93",
@@ -3113,7 +3113,7 @@
         "match_id": "as_78ec401078c24759b7f83081553d460c",
         "date": "2026-11-28",
         "time": "14:00",
-        "status": "14:00",
+        "status": "FT",
         "league": "瑞典超级联赛",
         "league_id": "asl_386d6d6532dc48b48bf8deb8fc2c3c93",
         "season": "2026",
@@ -3125,13 +3125,16 @@
           "name": "伦兹",
           "team_id": "ast_fb969a87be844cb9b140274a5b9da7bb"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "3-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_f478b678998f40989be617a6204c3630",
         "date": "2026-11-28",
         "time": "12:00",
-        "status": "12:00",
+        "status": "FT",
         "league": "瑞典超级联赛",
         "league_id": "asl_386d6d6532dc48b48bf8deb8fc2c3c93",
         "season": "2026",
@@ -3143,7 +3146,10 @@
           "name": "恩科平SK",
           "team_id": "ast_852d2bf22d5c44f8bd4f9cd4e864051e"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_b9fd174c5842469a938cfe93c17e0584",
@@ -8228,44 +8234,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_f478b678998f40989be617a6204c3630",
-        "date": "2026-11-28",
-        "time": "12:00",
-        "status": "12:00",
-        "league": "瑞典超级联赛",
-        "league_id": "asl_386d6d6532dc48b48bf8deb8fc2c3c93",
-        "season": "2026",
-        "home": {
-          "name": "厄勒布鲁",
-          "team_id": "ast_5271b603422a4cfab2a1f62bcf8de438"
-        },
-        "away": {
-          "name": "恩科平SK",
-          "team_id": "ast_852d2bf22d5c44f8bd4f9cd4e864051e"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_78ec401078c24759b7f83081553d460c",
-        "date": "2026-11-28",
-        "time": "14:00",
-        "status": "14:00",
-        "league": "瑞典超级联赛",
-        "league_id": "asl_386d6d6532dc48b48bf8deb8fc2c3c93",
-        "season": "2026",
-        "home": {
-          "name": "诺尔比",
-          "team_id": "ast_0ef7d609ac2f4aa99283e0d0bb68a516"
-        },
-        "away": {
-          "name": "伦兹",
-          "team_id": "ast_fb969a87be844cb9b140274a5b9da7bb"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -13960,13 +13929,13 @@
     }
   },
   "stats": {
-    "matches_completed": 242,
-    "total_goals": 705,
+    "matches_completed": 244,
+    "total_goals": 711,
     "avg_goals_per_match": 2.91,
-    "home_wins": 98,
+    "home_wins": 100,
     "draws": 67,
     "away_wins": 77,
-    "home_win_pct": 40.5,
+    "home_win_pct": 41.0,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -14792,7 +14761,7 @@
     "teams_all_time": 53,
     "standings_rows_current": 16,
     "matches_current_season": 244,
-    "upcoming_matches": 2
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }

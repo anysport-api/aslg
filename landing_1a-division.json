@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026-2027",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
@@ -467,7 +467,7 @@
         "match_id": "as_3759004670284a84a23b5aa96ece1752",
         "date": "2026-11-29",
         "time": "01:00",
-        "status": "01:00",
+        "status": "FT",
         "league": "尼加拉瓜甲级联赛",
         "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
         "season": "2026/2027",
@@ -479,13 +479,16 @@
           "name": "塞巴科体育",
           "team_id": "ast_59dd208d9ecd4b07b26dbc790a91ab90"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "4-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_c305246332e74dfbae4d346be3c8d2ef",
         "date": "2026-11-28",
         "time": "23:00",
-        "status": "23:00",
+        "status": "FT",
         "league": "尼加拉瓜甲级联赛",
         "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
         "season": "2026/2027",
@@ -497,7 +500,10 @@
           "name": "费雷蒂",
           "team_id": "ast_61abc27f32d84b47b951c60b4bcc99bb"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_7573eefa9204407286cdeb6f343a019e",
@@ -2395,7 +2401,7 @@
         "match_id": "as_3759004670284a84a23b5aa96ece1752",
         "date": "2026-11-29",
         "time": "01:00",
-        "status": "01:00",
+        "status": "FT",
         "league": "尼加拉瓜甲级联赛",
         "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
         "season": "2026/2027",
@@ -2407,25 +2413,10 @@
           "name": "塞巴科体育",
           "team_id": "ast_59dd208d9ecd4b07b26dbc790a91ab90"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_c305246332e74dfbae4d346be3c8d2ef",
-        "date": "2026-11-28",
-        "time": "23:00",
-        "status": "23:00",
-        "league": "尼加拉瓜甲级联赛",
-        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
-        "season": "2026/2027",
-        "home": {
-          "name": "马那瓜UNAN",
-          "team_id": "ast_cc7080b99c2342688321977f209ae7a3"
-        },
-        "away": {
-          "name": "费雷蒂",
-          "team_id": "ast_61abc27f32d84b47b951c60b4bcc99bb"
-        },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "4-0",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -3957,13 +3948,13 @@
     }
   },
   "stats": {
-    "matches_completed": 90,
-    "total_goals": 266,
-    "avg_goals_per_match": 2.96,
-    "home_wins": 34,
+    "matches_completed": 92,
+    "total_goals": 273,
+    "avg_goals_per_match": 2.97,
+    "home_wins": 36,
     "draws": 16,
     "away_wins": 40,
-    "home_win_pct": 37.8,
+    "home_win_pct": 39.1,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -4761,7 +4752,7 @@
     "teams_all_time": 17,
     "standings_rows_current": 10,
     "matches_current_season": 92,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/11/28"
+  "updated_at": "2026/11/29"
 }
