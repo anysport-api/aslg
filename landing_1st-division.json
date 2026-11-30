@@ -244,15 +244,15 @@
         "position": 3,
         "team_id": "ast_14ef741472ad4c94bb6831320d6c3343",
         "team": "Fredericia",
-        "played": 15,
-        "wins": 7,
+        "played": 16,
+        "wins": 8,
         "draws": 5,
         "losses": 3,
-        "goals_for": 25,
+        "goals_for": 30,
         "goals_against": 11,
-        "goal_difference": 14,
-        "points": 26,
-        "form": "WLWLW"
+        "goal_difference": 19,
+        "points": 29,
+        "form": "WWLWL"
       },
       {
         "position": 4,
@@ -314,15 +314,15 @@
         "position": 8,
         "team_id": "ast_86d69a17c1de47ba8a800cddb1238596",
         "team": "Hobro",
-        "played": 15,
+        "played": 16,
         "wins": 4,
         "draws": 5,
-        "losses": 6,
+        "losses": 7,
         "goals_for": 17,
-        "goals_against": 25,
-        "goal_difference": -8,
+        "goals_against": 30,
+        "goal_difference": -13,
         "points": 17,
-        "form": "DLDDL"
+        "form": "LDLDD"
       },
       {
         "position": 9,
@@ -416,16 +416,16 @@
         "position": 3,
         "team_id": "ast_14ef741472ad4c94bb6831320d6c3343",
         "team": "弗雷德里西亚",
-        "played": 15,
-        "wins": 7,
+        "played": 16,
+        "wins": 8,
         "draws": 5,
         "losses": 3,
-        "goals_for": 25,
+        "goals_for": 30,
         "goals_against": 11,
-        "goal_difference": 14,
-        "points": 26,
-        "form": "WLWLW",
-        "form_label": "胜负胜负胜"
+        "goal_difference": 19,
+        "points": 29,
+        "form": "WWLWL",
+        "form_label": "胜胜负胜负"
       },
       {
         "position": 4,
@@ -491,16 +491,16 @@
         "position": 8,
         "team_id": "ast_86d69a17c1de47ba8a800cddb1238596",
         "team": "霍布罗",
-        "played": 15,
+        "played": 16,
         "wins": 4,
         "draws": 5,
-        "losses": 6,
+        "losses": 7,
         "goals_for": 17,
-        "goals_against": 25,
-        "goal_difference": -8,
+        "goals_against": 30,
+        "goal_difference": -13,
         "points": 17,
-        "form": "DLDDL",
-        "form_label": "平负平平负"
+        "form": "LDLDD",
+        "form_label": "负平负平平"
       },
       {
         "position": 9,
@@ -1305,7 +1305,7 @@
         "match_id": "as_b039df6b341b448e9cba0549afbe3c56",
         "date": "2026-11-29",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "丹麦甲级联赛",
         "league_id": "asl_fe373d10610148608ab08f201f61a9c1",
         "season": "2026/2027",
@@ -1317,7 +1317,10 @@
           "name": "弗雷德里西亚",
           "team_id": "ast_14ef741472ad4c94bb6831320d6c3343"
         },
-        "venue": ""
+        "ht_score": "0-3",
+        "reg_score": "0-5",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_4d07d9c225bb4ba99ec619caf9e234ca",
@@ -1358,7 +1361,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "1-0",
-        "venue": "",
+        "venue": "卡佩利体育体育场",
         "status_label": "完场"
       },
       {
@@ -3435,24 +3438,6 @@
         "ht_score": "-",
         "venue": "Jysk Park",
         "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_b039df6b341b448e9cba0549afbe3c56",
-        "date": "2026-11-29",
-        "time": "13:00",
-        "status": "13:00",
-        "league": "丹麦甲级联赛",
-        "league_id": "asl_fe373d10610148608ab08f201f61a9c1",
-        "season": "2026/2027",
-        "home": {
-          "name": "霍布罗",
-          "team_id": "ast_86d69a17c1de47ba8a800cddb1238596"
-        },
-        "away": {
-          "name": "弗雷德里西亚",
-          "team_id": "ast_14ef741472ad4c94bb6831320d6c3343"
-        },
-        "venue": ""
       }
     ]
   },
@@ -5125,23 +5110,23 @@
     }
   },
   "stats": {
-    "matches_completed": 95,
-    "total_goals": 255,
-    "avg_goals_per_match": 2.68,
+    "matches_completed": 96,
+    "total_goals": 260,
+    "avg_goals_per_match": 2.71,
     "home_wins": 36,
     "draws": 36,
-    "away_wins": 23,
-    "home_win_pct": 37.9,
+    "away_wins": 24,
+    "home_win_pct": 37.5,
     "biggest_win": {
-      "margin": 3,
+      "margin": 5,
       "match": {
-        "match_id": "as_a04f159dab7b4966ae03c5ea004a21af",
-        "date": "2026-11-21",
-        "home_id": "ast_d03f823672e2460891e94f1b77e0e0d5",
-        "home": "埃斯比约",
-        "away_id": "ast_d508189b76314653afc24444430d2258",
-        "away": "AB 哥本哈根",
-        "score": "0-3"
+        "match_id": "as_b039df6b341b448e9cba0549afbe3c56",
+        "date": "2026-11-29",
+        "home_id": "ast_86d69a17c1de47ba8a800cddb1238596",
+        "home": "霍布罗",
+        "away_id": "ast_14ef741472ad4c94bb6831320d6c3343",
+        "away": "弗雷德里西亚",
+        "score": "0-5"
       }
     },
     "highest_scoring_match": {
@@ -5284,15 +5269,15 @@
             "position": 3,
             "team_id": "ast_14ef741472ad4c94bb6831320d6c3343",
             "team": "Fredericia",
-            "played": 15,
-            "wins": 7,
+            "played": 16,
+            "wins": 8,
             "draws": 5,
             "losses": 3,
-            "goals_for": 25,
+            "goals_for": 30,
             "goals_against": 11,
-            "goal_difference": 14,
-            "points": 26,
-            "form": "WLWLW"
+            "goal_difference": 19,
+            "points": 29,
+            "form": "WWLWL"
           }
         ],
         "meta": {
@@ -5942,7 +5927,7 @@
     "teams_all_time": 27,
     "standings_rows_current": 12,
     "matches_current_season": 132,
-    "upcoming_matches": 7
+    "upcoming_matches": 6
   },
-  "updated_at": "2026/11/29"
+  "updated_at": "2026/11/30"
 }

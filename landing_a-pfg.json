@@ -270,18 +270,32 @@
         "position": 4,
         "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
         "team": "CSKA 1948 Sofia",
-        "played": 15,
+        "played": 16,
         "wins": 9,
         "draws": 3,
-        "losses": 3,
-        "goals_for": 34,
-        "goals_against": 17,
-        "goal_difference": 17,
+        "losses": 4,
+        "goals_for": 35,
+        "goals_against": 19,
+        "goal_difference": 16,
         "points": 30,
-        "form": "DDWWL"
+        "form": "LDDWW"
       },
       {
         "position": 5,
+        "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
+        "team": "Arda",
+        "played": 16,
+        "wins": 7,
+        "draws": 4,
+        "losses": 5,
+        "goals_for": 23,
+        "goals_against": 24,
+        "goal_difference": -1,
+        "points": 25,
+        "form": "WDLWD"
+      },
+      {
+        "position": 6,
         "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
         "team": "Botev Plovdiv",
         "played": 16,
@@ -293,20 +307,6 @@
         "goal_difference": 0,
         "points": 24,
         "form": "LDDWL"
-      },
-      {
-        "position": 6,
-        "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
-        "team": "Arda",
-        "played": 15,
-        "wins": 6,
-        "draws": 4,
-        "losses": 5,
-        "goals_for": 21,
-        "goals_against": 23,
-        "goal_difference": -2,
-        "points": 22,
-        "form": "DLWDL"
       },
       {
         "position": 7,
@@ -471,19 +471,34 @@
         "position": 4,
         "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
         "team": "索非亚CSKA 1948",
-        "played": 15,
+        "played": 16,
         "wins": 9,
         "draws": 3,
-        "losses": 3,
-        "goals_for": 34,
-        "goals_against": 17,
-        "goal_difference": 17,
+        "losses": 4,
+        "goals_for": 35,
+        "goals_against": 19,
+        "goal_difference": 16,
         "points": 30,
-        "form": "DDWWL",
-        "form_label": "平平胜胜负"
+        "form": "LDDWW",
+        "form_label": "负平平胜胜"
       },
       {
         "position": 5,
+        "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
+        "team": "阿尔达",
+        "played": 16,
+        "wins": 7,
+        "draws": 4,
+        "losses": 5,
+        "goals_for": 23,
+        "goals_against": 24,
+        "goal_difference": -1,
+        "points": 25,
+        "form": "WDLWD",
+        "form_label": "胜平负胜平"
+      },
+      {
+        "position": 6,
         "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
         "team": "博特夫普洛夫迪夫",
         "played": 16,
@@ -496,21 +511,6 @@
         "points": 24,
         "form": "LDDWL",
         "form_label": "负平平胜负"
-      },
-      {
-        "position": 6,
-        "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
-        "team": "阿尔达",
-        "played": 15,
-        "wins": 6,
-        "draws": 4,
-        "losses": 5,
-        "goals_for": 21,
-        "goals_against": 23,
-        "goal_difference": -2,
-        "points": 22,
-        "form": "DLWDL",
-        "form_label": "平负胜平负"
       },
       {
         "position": 7,
@@ -647,11 +647,11 @@
         },
         {
           "rank": 2,
-          "player_id": "asp_3bfb77735a764139bfd196c2539fd921",
-          "player_name": "Franco Elias",
-          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
-          "team_name": "CSKA 1948 Sofia",
-          "value": 6
+          "player_id": "asp_3dad0d962cca407e94e4e80751f5be3a",
+          "player_name": "Rumenov Asen",
+          "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
+          "team_name": "Botev 1912 Plovdiv",
+          "value": 7
         },
         {
           "rank": 3,
@@ -671,6 +671,14 @@
         },
         {
           "rank": 5,
+          "player_id": "asp_3bfb77735a764139bfd196c2539fd921",
+          "player_name": "Franco Elias",
+          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
+          "team_name": "CSKA 1948 Sofia",
+          "value": 6
+        },
+        {
+          "rank": 6,
           "player_id": "asp_cc875a66d3cd4541a5bcc0e1c5781a47",
           "player_name": "Ivaylo Chochev",
           "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
@@ -678,7 +686,7 @@
           "value": 6
         },
         {
-          "rank": 6,
+          "rank": 7,
           "player_id": "asp_675363aa4c6240ca826d661888138114",
           "player_name": "Pittas Ioannis",
           "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
@@ -686,23 +694,7 @@
           "value": 6
         },
         {
-          "rank": 7,
-          "player_id": "asp_1354c6c28ad241a0964412637ab220bf",
-          "player_name": "Maciel Frédéric",
-          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
-          "team_name": "CSKA 1948 Sofia",
-          "value": 5
-        },
-        {
           "rank": 8,
-          "player_id": "asp_3dad0d962cca407e94e4e80751f5be3a",
-          "player_name": "Rumenov Asen",
-          "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
-          "team_name": "Botev 1912 Plovdiv",
-          "value": 5
-        },
-        {
-          "rank": 9,
           "player_id": "asp_8c8c4d96e2514068be136785ea680bf6",
           "player_name": "Bernard Tekpetey",
           "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
@@ -710,7 +702,23 @@
           "value": 5
         },
         {
+          "rank": 9,
+          "player_id": "asp_1354c6c28ad241a0964412637ab220bf",
+          "player_name": "Maciel Frédéric",
+          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
+          "team_name": "CSKA 1948 Sofia",
+          "value": 5
+        },
+        {
           "rank": 10,
+          "player_id": "asp_73e447f9b4d644449dc03045e6b71e2a",
+          "player_name": "Antoanov Georgi",
+          "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
+          "team_name": "Cherno More",
+          "value": 4
+        },
+        {
+          "rank": 11,
           "player_id": "asp_363c0ac4ac3c41fea9afae689667d694",
           "player_name": "Mascote Franklin",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -718,7 +726,7 @@
           "value": 4
         },
         {
-          "rank": 11,
+          "rank": 12,
           "player_id": "asp_8d076e17431d4990a6dbcd6ce88ec877",
           "player_name": "Diallo Mamadou",
           "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
@@ -726,7 +734,7 @@
           "value": 4
         },
         {
-          "rank": 12,
+          "rank": 13,
           "player_id": "asp_3b3a9ba6577c4d93a310873e90c9c623",
           "player_name": "S. Kalu",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -734,7 +742,7 @@
           "value": 4
         },
         {
-          "rank": 13,
+          "rank": 14,
           "player_id": "asp_cacd8f22f6274bb1932121c655418690",
           "player_name": "B. Karagaren",
           "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
@@ -742,7 +750,7 @@
           "value": 4
         },
         {
-          "rank": 14,
+          "rank": 15,
           "player_id": "asp_aed9be6f713e4e51bd485d70dab05095",
           "player_name": "Tsonov Samuil",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -750,7 +758,7 @@
           "value": 4
         },
         {
-          "rank": 15,
+          "rank": 16,
           "player_id": "asp_d9e7edc0e28d4d7790f514483817b3e9",
           "player_name": "Rodrigues Mauro",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -758,7 +766,7 @@
           "value": 3
         },
         {
-          "rank": 16,
+          "rank": 17,
           "player_id": "asp_c6620433e5f34f4686d1c3fe899f237a",
           "player_name": "Perea Juan",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
@@ -766,7 +774,7 @@
           "value": 3
         },
         {
-          "rank": 17,
+          "rank": 18,
           "player_id": "asp_760fb00a9e9e49f1975eece6999f42a7",
           "player_name": "Reinaldo",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
@@ -774,23 +782,7 @@
           "value": 3
         },
         {
-          "rank": 18,
-          "player_id": "asp_73e447f9b4d644449dc03045e6b71e2a",
-          "player_name": "Antoanov Georgi",
-          "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
-          "team_name": "Cherno More",
-          "value": 3
-        },
-        {
           "rank": 19,
-          "player_id": "asp_20f91318559b4cdb804d369e91d70ce7",
-          "player_name": "G. Rusev",
-          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
-          "team_name": "CSKA 1948 Sofia",
-          "value": 3
-        },
-        {
-          "rank": 20,
           "player_id": "asp_452b7b73394c47eea45e498f67bb65b1",
           "player_name": "D. Kostadinov",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
@@ -798,7 +790,23 @@
           "value": 3
         },
         {
+          "rank": 20,
+          "player_id": "asp_55326663cc6f4dab89ba6b4c0e6c3033",
+          "player_name": "Sidnei Celso",
+          "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
+          "team_name": "Cherno More",
+          "value": 3
+        },
+        {
           "rank": 21,
+          "player_id": "asp_20f91318559b4cdb804d369e91d70ce7",
+          "player_name": "G. Rusev",
+          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
+          "team_name": "CSKA 1948 Sofia",
+          "value": 3
+        },
+        {
+          "rank": 22,
           "player_id": "asp_c4441b9c74ea4a45883148ff8f6e93f6",
           "player_name": "L. Godoy",
           "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
@@ -806,7 +814,7 @@
           "value": 3
         },
         {
-          "rank": 22,
+          "rank": 23,
           "player_id": "asp_184a89e400ac452aba9bab4f2fb4db3f",
           "player_name": "J. Saint-Louis",
           "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
@@ -814,7 +822,15 @@
           "value": 2
         },
         {
-          "rank": 23,
+          "rank": 24,
+          "player_id": "asp_58c5fbada76d4103824d30ad7c4e4179",
+          "player_name": "Umarbaev Parvizdzhon",
+          "team_id": "ast_85946b39587d452881f2372f8d8677f1",
+          "team_name": "Lok. Plovdiv",
+          "value": 2
+        },
+        {
+          "rank": 25,
           "player_id": "asp_66334368b9154f5ab8bcbe0906de749d",
           "player_name": "M. Smolenski",
           "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
@@ -822,7 +838,7 @@
           "value": 2
         },
         {
-          "rank": 24,
+          "rank": 26,
           "player_id": "asp_5b7b898547d14b289a050ec9c91c2c0e",
           "player_name": "Gigov Filip",
           "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
@@ -830,7 +846,7 @@
           "value": 2
         },
         {
-          "rank": 25,
+          "rank": 27,
           "player_id": "asp_06a6f51e5c634b7381e1af934f87a0f2",
           "player_name": "Detelinov Martin",
           "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
@@ -838,7 +854,7 @@
           "value": 2
         },
         {
-          "rank": 26,
+          "rank": 28,
           "player_id": "asp_cf057a6f5bd246a486fc5a318ef83314",
           "player_name": "S. Delev",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
@@ -846,7 +862,7 @@
           "value": 2
         },
         {
-          "rank": 27,
+          "rank": 29,
           "player_id": "asp_07ab19d6ac084899a5931d63309258f1",
           "player_name": "Kostadinov Vasil",
           "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
@@ -854,7 +870,7 @@
           "value": 2
         },
         {
-          "rank": 28,
+          "rank": 30,
           "player_id": "asp_133d57585f0d4c7293710cdabf0f6c3f",
           "player_name": "Herard Frantzety",
           "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11",
@@ -862,31 +878,7 @@
           "value": 2
         },
         {
-          "rank": 29,
-          "player_id": "asp_7c04c1842f1440908bf12ffd56941b1d",
-          "player_name": "Kazaldzhiev Vasil",
-          "team_id": "ast_941aa3f357384142a24b55e499150344",
-          "team_name": "Slavia Sofia",
-          "value": 2
-        },
-        {
-          "rank": 30,
-          "player_id": "asp_8752e80dfb8048b080e8f1abe7bf3ced",
-          "player_name": "Hanne Boubacar",
-          "team_id": "ast_db1549df19534e9ebdde17a54c470637",
-          "team_name": "Spartak Varna",
-          "value": 2
-        },
-        {
           "rank": 31,
-          "player_id": "asp_b5b4f4d66ff84839b0389e1ecac69c47",
-          "player_name": "A. Vutov",
-          "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
-          "team_name": "Arda",
-          "value": 2
-        },
-        {
-          "rank": 32,
           "player_id": "asp_58a63a3e62ff4c5c97e2d89e5fde2f94",
           "player_name": "Bornosuzov Yoan",
           "team_id": "ast_941aa3f357384142a24b55e499150344",
@@ -894,19 +886,27 @@
           "value": 2
         },
         {
+          "rank": 32,
+          "player_id": "asp_7c04c1842f1440908bf12ffd56941b1d",
+          "player_name": "Kazaldzhiev Vasil",
+          "team_id": "ast_941aa3f357384142a24b55e499150344",
+          "team_name": "Slavia Sofia",
+          "value": 2
+        },
+        {
           "rank": 33,
-          "player_id": "asp_0a10d745a5a14df1a18f15f734275209",
-          "player_name": "Stojanovski Georg",
+          "player_id": "asp_8752e80dfb8048b080e8f1abe7bf3ced",
+          "player_name": "Hanne Boubacar",
           "team_id": "ast_db1549df19534e9ebdde17a54c470637",
           "team_name": "Spartak Varna",
           "value": 2
         },
         {
           "rank": 34,
-          "player_id": "asp_c2283c00b3a14b37a45038884e3d7266",
-          "player_name": "André Bruno",
-          "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
-          "team_name": "CSKA Sofia",
+          "player_id": "asp_b5b4f4d66ff84839b0389e1ecac69c47",
+          "player_name": "A. Vutov",
+          "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
+          "team_name": "Arda",
           "value": 2
         },
         {
@@ -919,6 +919,22 @@
         },
         {
           "rank": 36,
+          "player_id": "asp_0a10d745a5a14df1a18f15f734275209",
+          "player_name": "Stojanovski Georg",
+          "team_id": "ast_db1549df19534e9ebdde17a54c470637",
+          "team_name": "Spartak Varna",
+          "value": 2
+        },
+        {
+          "rank": 37,
+          "player_id": "asp_c2283c00b3a14b37a45038884e3d7266",
+          "player_name": "André Bruno",
+          "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
+          "team_name": "CSKA Sofia",
+          "value": 2
+        },
+        {
+          "rank": 38,
           "player_id": "asp_06faa062f5c1491583c2b991a0b1efe5",
           "player_name": "A. Oko-Flex",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
@@ -926,7 +942,7 @@
           "value": 2
         },
         {
-          "rank": 37,
+          "rank": 39,
           "player_id": "asp_e66ac82048de4718a07f38d8754450be",
           "player_name": "R. Apostolov",
           "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
@@ -934,7 +950,7 @@
           "value": 2
         },
         {
-          "rank": 38,
+          "rank": 40,
           "player_id": "asp_3002f71d922e434db564953614e58444",
           "player_name": "Petar Stanic",
           "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
@@ -942,7 +958,7 @@
           "value": 2
         },
         {
-          "rank": 39,
+          "rank": 41,
           "player_id": "asp_80c23743d3ae480b92ebae8e1216e7e2",
           "player_name": "A. Valino",
           "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
@@ -950,7 +966,7 @@
           "value": 2
         },
         {
-          "rank": 40,
+          "rank": 42,
           "player_id": "asp_5cc462ceb1b64cdb966fbbf52ea175db",
           "player_name": "I. Minchev",
           "team_id": "ast_941aa3f357384142a24b55e499150344",
@@ -958,7 +974,7 @@
           "value": 2
         },
         {
-          "rank": 41,
+          "rank": 43,
           "player_id": "asp_31b864b87618438ab740862f162800a3",
           "player_name": "A. Salido Tajero",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -966,7 +982,7 @@
           "value": 2
         },
         {
-          "rank": 42,
+          "rank": 44,
           "player_id": "asp_a7b8cee275004e9ab7e71ef3d1824cea",
           "player_name": "Yang Ryan",
           "team_id": "ast_85946b39587d452881f2372f8d8677f1",
@@ -974,7 +990,7 @@
           "value": 2
         },
         {
-          "rank": 43,
+          "rank": 45,
           "player_id": "asp_368f2ea3d61348b98a5a5cda9e293310",
           "player_name": "Serginho",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
@@ -982,7 +998,7 @@
           "value": 2
         },
         {
-          "rank": 44,
+          "rank": 46,
           "player_id": "asp_89cafe84983648cd83a7686f01d684d6",
           "player_name": "Aralica Ante",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
@@ -990,7 +1006,7 @@
           "value": 2
         },
         {
-          "rank": 45,
+          "rank": 47,
           "player_id": "asp_fdc2e98a73db4eacb551910d66bc9cdb",
           "player_name": "Caruzo Caue",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
@@ -998,7 +1014,7 @@
           "value": 1
         },
         {
-          "rank": 46,
+          "rank": 48,
           "player_id": "asp_3a6f649e96a74fffbb17957f61233784",
           "player_name": "Jean-Philippe Gbamin",
           "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
@@ -1006,7 +1022,7 @@
           "value": 1
         },
         {
-          "rank": 47,
+          "rank": 49,
           "player_id": "asp_1261410c602e4e3fa49c1245ad1c52f3",
           "player_name": "Marcus Erick",
           "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
@@ -1014,27 +1030,11 @@
           "value": 1
         },
         {
-          "rank": 48,
+          "rank": 50,
           "player_id": "asp_adbf358fba8842f0954f0e26eadcf4dd",
           "player_name": "Mehdi Moubarik",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
           "team_name": "Levski Sofia",
-          "value": 1
-        },
-        {
-          "rank": 49,
-          "player_id": "asp_393c26ff4f174d00bc98707eaa9cfac7",
-          "player_name": "Algarra Carlos",
-          "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
-          "team_name": "Botev 1912 Plovdiv",
-          "value": 1
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_2f695b3c03c14512a4e7cc0d5c3411a0",
-          "player_name": "S. Kovachev",
-          "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
-          "team_name": "Arda",
           "value": 1
         }
       ],
@@ -1049,11 +1049,11 @@
         },
         {
           "rank": 2,
-          "player_id": "asp_3bfb77735a764139bfd196c2539fd921",
-          "player_name": "埃利亚斯·弗朗哥",
-          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
-          "team_name": "索非亚CSKA 1948",
-          "value": 6
+          "player_id": "asp_3dad0d962cca407e94e4e80751f5be3a",
+          "player_name": "阿森·昌达罗夫",
+          "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
+          "team_name": "博特夫普洛夫迪夫",
+          "value": 7
         },
         {
           "rank": 3,
@@ -1073,6 +1073,14 @@
         },
         {
           "rank": 5,
+          "player_id": "asp_3bfb77735a764139bfd196c2539fd921",
+          "player_name": "埃利亚斯·弗朗哥",
+          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
+          "team_name": "索非亚CSKA 1948",
+          "value": 6
+        },
+        {
+          "rank": 6,
           "player_id": "asp_cc875a66d3cd4541a5bcc0e1c5781a47",
           "player_name": "伊瓦伊洛·乔切夫",
           "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
@@ -1080,7 +1088,7 @@
           "value": 6
         },
         {
-          "rank": 6,
+          "rank": 7,
           "player_id": "asp_675363aa4c6240ca826d661888138114",
           "player_name": "Pittas Ioannis",
           "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
@@ -1088,23 +1096,7 @@
           "value": 6
         },
         {
-          "rank": 7,
-          "player_id": "asp_1354c6c28ad241a0964412637ab220bf",
-          "player_name": "弗雷德里克",
-          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
-          "team_name": "索非亚CSKA 1948",
-          "value": 5
-        },
-        {
           "rank": 8,
-          "player_id": "asp_3dad0d962cca407e94e4e80751f5be3a",
-          "player_name": "阿森·昌达罗夫",
-          "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
-          "team_name": "博特夫普洛夫迪夫",
-          "value": 5
-        },
-        {
-          "rank": 9,
           "player_id": "asp_8c8c4d96e2514068be136785ea680bf6",
           "player_name": "伯纳德·特克佩特",
           "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
@@ -1112,7 +1104,23 @@
           "value": 5
         },
         {
+          "rank": 9,
+          "player_id": "asp_1354c6c28ad241a0964412637ab220bf",
+          "player_name": "弗雷德里克",
+          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
+          "team_name": "索非亚CSKA 1948",
+          "value": 5
+        },
+        {
           "rank": 10,
+          "player_id": "asp_73e447f9b4d644449dc03045e6b71e2a",
+          "player_name": "G. 拉扎罗夫",
+          "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
+          "team_name": "切尔诺莫雷",
+          "value": 4
+        },
+        {
+          "rank": 11,
           "player_id": "asp_363c0ac4ac3c41fea9afae689667d694",
           "player_name": "马斯科特",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -1120,7 +1128,7 @@
           "value": 4
         },
         {
-          "rank": 11,
+          "rank": 12,
           "player_id": "asp_8d076e17431d4990a6dbcd6ce88ec877",
           "player_name": "M. 迪亚洛",
           "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
@@ -1128,7 +1136,7 @@
           "value": 4
         },
         {
-          "rank": 12,
+          "rank": 13,
           "player_id": "asp_3b3a9ba6577c4d93a310873e90c9c623",
           "player_name": "塞缪尔·卡卢",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -1136,7 +1144,7 @@
           "value": 4
         },
         {
-          "rank": 13,
+          "rank": 14,
           "player_id": "asp_cacd8f22f6274bb1932121c655418690",
           "player_name": "比尔森特·卡拉加伦",
           "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
@@ -1144,7 +1152,7 @@
           "value": 4
         },
         {
-          "rank": 14,
+          "rank": 15,
           "player_id": "asp_aed9be6f713e4e51bd485d70dab05095",
           "player_name": "S. 茨索诺夫",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -1152,7 +1160,7 @@
           "value": 4
         },
         {
-          "rank": 15,
+          "rank": 16,
           "player_id": "asp_d9e7edc0e28d4d7790f514483817b3e9",
           "player_name": "毛罗·罗德里格斯",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -1160,7 +1168,7 @@
           "value": 3
         },
         {
-          "rank": 16,
+          "rank": 17,
           "player_id": "asp_c6620433e5f34f4686d1c3fe899f237a",
           "player_name": "胡安·佩雷亚",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
@@ -1168,7 +1176,7 @@
           "value": 3
         },
         {
-          "rank": 17,
+          "rank": 18,
           "player_id": "asp_760fb00a9e9e49f1975eece6999f42a7",
           "player_name": "雷纳尔多",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
@@ -1176,23 +1184,7 @@
           "value": 3
         },
         {
-          "rank": 18,
-          "player_id": "asp_73e447f9b4d644449dc03045e6b71e2a",
-          "player_name": "G. 拉扎罗夫",
-          "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
-          "team_name": "切尔诺莫雷",
-          "value": 3
-        },
-        {
           "rank": 19,
-          "player_id": "asp_20f91318559b4cdb804d369e91d70ce7",
-          "player_name": "乔治·鲁塞夫",
-          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
-          "team_name": "索非亚CSKA 1948",
-          "value": 3
-        },
-        {
-          "rank": 20,
           "player_id": "asp_452b7b73394c47eea45e498f67bb65b1",
           "player_name": "迪米塔尔·科斯塔季诺夫",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
@@ -1200,7 +1192,23 @@
           "value": 3
         },
         {
+          "rank": 20,
+          "player_id": "asp_55326663cc6f4dab89ba6b4c0e6c3033",
+          "player_name": "塞尔索·西德尼",
+          "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
+          "team_name": "切尔诺莫雷",
+          "value": 3
+        },
+        {
           "rank": 21,
+          "player_id": "asp_20f91318559b4cdb804d369e91d70ce7",
+          "player_name": "乔治·鲁塞夫",
+          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
+          "team_name": "索非亚CSKA 1948",
+          "value": 3
+        },
+        {
+          "rank": 22,
           "player_id": "asp_c4441b9c74ea4a45883148ff8f6e93f6",
           "player_name": "莱安德罗·戈多伊",
           "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
@@ -1208,7 +1216,7 @@
           "value": 3
         },
         {
-          "rank": 22,
+          "rank": 23,
           "player_id": "asp_184a89e400ac452aba9bab4f2fb4db3f",
           "player_name": "乔丹·圣路易斯",
           "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
@@ -1216,7 +1224,15 @@
           "value": 2
         },
         {
-          "rank": 23,
+          "rank": 24,
+          "player_id": "asp_58c5fbada76d4103824d30ad7c4e4179",
+          "player_name": "帕尔维兹宗·乌马尔巴耶夫",
+          "team_id": "ast_85946b39587d452881f2372f8d8677f1",
+          "team_name": "普罗夫迪夫火车头",
+          "value": 2
+        },
+        {
+          "rank": 25,
           "player_id": "asp_66334368b9154f5ab8bcbe0906de749d",
           "player_name": "马丁·斯莫伦斯基",
           "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
@@ -1224,7 +1240,7 @@
           "value": 2
         },
         {
-          "rank": 24,
+          "rank": 26,
           "player_id": "asp_5b7b898547d14b289a050ec9c91c2c0e",
           "player_name": "F. 吉戈夫",
           "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
@@ -1232,7 +1248,7 @@
           "value": 2
         },
         {
-          "rank": 25,
+          "rank": 27,
           "player_id": "asp_06a6f51e5c634b7381e1af934f87a0f2",
           "player_name": "马丁·佩特科夫",
           "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
@@ -1240,7 +1256,7 @@
           "value": 2
         },
         {
-          "rank": 26,
+          "rank": 28,
           "player_id": "asp_cf057a6f5bd246a486fc5a318ef83314",
           "player_name": "斯帕斯·德列夫",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
@@ -1248,7 +1264,7 @@
           "value": 2
         },
         {
-          "rank": 27,
+          "rank": 29,
           "player_id": "asp_07ab19d6ac084899a5931d63309258f1",
           "player_name": "瓦西尔·帕纳约托夫",
           "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
@@ -1256,7 +1272,7 @@
           "value": 2
         },
         {
-          "rank": 28,
+          "rank": 30,
           "player_id": "asp_133d57585f0d4c7293710cdabf0f6c3f",
           "player_name": "弗朗茨提·赫拉德",
           "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11",
@@ -1264,31 +1280,7 @@
           "value": 2
         },
         {
-          "rank": 29,
-          "player_id": "asp_7c04c1842f1440908bf12ffd56941b1d",
-          "player_name": "V. 卡扎尔德吉耶夫",
-          "team_id": "ast_941aa3f357384142a24b55e499150344",
-          "team_name": "索非亚斯拉维亚",
-          "value": 2
-        },
-        {
-          "rank": 30,
-          "player_id": "asp_8752e80dfb8048b080e8f1abe7bf3ced",
-          "player_name": "布巴卡尔·哈内",
-          "team_id": "ast_db1549df19534e9ebdde17a54c470637",
-          "team_name": "斯巴达克瓦尔纳",
-          "value": 2
-        },
-        {
           "rank": 31,
-          "player_id": "asp_b5b4f4d66ff84839b0389e1ecac69c47",
-          "player_name": "安东尼奥·武托夫",
-          "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
-          "team_name": "阿尔达",
-          "value": 2
-        },
-        {
-          "rank": 32,
           "player_id": "asp_58a63a3e62ff4c5c97e2d89e5fde2f94",
           "player_name": "Bornosuzov Yoan",
           "team_id": "ast_941aa3f357384142a24b55e499150344",
@@ -1296,19 +1288,27 @@
           "value": 2
         },
         {
+          "rank": 32,
+          "player_id": "asp_7c04c1842f1440908bf12ffd56941b1d",
+          "player_name": "V. 卡扎尔德吉耶夫",
+          "team_id": "ast_941aa3f357384142a24b55e499150344",
+          "team_name": "索非亚斯拉维亚",
+          "value": 2
+        },
+        {
           "rank": 33,
-          "player_id": "asp_0a10d745a5a14df1a18f15f734275209",
-          "player_name": "乔治·斯托扬诺夫斯基",
+          "player_id": "asp_8752e80dfb8048b080e8f1abe7bf3ced",
+          "player_name": "布巴卡尔·哈内",
           "team_id": "ast_db1549df19534e9ebdde17a54c470637",
           "team_name": "斯巴达克瓦尔纳",
           "value": 2
         },
         {
           "rank": 34,
-          "player_id": "asp_c2283c00b3a14b37a45038884e3d7266",
-          "player_name": "布鲁诺·若尔当",
-          "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
-          "team_name": "索非亚中央陆军",
+          "player_id": "asp_b5b4f4d66ff84839b0389e1ecac69c47",
+          "player_name": "安东尼奥·武托夫",
+          "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
+          "team_name": "阿尔达",
           "value": 2
         },
         {
@@ -1321,6 +1321,22 @@
         },
         {
           "rank": 36,
+          "player_id": "asp_0a10d745a5a14df1a18f15f734275209",
+          "player_name": "乔治·斯托扬诺夫斯基",
+          "team_id": "ast_db1549df19534e9ebdde17a54c470637",
+          "team_name": "斯巴达克瓦尔纳",
+          "value": 2
+        },
+        {
+          "rank": 37,
+          "player_id": "asp_c2283c00b3a14b37a45038884e3d7266",
+          "player_name": "布鲁诺·若尔当",
+          "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
+          "team_name": "索非亚中央陆军",
+          "value": 2
+        },
+        {
+          "rank": 38,
           "player_id": "asp_06faa062f5c1491583c2b991a0b1efe5",
           "player_name": "阿姆斯特朗·奥科-弗莱克斯",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
@@ -1328,7 +1344,7 @@
           "value": 2
         },
         {
-          "rank": 37,
+          "rank": 39,
           "player_id": "asp_e66ac82048de4718a07f38d8754450be",
           "player_name": "拉多斯拉夫·阿波斯托洛夫",
           "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
@@ -1336,7 +1352,7 @@
           "value": 2
         },
         {
-          "rank": 38,
+          "rank": 40,
           "player_id": "asp_3002f71d922e434db564953614e58444",
           "player_name": "佩塔尔·斯塔尼奇",
           "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
@@ -1344,7 +1360,7 @@
           "value": 2
         },
         {
-          "rank": 39,
+          "rank": 41,
           "player_id": "asp_80c23743d3ae480b92ebae8e1216e7e2",
           "player_name": "亚历山大·瓦利诺",
           "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
@@ -1352,7 +1368,7 @@
           "value": 2
         },
         {
-          "rank": 40,
+          "rank": 42,
           "player_id": "asp_5cc462ceb1b64cdb966fbbf52ea175db",
           "player_name": "伊万·敏切夫",
           "team_id": "ast_941aa3f357384142a24b55e499150344",
@@ -1360,7 +1376,7 @@
           "value": 2
         },
         {
-          "rank": 41,
+          "rank": 43,
           "player_id": "asp_31b864b87618438ab740862f162800a3",
           "player_name": "阿尔贝托·萨利多·塔赫罗",
           "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
@@ -1368,7 +1384,7 @@
           "value": 2
         },
         {
-          "rank": 42,
+          "rank": 44,
           "player_id": "asp_a7b8cee275004e9ab7e71ef3d1824cea",
           "player_name": "瑞安·莱顿",
           "team_id": "ast_85946b39587d452881f2372f8d8677f1",
@@ -1376,7 +1392,7 @@
           "value": 2
         },
         {
-          "rank": 43,
+          "rank": 45,
           "player_id": "asp_368f2ea3d61348b98a5a5cda9e293310",
           "player_name": "塞尔吉尼奥",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
@@ -1384,7 +1400,7 @@
           "value": 2
         },
         {
-          "rank": 44,
+          "rank": 46,
           "player_id": "asp_89cafe84983648cd83a7686f01d684d6",
           "player_name": "安特·阿拉利卡",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
@@ -1392,7 +1408,7 @@
           "value": 2
         },
         {
-          "rank": 45,
+          "rank": 47,
           "player_id": "asp_fdc2e98a73db4eacb551910d66bc9cdb",
           "player_name": "Caruzo Caue",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
@@ -1400,7 +1416,7 @@
           "value": 1
         },
         {
-          "rank": 46,
+          "rank": 48,
           "player_id": "asp_3a6f649e96a74fffbb17957f61233784",
           "player_name": "让-菲利普·吉巴明",
           "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
@@ -1408,7 +1424,7 @@
           "value": 1
         },
         {
-          "rank": 47,
+          "rank": 49,
           "player_id": "asp_1261410c602e4e3fa49c1245ad1c52f3",
           "player_name": "马库斯·埃里克",
           "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
@@ -1416,27 +1432,11 @@
           "value": 1
         },
         {
-          "rank": 48,
+          "rank": 50,
           "player_id": "asp_adbf358fba8842f0954f0e26eadcf4dd",
           "player_name": "梅赫迪·穆巴里克",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918",
           "team_name": "列夫斯基索非亚",
-          "value": 1
-        },
-        {
-          "rank": 49,
-          "player_id": "asp_393c26ff4f174d00bc98707eaa9cfac7",
-          "player_name": "卡洛斯·阿尔加拉·洛佩斯",
-          "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
-          "team_name": "博特夫普洛夫迪夫",
-          "value": 1
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_2f695b3c03c14512a4e7cc0d5c3411a0",
-          "player_name": "斯维特斯拉夫·科瓦切夫",
-          "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f",
-          "team_name": "阿尔达",
           "value": 1
         }
       ]
@@ -4481,7 +4481,7 @@
         "match_id": "as_0325a4a2018a41a7af95eed86740cd20",
         "date": "2026-12-01",
         "time": "16:30",
-        "status": "Not Started",
+        "status": "16:30",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
@@ -4493,51 +4493,13 @@
           "name": "索非亚中央陆军",
           "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9"
         },
-        "ht_score": "-",
-        "venue": "城市体育场",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_1897edb0cedc45ada49c96bf461a54c0",
-        "date": "2026-11-29",
-        "time": "11:30",
-        "status": "11:30",
-        "league": "保加利亚甲级联赛",
-        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
-        "season": "2026/2027",
-        "home": {
-          "name": "阿尔达",
-          "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f"
-        },
-        "away": {
-          "name": "索非亚CSKA 1948",
-          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_6892eeb305b24d9d80eb19519aec4d41",
-        "date": "2026-11-29",
-        "time": "13:15",
-        "status": "13:15",
-        "league": "保加利亚甲级联赛",
-        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
-        "season": "2026/2027",
-        "home": {
-          "name": "博特夫弗拉察",
-          "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde"
-        },
-        "away": {
-          "name": "卢多戈雷茨",
-          "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba"
-        },
         "venue": ""
       },
       {
         "match_id": "as_a255e3d343a4461cbf7c2da0f8665554",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "time": "14:00",
-        "status": "14:00",
+        "status": "Postp.",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
@@ -4549,7 +4511,48 @@
           "name": "列夫斯基索非亚",
           "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918"
         },
-        "venue": ""
+        "venue": "",
+        "status_label": "延期"
+      },
+      {
+        "match_id": "as_1897edb0cedc45ada49c96bf461a54c0",
+        "date": "2026-11-29",
+        "time": "11:30",
+        "status": "FT",
+        "league": "保加利亚甲级联赛",
+        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
+        "season": "2026/2027",
+        "home": {
+          "name": "阿尔达",
+          "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f"
+        },
+        "away": {
+          "name": "索非亚CSKA 1948",
+          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92"
+        },
+        "ht_score": "2-1",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
+      },
+      {
+        "match_id": "as_6892eeb305b24d9d80eb19519aec4d41",
+        "date": "2026-11-29",
+        "time": "13:15",
+        "status": "Postp.",
+        "league": "保加利亚甲级联赛",
+        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
+        "season": "2026/2027",
+        "home": {
+          "name": "博特夫弗拉察",
+          "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde"
+        },
+        "away": {
+          "name": "卢多戈雷茨",
+          "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba"
+        },
+        "venue": "",
+        "status_label": "延期"
       },
       {
         "match_id": "as_2405792488b74515aa4a2fd5d0e8667c",
@@ -4569,7 +4572,7 @@
         },
         "ht_score": "3-0",
         "reg_score": "4-2",
-        "venue": "",
+        "venue": "Ticha",
         "status_label": "完场"
       },
       {
@@ -4590,7 +4593,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "1-0",
-        "venue": "",
+        "venue": "Hristo Bonev",
         "status_label": "完场"
       },
       {
@@ -6964,7 +6967,7 @@
         "match_id": "as_0325a4a2018a41a7af95eed86740cd20",
         "date": "2026-12-01",
         "time": "16:30",
-        "status": "Not Started",
+        "status": "16:30",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
@@ -6976,35 +6979,15 @@
           "name": "索非亚中央陆军",
           "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9"
         },
-        "ht_score": "-",
-        "venue": "城市体育场",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_f95e236d6c504f8daf0f7b484aa1b377",
-        "date": "2026-11-29",
-        "time": "13:15",
-        "status": "13:15",
-        "league": "保加利亚甲级联赛",
-        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
-        "home": {
-          "name": "博特夫弗拉察",
-          "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde"
-        },
-        "away": {
-          "name": "卢多戈雷茨",
-          "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba"
-        },
         "venue": ""
       },
       {
-        "match_id": "as_a255e3d343a4461cbf7c2da0f8665554",
-        "date": "2026-11-29",
+        "match_id": "as_84d8a9be09314f0e995ff28c81e1850b",
+        "date": "2026-11-30",
         "time": "14:00",
         "status": "14:00",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
-        "season": "2026/2027",
         "home": {
           "name": "塞普特姆夫里·索非亚",
           "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11"
@@ -7016,40 +6999,23 @@
         "venue": ""
       },
       {
-        "match_id": "as_6892eeb305b24d9d80eb19519aec4d41",
-        "date": "2026-11-29",
-        "time": "13:15",
-        "status": "13:15",
+        "match_id": "as_a255e3d343a4461cbf7c2da0f8665554",
+        "date": "2026-11-30",
+        "time": "14:00",
+        "status": "Postp.",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
         "home": {
-          "name": "博特夫弗拉察",
-          "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde"
+          "name": "塞普特姆夫里·索非亚",
+          "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11"
         },
         "away": {
-          "name": "卢多戈雷茨",
-          "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba"
+          "name": "列夫斯基索非亚",
+          "team_id": "ast_0d19b8082c2d41f5b46de0fd986b1918"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_1897edb0cedc45ada49c96bf461a54c0",
-        "date": "2026-11-29",
-        "time": "11:30",
-        "status": "11:30",
-        "league": "保加利亚甲级联赛",
-        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
-        "season": "2026/2027",
-        "home": {
-          "name": "阿尔达",
-          "team_id": "ast_19969eb9f0d947849f1c84c1224eae4f"
-        },
-        "away": {
-          "name": "索非亚CSKA 1948",
-          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92"
-        },
-        "venue": ""
+        "venue": "",
+        "status_label": "延期"
       }
     ]
   },
@@ -12465,13 +12431,13 @@
     }
   },
   "stats": {
-    "matches_completed": 107,
-    "total_goals": 282,
+    "matches_completed": 108,
+    "total_goals": 285,
     "avg_goals_per_match": 2.64,
-    "home_wins": 46,
+    "home_wins": 47,
     "draws": 31,
     "away_wins": 30,
-    "home_win_pct": 43.0,
+    "home_win_pct": 43.5,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -12832,11 +12798,11 @@
           },
           {
             "rank": 2,
-            "player_id": "asp_3bfb77735a764139bfd196c2539fd921",
-            "player_name": "Franco Elias",
-            "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
-            "team_name": "CSKA 1948 Sofia",
-            "value": 6
+            "player_id": "asp_3dad0d962cca407e94e4e80751f5be3a",
+            "player_name": "Rumenov Asen",
+            "team_id": "ast_e48be6cf796c414db9fc7568286fb6b8",
+            "team_name": "Botev 1912 Plovdiv",
+            "value": 7
           },
           {
             "rank": 3,
@@ -13269,7 +13235,7 @@
     "teams_all_time": 48,
     "standings_rows_current": 14,
     "matches_current_season": 182,
-    "upcoming_matches": 13
+    "upcoming_matches": 11
   },
-  "updated_at": "2026/11/29"
+  "updated_at": "2026/11/30"
 }

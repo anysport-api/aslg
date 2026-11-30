@@ -292,18 +292,32 @@
         "position": 12,
         "team_id": "ast_e8b68cdeca984c4b8fd2cda5dc07b40e",
         "team": "Borneo",
-        "played": 10,
-        "wins": 3,
+        "played": 11,
+        "wins": 4,
         "draws": 2,
         "losses": 5,
-        "goals_for": 10,
-        "goals_against": 13,
-        "goal_difference": -3,
-        "points": 11,
-        "form": "LDDLW"
+        "goals_for": 13,
+        "goals_against": 15,
+        "goal_difference": -2,
+        "points": 14,
+        "form": "WLDDL"
       },
       {
         "position": 13,
+        "team_id": "ast_609298fe9f334661be65776c014bb87d",
+        "team": "Persik Kediri",
+        "played": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 6,
+        "goals_for": 13,
+        "goals_against": 19,
+        "goal_difference": -6,
+        "points": 11,
+        "form": "LDLLL"
+      },
+      {
+        "position": 14,
         "team_id": "ast_1238ef882c50450685039cf8c36c2c05",
         "team": "PSM Makassar",
         "played": 11,
@@ -315,20 +329,6 @@
         "goal_difference": -7,
         "points": 11,
         "form": "LDDLD"
-      },
-      {
-        "position": 14,
-        "team_id": "ast_609298fe9f334661be65776c014bb87d",
-        "team": "Persik Kediri",
-        "played": 10,
-        "wins": 3,
-        "draws": 2,
-        "losses": 5,
-        "goals_for": 11,
-        "goals_against": 16,
-        "goal_difference": -5,
-        "points": 11,
-        "form": "DLLLW"
       },
       {
         "position": 15,
@@ -557,19 +557,34 @@
         "position": 12,
         "team_id": "ast_e8b68cdeca984c4b8fd2cda5dc07b40e",
         "team": "婆罗洲",
-        "played": 10,
-        "wins": 3,
+        "played": 11,
+        "wins": 4,
         "draws": 2,
         "losses": 5,
-        "goals_for": 10,
-        "goals_against": 13,
-        "goal_difference": -3,
-        "points": 11,
-        "form": "LDDLW",
-        "form_label": "负平平负胜"
+        "goals_for": 13,
+        "goals_against": 15,
+        "goal_difference": -2,
+        "points": 14,
+        "form": "WLDDL",
+        "form_label": "胜负平平负"
       },
       {
         "position": 13,
+        "team_id": "ast_609298fe9f334661be65776c014bb87d",
+        "team": "普斯基克迪里",
+        "played": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 6,
+        "goals_for": 13,
+        "goals_against": 19,
+        "goal_difference": -6,
+        "points": 11,
+        "form": "LDLLL",
+        "form_label": "负平负负负"
+      },
+      {
+        "position": 14,
         "team_id": "ast_1238ef882c50450685039cf8c36c2c05",
         "team": "PSM",
         "played": 11,
@@ -582,21 +597,6 @@
         "points": 11,
         "form": "LDDLD",
         "form_label": "负平平负平"
-      },
-      {
-        "position": 14,
-        "team_id": "ast_609298fe9f334661be65776c014bb87d",
-        "team": "普斯基克迪里",
-        "played": 10,
-        "wins": 3,
-        "draws": 2,
-        "losses": 5,
-        "goals_for": 11,
-        "goals_against": 16,
-        "goal_difference": -5,
-        "points": 11,
-        "form": "DLLLW",
-        "form_label": "平负负负胜"
       },
       {
         "position": 15,
@@ -4821,7 +4821,7 @@
         "match_id": "as_d979ac57d1dc44319f332621978fb131",
         "date": "2026-11-29",
         "time": "12:00",
-        "status": "12:00",
+        "status": "FT",
         "league": "印度尼西亚超级联赛",
         "league_id": "asl_9cc3dc680dd24b129335766fc580bfea",
         "season": "2026/2027",
@@ -4833,7 +4833,10 @@
           "name": "普斯基克迪里",
           "team_id": "ast_609298fe9f334661be65776c014bb87d"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "3-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_07565885344443699502fe397762afbe",
@@ -4895,7 +4898,7 @@
         },
         "ht_score": "3-1",
         "reg_score": "4-2",
-        "venue": "",
+        "venue": "Stadion Sriwedari",
         "status_label": "完场"
       },
       {
@@ -4916,7 +4919,7 @@
         },
         "ht_score": "1-0",
         "reg_score": "4-0",
-        "venue": "",
+        "venue": "Kapten I Wayan Dipta Stadium",
         "status_label": "完场"
       },
       {
@@ -4937,7 +4940,7 @@
         },
         "ht_score": "1-0",
         "reg_score": "2-1",
-        "venue": "",
+        "venue": "Mandala Krida Stadium",
         "status_label": "完场"
       },
       {
@@ -4958,7 +4961,7 @@
         },
         "ht_score": "0-2",
         "reg_score": "0-3",
-        "venue": "",
+        "venue": "Gelora BJ Habibie",
         "status_label": "完场"
       },
       {
@@ -4979,7 +4982,7 @@
         },
         "ht_score": "1-0",
         "reg_score": "2-2",
-        "venue": "",
+        "venue": "Gelora Ratu Pamelingan Stadium",
         "status_label": "完场"
       },
       {
@@ -5000,7 +5003,7 @@
         },
         "ht_score": "2-0",
         "reg_score": "5-1",
-        "venue": "",
+        "venue": "Bung Karno Stadium",
         "status_label": "完场"
       },
       {
@@ -6896,6 +6899,26 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_e4f70bc934e848a4b2910b73391251f8",
+        "date": "2027-01-14",
+        "time": "08:30",
+        "status": "Not Started",
+        "league": "印度尼西亚超级联赛",
+        "league_id": "asl_9cc3dc680dd24b129335766fc580bfea",
+        "season": "2026/2027",
+        "home": {
+          "name": "普斯比",
+          "team_id": "ast_3e9ead8b24484b31a4775b5f9ed1fee3"
+        },
+        "away": {
+          "name": "婆罗洲",
+          "team_id": "ast_e8b68cdeca984c4b8fd2cda5dc07b40e"
+        },
+        "ht_score": "-",
+        "venue": "Gelora Bandung Lautan Api Stadium",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_8be6b7bfdeff4808ba5cfc62fafd15ab",
         "date": "2026-12-28",
         "time": "12:00",
@@ -7873,26 +7896,6 @@
         },
         "ht_score": "-",
         "venue": "Gelora Bumi Kartini Stadium",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_1a9703a87f6043c088d03ddb17d4b186",
-        "date": "2026-12-04",
-        "time": "12:00",
-        "status": "Not Started",
-        "league": "印度尼西亚超级联赛",
-        "league_id": "asl_9cc3dc680dd24b129335766fc580bfea",
-        "season": "2026/2027",
-        "home": {
-          "name": "巴扬卡拉",
-          "team_id": "ast_5ed80274f86e4823982935c28dd0099e"
-        },
-        "away": {
-          "name": "普斯贾",
-          "team_id": "ast_f7772b1567d043e6a98987f36ee13b80"
-        },
-        "ht_score": "-",
-        "venue": "Sumpah Pemuda",
         "status_label": "未开赛"
       }
     ]
@@ -12151,13 +12154,13 @@
     }
   },
   "stats": {
-    "matches_completed": 98,
-    "total_goals": 281,
-    "avg_goals_per_match": 2.87,
-    "home_wins": 50,
+    "matches_completed": 99,
+    "total_goals": 286,
+    "avg_goals_per_match": 2.89,
+    "home_wins": 51,
     "draws": 25,
     "away_wins": 23,
-    "home_win_pct": 51.0,
+    "home_win_pct": 51.5,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -12944,5 +12947,5 @@
     "matches_current_season": 306,
     "upcoming_matches": 50
   },
-  "updated_at": "2026/11/29"
+  "updated_at": "2026/11/30"
 }

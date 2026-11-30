@@ -142,6 +142,20 @@
     "en": [
       {
         "position": 1,
+        "team_id": "ast_d903c3b71e49483297569c58ce1d4b07",
+        "team": "Pruszkow",
+        "played": 18,
+        "wins": 11,
+        "draws": 5,
+        "losses": 2,
+        "goals_for": 32,
+        "goals_against": 19,
+        "goal_difference": 13,
+        "points": 38,
+        "form": "WDDDL"
+      },
+      {
+        "position": 2,
         "team_id": "ast_4d116fa5e8f84a4d9fa1ac90781a9e9f",
         "team": "Leczna",
         "played": 18,
@@ -153,20 +167,6 @@
         "goal_difference": 19,
         "points": 35,
         "form": "WLWWW"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_d903c3b71e49483297569c58ce1d4b07",
-        "team": "Pruszkow",
-        "played": 17,
-        "wins": 10,
-        "draws": 5,
-        "losses": 2,
-        "goals_for": 31,
-        "goals_against": 19,
-        "goal_difference": 12,
-        "points": 35,
-        "form": "DDDLW"
       },
       {
         "position": 3,
@@ -212,6 +212,20 @@
       },
       {
         "position": 6,
+        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
+        "team": "Sandecja Nowy S.",
+        "played": 17,
+        "wins": 7,
+        "draws": 5,
+        "losses": 5,
+        "goals_for": 24,
+        "goals_against": 20,
+        "goal_difference": 4,
+        "points": 26,
+        "form": "WDLWL"
+      },
+      {
+        "position": 7,
         "team_id": "ast_f725bc52b4564d89ba21390dbe5ecb9c",
         "team": "Podhale Nowy Targ",
         "played": 18,
@@ -225,7 +239,7 @@
         "form": "DLWDD"
       },
       {
-        "position": 7,
+        "position": 8,
         "team_id": "ast_2fe961690fb648d693ef0f0327c9dad2",
         "team": "Zielona Gora",
         "played": 17,
@@ -239,7 +253,7 @@
         "form": "DWWWL"
       },
       {
-        "position": 8,
+        "position": 9,
         "team_id": "ast_20eb646f708c4ac9b453bce57f17c3be",
         "team": "Ol. Grudziadz",
         "played": 17,
@@ -253,7 +267,7 @@
         "form": "WDLLW"
       },
       {
-        "position": 9,
+        "position": 10,
         "team_id": "ast_10fe21b099774a4e8fdbc47acfb7e9e1",
         "team": "S. Wola",
         "played": 18,
@@ -265,20 +279,6 @@
         "goal_difference": -2,
         "points": 26,
         "form": "WWDLL"
-      },
-      {
-        "position": 10,
-        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
-        "team": "Sandecja Nowy S.",
-        "played": 16,
-        "wins": 6,
-        "draws": 5,
-        "losses": 5,
-        "goals_for": 23,
-        "goals_against": 20,
-        "goal_difference": 3,
-        "points": 23,
-        "form": "DLWLW"
       },
       {
         "position": 11,
@@ -298,15 +298,15 @@
         "position": 12,
         "team_id": "ast_d6bbf072968d4c348c9485283f8e9cb9",
         "team": "Hutnik Krakow",
-        "played": 17,
+        "played": 18,
         "wins": 6,
         "draws": 4,
-        "losses": 7,
+        "losses": 8,
         "goals_for": 25,
-        "goals_against": 24,
-        "goal_difference": 1,
+        "goals_against": 25,
+        "goal_difference": 0,
         "points": 22,
-        "form": "DLLWL"
+        "form": "LDLLW"
       },
       {
         "position": 13,
@@ -382,20 +382,35 @@
         "position": 18,
         "team_id": "ast_abef4f5e7f444d85aa2c565c1f56ebcb",
         "team": "R. Rzeszow",
-        "played": 17,
+        "played": 18,
         "wins": 0,
         "draws": 8,
-        "losses": 9,
+        "losses": 10,
         "goals_for": 11,
-        "goals_against": 27,
-        "goal_difference": -16,
+        "goals_against": 28,
+        "goal_difference": -17,
         "points": 8,
-        "form": "DDLLD"
+        "form": "LDDLL"
       }
     ],
     "zh": [
       {
         "position": 1,
+        "team_id": "ast_d903c3b71e49483297569c58ce1d4b07",
+        "team": "普鲁什科夫",
+        "played": 18,
+        "wins": 11,
+        "draws": 5,
+        "losses": 2,
+        "goals_for": 32,
+        "goals_against": 19,
+        "goal_difference": 13,
+        "points": 38,
+        "form": "WDDDL",
+        "form_label": "胜平平平负"
+      },
+      {
+        "position": 2,
         "team_id": "ast_4d116fa5e8f84a4d9fa1ac90781a9e9f",
         "team": "莱赫兹纳",
         "played": 18,
@@ -408,21 +423,6 @@
         "points": 35,
         "form": "WLWWW",
         "form_label": "胜负胜胜胜"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_d903c3b71e49483297569c58ce1d4b07",
-        "team": "普鲁什科夫",
-        "played": 17,
-        "wins": 10,
-        "draws": 5,
-        "losses": 2,
-        "goals_for": 31,
-        "goals_against": 19,
-        "goal_difference": 12,
-        "points": 35,
-        "form": "DDDLW",
-        "form_label": "平平平负胜"
       },
       {
         "position": 3,
@@ -471,6 +471,21 @@
       },
       {
         "position": 6,
+        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
+        "team": "桑德恰诺维新",
+        "played": 17,
+        "wins": 7,
+        "draws": 5,
+        "losses": 5,
+        "goals_for": 24,
+        "goals_against": 20,
+        "goal_difference": 4,
+        "points": 26,
+        "form": "WDLWL",
+        "form_label": "胜平负胜负"
+      },
+      {
+        "position": 7,
         "team_id": "ast_f725bc52b4564d89ba21390dbe5ecb9c",
         "team": "新塔尔格波德哈莱",
         "played": 18,
@@ -485,7 +500,7 @@
         "form_label": "平负胜平平"
       },
       {
-        "position": 7,
+        "position": 8,
         "team_id": "ast_2fe961690fb648d693ef0f0327c9dad2",
         "team": "齐尔农戈拉",
         "played": 17,
@@ -500,7 +515,7 @@
         "form_label": "平胜胜胜负"
       },
       {
-        "position": 8,
+        "position": 9,
         "team_id": "ast_20eb646f708c4ac9b453bce57f17c3be",
         "team": "格鲁季亚兹奥林匹克",
         "played": 17,
@@ -515,7 +530,7 @@
         "form_label": "胜平负负胜"
       },
       {
-        "position": 9,
+        "position": 10,
         "team_id": "ast_10fe21b099774a4e8fdbc47acfb7e9e1",
         "team": "沃拉",
         "played": 18,
@@ -528,21 +543,6 @@
         "points": 26,
         "form": "WWDLL",
         "form_label": "胜胜平负负"
-      },
-      {
-        "position": 10,
-        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
-        "team": "桑德恰诺维新",
-        "played": 16,
-        "wins": 6,
-        "draws": 5,
-        "losses": 5,
-        "goals_for": 23,
-        "goals_against": 20,
-        "goal_difference": 3,
-        "points": 23,
-        "form": "DLWLW",
-        "form_label": "平负胜负胜"
       },
       {
         "position": 11,
@@ -563,16 +563,16 @@
         "position": 12,
         "team_id": "ast_d6bbf072968d4c348c9485283f8e9cb9",
         "team": "胡特尼克克拉科夫",
-        "played": 17,
+        "played": 18,
         "wins": 6,
         "draws": 4,
-        "losses": 7,
+        "losses": 8,
         "goals_for": 25,
-        "goals_against": 24,
-        "goal_difference": 1,
+        "goals_against": 25,
+        "goal_difference": 0,
         "points": 22,
-        "form": "DLLWL",
-        "form_label": "平负负胜负"
+        "form": "LDLLW",
+        "form_label": "负平负负胜"
       },
       {
         "position": 13,
@@ -653,16 +653,16 @@
         "position": 18,
         "team_id": "ast_abef4f5e7f444d85aa2c565c1f56ebcb",
         "team": "R. 热什佐夫",
-        "played": 17,
+        "played": 18,
         "wins": 0,
         "draws": 8,
-        "losses": 9,
+        "losses": 10,
         "goals_for": 11,
-        "goals_against": 27,
-        "goal_difference": -16,
+        "goals_against": 28,
+        "goal_difference": -17,
         "points": 8,
-        "form": "DDLLD",
-        "form_label": "平平负负平"
+        "form": "LDDLL",
+        "form_label": "负平平负负"
       }
     ]
   },
@@ -3626,7 +3626,7 @@
         "match_id": "as_fbb8f4472c774b7f84373066a054965d",
         "date": "2026-11-29",
         "time": "11:00",
-        "status": "12",
+        "status": "FT",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -3639,8 +3639,9 @@
           "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd"
         },
         "ht_score": "0-0",
-        "reg_score": "0-0",
-        "venue": ""
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_cabface8db5c47abbeb476e6675ba72e",
@@ -3665,7 +3666,7 @@
         "match_id": "as_833a006ded4542e8ad656aaa33f6be97",
         "date": "2026-11-29",
         "time": "14:30",
-        "status": "14:30",
+        "status": "FT",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -3677,7 +3678,10 @@
           "name": "普鲁什科夫",
           "team_id": "ast_d903c3b71e49483297569c58ce1d4b07"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_a3510b72362341c1af310fc6a245d646",
@@ -7174,82 +7178,6 @@
         "ht_score": "-",
         "venue": "",
         "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_833a006ded4542e8ad656aaa33f6be97",
-        "date": "2026-11-29",
-        "time": "14:30",
-        "status": "14:30",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
-        "season": "2026/2027",
-        "home": {
-          "name": "R. 热什佐夫",
-          "team_id": "ast_abef4f5e7f444d85aa2c565c1f56ebcb"
-        },
-        "away": {
-          "name": "普鲁什科夫",
-          "team_id": "ast_d903c3b71e49483297569c58ce1d4b07"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_cabface8db5c47abbeb476e6675ba72e",
-        "date": "2026-11-29",
-        "time": "11:00",
-        "status": "Postp.",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
-        "season": "2026/2027",
-        "home": {
-          "name": "克莱切夫",
-          "team_id": "ast_6cb05acf3e554030806f7ec2df4252ee"
-        },
-        "away": {
-          "name": "扎维沙",
-          "team_id": "ast_a438016db7844fadb2d5ca0a925432d8"
-        },
-        "venue": "",
-        "status_label": "延期"
-      },
-      {
-        "match_id": "as_fbb8f4472c774b7f84373066a054965d",
-        "date": "2026-11-29",
-        "time": "11:00",
-        "status": "12",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
-        "season": "2026/2027",
-        "home": {
-          "name": "胡特尼克克拉科夫",
-          "team_id": "ast_d6bbf072968d4c348c9485283f8e9cb9"
-        },
-        "away": {
-          "name": "桑德恰诺维新",
-          "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd"
-        },
-        "ht_score": "0-0",
-        "reg_score": "0-0",
-        "venue": ""
-      },
-      {
-        "match_id": "as_d3bb17ed3734471491cfcf06c9ad9ae3",
-        "date": "2026-11-29",
-        "time": "11:00",
-        "status": "Postp.",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
-        "season": "2026/2027",
-        "home": {
-          "name": "比尔斯科-比亚瓦",
-          "team_id": "ast_7df47cf870754692be548c6096556cb6"
-        },
-        "away": {
-          "name": "齐尔农戈拉",
-          "team_id": "ast_2fe961690fb648d693ef0f0327c9dad2"
-        },
-        "venue": "",
-        "status_label": "延期"
       }
     ]
   },
@@ -10282,13 +10210,13 @@
     }
   },
   "stats": {
-    "matches_completed": 156,
-    "total_goals": 471,
-    "avg_goals_per_match": 3.02,
+    "matches_completed": 157,
+    "total_goals": 473,
+    "avg_goals_per_match": 3.01,
     "home_wins": 67,
-    "draws": 40,
-    "away_wins": 49,
-    "home_win_pct": 42.9,
+    "draws": 39,
+    "away_wins": 51,
+    "home_win_pct": 42.7,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -10314,8 +10242,8 @@
       }
     },
     "leader": {
-      "team": "Leczna",
-      "points": 35,
+      "team": "Pruszkow",
+      "points": 38,
       "played": 18
     }
   },
@@ -10411,6 +10339,20 @@
         "data": [
           {
             "position": 1,
+            "team_id": "ast_d903c3b71e49483297569c58ce1d4b07",
+            "team": "Pruszkow",
+            "played": 18,
+            "wins": 11,
+            "draws": 5,
+            "losses": 2,
+            "goals_for": 32,
+            "goals_against": 19,
+            "goal_difference": 13,
+            "points": 38,
+            "form": "WDDDL"
+          },
+          {
+            "position": 2,
             "team_id": "ast_4d116fa5e8f84a4d9fa1ac90781a9e9f",
             "team": "Leczna",
             "played": 18,
@@ -10422,20 +10364,6 @@
             "goal_difference": 19,
             "points": 35,
             "form": "WLWWW"
-          },
-          {
-            "position": 2,
-            "team_id": "ast_d903c3b71e49483297569c58ce1d4b07",
-            "team": "Pruszkow",
-            "played": 17,
-            "wins": 10,
-            "draws": 5,
-            "losses": 2,
-            "goals_for": 31,
-            "goals_against": 19,
-            "goal_difference": 12,
-            "points": 35,
-            "form": "DDDLW"
           },
           {
             "position": 3,
@@ -11083,7 +11011,7 @@
     "teams_all_time": 72,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 15
+    "upcoming_matches": 11
   },
-  "updated_at": "2026/11/29"
+  "updated_at": "2026/11/30"
 }
