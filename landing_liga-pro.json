@@ -250,6 +250,7 @@
       },
       {
         "position": 7,
+        "team_id": "ast_58812e22c29f430dbbe975f627d43664",
         "team": "Libertad",
         "played": 36,
         "wins": 14,
@@ -321,18 +322,32 @@
         "position": 12,
         "team_id": "ast_976261ebd4974debba981ed009e436f5",
         "team": "Mushuc Runa",
-        "played": 37,
+        "played": 38,
         "wins": 11,
         "draws": 13,
-        "losses": 13,
-        "goals_for": 46,
-        "goals_against": 52,
-        "goal_difference": -6,
+        "losses": 14,
+        "goals_for": 47,
+        "goals_against": 55,
+        "goal_difference": -8,
         "points": 46,
-        "form": "WWLLD"
+        "form": "LWWLL"
       },
       {
         "position": 13,
+        "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
+        "team": "Tecnico U.",
+        "played": 38,
+        "wins": 13,
+        "draws": 4,
+        "losses": 21,
+        "goals_for": 40,
+        "goals_against": 50,
+        "goal_difference": -10,
+        "points": 43,
+        "form": "WWLDW"
+      },
+      {
+        "position": 14,
         "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
         "team": "Orense",
         "played": 38,
@@ -344,20 +359,6 @@
         "goal_difference": -8,
         "points": 42,
         "form": "WLLDW"
-      },
-      {
-        "position": 14,
-        "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
-        "team": "Tecnico U.",
-        "played": 37,
-        "wins": 12,
-        "draws": 4,
-        "losses": 21,
-        "goals_for": 37,
-        "goals_against": 49,
-        "goal_difference": -12,
-        "points": 40,
-        "form": "WLDWL"
       },
       {
         "position": 15,
@@ -481,7 +482,8 @@
       },
       {
         "position": 7,
-        "team": "阿帕雷西达",
+        "team_id": "ast_58812e22c29f430dbbe975f627d43664",
+        "team": "自由FC",
         "played": 36,
         "wins": 14,
         "draws": 9,
@@ -557,19 +559,34 @@
         "position": 12,
         "team_id": "ast_976261ebd4974debba981ed009e436f5",
         "team": "穆舒克鲁纳",
-        "played": 37,
+        "played": 38,
         "wins": 11,
         "draws": 13,
-        "losses": 13,
-        "goals_for": 46,
-        "goals_against": 52,
-        "goal_difference": -6,
+        "losses": 14,
+        "goals_for": 47,
+        "goals_against": 55,
+        "goal_difference": -8,
         "points": 46,
-        "form": "WWLLD",
-        "form_label": "胜胜负负平"
+        "form": "LWWLL",
+        "form_label": "负胜胜负负"
       },
       {
         "position": 13,
+        "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
+        "team": "技术大学队",
+        "played": 38,
+        "wins": 13,
+        "draws": 4,
+        "losses": 21,
+        "goals_for": 40,
+        "goals_against": 50,
+        "goal_difference": -10,
+        "points": 43,
+        "form": "WWLDW",
+        "form_label": "胜胜负平胜"
+      },
+      {
+        "position": 14,
         "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
         "team": "奥伦塞",
         "played": 38,
@@ -582,21 +599,6 @@
         "points": 42,
         "form": "WLLDW",
         "form_label": "胜负负平胜"
-      },
-      {
-        "position": 14,
-        "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
-        "team": "技术大学队",
-        "played": 37,
-        "wins": 12,
-        "draws": 4,
-        "losses": 21,
-        "goals_for": 37,
-        "goals_against": 49,
-        "goal_difference": -12,
-        "points": 40,
-        "form": "WLDWL",
-        "form_label": "胜负平胜负"
       },
       {
         "position": 15,
@@ -1485,7 +1487,7 @@
           "player_name": "P. Guzmán",
           "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
           "team_name": "Aucas",
-          "value": 5
+          "value": 6
         },
         {
           "rank": 7,
@@ -1505,6 +1507,14 @@
         },
         {
           "rank": 9,
+          "player_id": "asp_3ea7f101a91d4acdb1477254244fd3bb",
+          "player_name": "Alberto Valentín",
+          "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
+          "team_name": "Orense",
+          "value": 5
+        },
+        {
+          "rank": 10,
           "player_id": "asp_f11de2bb560b41aa97e02234618ddbc0",
           "player_name": "R. Briones",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -1512,7 +1522,7 @@
           "value": 5
         },
         {
-          "rank": 10,
+          "rank": 11,
           "player_id": "asp_45cc4f78f9e443fb9466e3b0e504de89",
           "player_name": "Franco Posse",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -1520,15 +1530,15 @@
           "value": 4
         },
         {
-          "rank": 11,
-          "player_id": "asp_3ea7f101a91d4acdb1477254244fd3bb",
-          "player_name": "Alberto Valentín",
-          "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
-          "team_name": "Orense",
+          "rank": 12,
+          "player_id": "asp_323b21be32374c3d80fde12f220c82ae",
+          "player_name": "C. Arboleda",
+          "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
+          "team_name": "Deportivo Cuenca",
           "value": 4
         },
         {
-          "rank": 12,
+          "rank": 13,
           "player_id": "asp_b0f8960fc70346ec8e3bbf8fd38aac9b",
           "player_name": "M. Alonso",
           "team_id": "ast_1c319b291950451a9e1336bceac0af07",
@@ -1536,7 +1546,7 @@
           "value": 4
         },
         {
-          "rank": 13,
+          "rank": 14,
           "player_id": "asp_e53acbd28173492a85a1d6027d7db42e",
           "player_name": "E. Patta",
           "team_id": "ast_58812e22c29f430dbbe975f627d43664",
@@ -1544,7 +1554,7 @@
           "value": 4
         },
         {
-          "rank": 14,
+          "rank": 15,
           "player_id": "asp_a345594f09794556ad17d7afe447d44a",
           "player_name": "T. Ozaeta",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
@@ -1552,7 +1562,7 @@
           "value": 4
         },
         {
-          "rank": 15,
+          "rank": 16,
           "player_id": "asp_f9abd00c49d7415eb6e05ccb5dbd6f0f",
           "player_name": "L. Estupiñán",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -1560,7 +1570,7 @@
           "value": 4
         },
         {
-          "rank": 16,
+          "rank": 17,
           "player_id": "asp_56a9855af5384c729659847cb97d5d10",
           "player_name": "E. Mero",
           "team_id": "ast_6005be18b87040c59474c7540570f1e9",
@@ -1568,7 +1578,7 @@
           "value": 4
         },
         {
-          "rank": 17,
+          "rank": 18,
           "player_id": "asp_53434330edee47f19130453b49381335",
           "player_name": "Viacava Juan",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -1576,7 +1586,7 @@
           "value": 4
         },
         {
-          "rank": 18,
+          "rank": 19,
           "player_id": "asp_bc16ef3be4c04795b03fc4f6869ab448",
           "player_name": "Arce Yorlin",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -1584,7 +1594,7 @@
           "value": 4
         },
         {
-          "rank": 19,
+          "rank": 20,
           "player_id": "asp_5fd3e9f812974a52b4fc263d5d3cd8a4",
           "player_name": "Jose Klinger",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -1592,7 +1602,7 @@
           "value": 4
         },
         {
-          "rank": 20,
+          "rank": 21,
           "player_id": "asp_6afd920c071c4005896c1a1c044c0d0e",
           "player_name": "Mijail Matías",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -1600,7 +1610,7 @@
           "value": 4
         },
         {
-          "rank": 21,
+          "rank": 22,
           "player_id": "asp_88ed9d4755e24c2193e1a170c795ae71",
           "player_name": "Andrés Francisco",
           "team_id": "ast_e32e2df267f7474f95603b983a467875",
@@ -1608,7 +1618,7 @@
           "value": 4
         },
         {
-          "rank": 22,
+          "rank": 23,
           "player_id": "asp_69996724dc434afcaca6c457d078164c",
           "player_name": "G. Cortéz",
           "team_id": "ast_58812e22c29f430dbbe975f627d43664",
@@ -1616,7 +1626,7 @@
           "value": 4
         },
         {
-          "rank": 23,
+          "rank": 24,
           "player_id": "asp_ac4279ee2d3b48d7989116fcae3ae390",
           "player_name": "Néicer Djorkaeff",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -1624,7 +1634,7 @@
           "value": 4
         },
         {
-          "rank": 24,
+          "rank": 25,
           "player_id": "asp_6ac566b6bf644da5a59b9eb2d995534a",
           "player_name": "A. Mena",
           "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
@@ -1632,7 +1642,7 @@
           "value": 4
         },
         {
-          "rank": 25,
+          "rank": 26,
           "player_id": "asp_4795b1c819d140ba9ebdc48f39a8cc5d",
           "player_name": "J. Troya",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -1640,7 +1650,7 @@
           "value": 3
         },
         {
-          "rank": 26,
+          "rank": 27,
           "player_id": "asp_3bd2c34efdfe49f797ded23ed99955ee",
           "player_name": "A. Londoño",
           "team_id": "ast_1c319b291950451a9e1336bceac0af07",
@@ -1648,7 +1658,7 @@
           "value": 3
         },
         {
-          "rank": 27,
+          "rank": 28,
           "player_id": "asp_886159463fad431b8c657782377bcced",
           "player_name": "Angulo Juan",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -1656,7 +1666,7 @@
           "value": 3
         },
         {
-          "rank": 28,
+          "rank": 29,
           "player_id": "asp_442bc0cd502a4db6a7a4be4fe90af629",
           "player_name": "B. Delgado",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -1664,7 +1674,7 @@
           "value": 3
         },
         {
-          "rank": 29,
+          "rank": 30,
           "player_id": "asp_c0f81a73efb746ceafb79bd99812f98d",
           "player_name": "P. Velasco",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
@@ -1672,7 +1682,7 @@
           "value": 3
         },
         {
-          "rank": 30,
+          "rank": 31,
           "player_id": "asp_6c8f13073a5646d5ab88ad41a2d28356",
           "player_name": "A. Zambrano",
           "team_id": "ast_976261ebd4974debba981ed009e436f5",
@@ -1680,7 +1690,7 @@
           "value": 3
         },
         {
-          "rank": 31,
+          "rank": 32,
           "player_id": "asp_265b2a746dab4e43868a9b7ccb5c9233",
           "player_name": "T. Minda",
           "team_id": "ast_976261ebd4974debba981ed009e436f5",
@@ -1688,7 +1698,7 @@
           "value": 3
         },
         {
-          "rank": 32,
+          "rank": 33,
           "player_id": "asp_4d83c5c072994466aa07dfc9429ae962",
           "player_name": "H. Quintana",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -1696,7 +1706,7 @@
           "value": 3
         },
         {
-          "rank": 33,
+          "rank": 34,
           "player_id": "asp_84fb37176caf4d03a780bb441cfc6ab1",
           "player_name": "Fragozo Luis",
           "team_id": "ast_e32e2df267f7474f95603b983a467875",
@@ -1704,7 +1714,7 @@
           "value": 3
         },
         {
-          "rank": 34,
+          "rank": 35,
           "player_id": "asp_a9a59572555a481cb1bb790573617fe0",
           "player_name": "Martin Tello",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -1712,7 +1722,7 @@
           "value": 3
         },
         {
-          "rank": 35,
+          "rank": 36,
           "player_id": "asp_8adee0f9a5174e909c5c4eabe6cfe113",
           "player_name": "N. Molina",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
@@ -1720,7 +1730,7 @@
           "value": 3
         },
         {
-          "rank": 36,
+          "rank": 37,
           "player_id": "asp_4908b97739994419a91d4f0e4fe77f43",
           "player_name": "E. Zambrano",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
@@ -1728,7 +1738,7 @@
           "value": 3
         },
         {
-          "rank": 37,
+          "rank": 38,
           "player_id": "asp_54825e6c2326492da09387a406c5327b",
           "player_name": "D. Romero",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -1736,7 +1746,7 @@
           "value": 3
         },
         {
-          "rank": 38,
+          "rank": 39,
           "player_id": "asp_30e42b8d264844d3ad55dd1b3c5d58d8",
           "player_name": "G. Rivero",
           "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
@@ -1744,7 +1754,7 @@
           "value": 3
         },
         {
-          "rank": 39,
+          "rank": 40,
           "player_id": "asp_b7bf08aa654b4bee94efef5e3a373427",
           "player_name": "B. Ramírez",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -1752,7 +1762,7 @@
           "value": 3
         },
         {
-          "rank": 40,
+          "rank": 41,
           "player_id": "asp_1b6d422386a8405ebf6199b8466b1c25",
           "player_name": "A. Mina",
           "team_id": "ast_e32e2df267f7474f95603b983a467875",
@@ -1760,7 +1770,7 @@
           "value": 3
         },
         {
-          "rank": 41,
+          "rank": 42,
           "player_id": "asp_b91ffc5519d04965ad823e0e37360131",
           "player_name": "Arroyo Jonathan",
           "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
@@ -1768,7 +1778,7 @@
           "value": 3
         },
         {
-          "rank": 42,
+          "rank": 43,
           "player_id": "asp_9da4bf90e0b741dda9b661ea23dee3a8",
           "player_name": "E. Velasco",
           "team_id": "ast_976261ebd4974debba981ed009e436f5",
@@ -1776,7 +1786,7 @@
           "value": 3
         },
         {
-          "rank": 43,
+          "rank": 44,
           "player_id": "asp_9085471c235e410f93381e3c234e8c01",
           "player_name": "A. Herrera",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
@@ -1784,19 +1794,11 @@
           "value": 3
         },
         {
-          "rank": 44,
+          "rank": 45,
           "player_id": "asp_1e0b6c39ca9d4ec1978cf2fa235cd833",
           "player_name": "D. Luna",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
           "team_name": "Delfin",
-          "value": 3
-        },
-        {
-          "rank": 45,
-          "player_id": "asp_323b21be32374c3d80fde12f220c82ae",
-          "player_name": "C. Arboleda",
-          "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
-          "team_name": "Deportivo Cuenca",
           "value": 3
         },
         {
@@ -1887,7 +1889,7 @@
           "player_name": "皮耶罗·古兹曼",
           "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
           "team_name": "奥卡斯",
-          "value": 5
+          "value": 6
         },
         {
           "rank": 7,
@@ -1907,6 +1909,14 @@
         },
         {
           "rank": 9,
+          "player_id": "asp_3ea7f101a91d4acdb1477254244fd3bb",
+          "player_name": "瓦伦丁·布尔戈亚",
+          "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
+          "team_name": "奥伦塞",
+          "value": 5
+        },
+        {
+          "rank": 10,
           "player_id": "asp_f11de2bb560b41aa97e02234618ddbc0",
           "player_name": "罗纳德·布里奥内斯",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -1914,7 +1924,7 @@
           "value": 5
         },
         {
-          "rank": 10,
+          "rank": 11,
           "player_id": "asp_45cc4f78f9e443fb9466e3b0e504de89",
           "player_name": "弗朗哥·波塞",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -1922,15 +1932,15 @@
           "value": 4
         },
         {
-          "rank": 11,
-          "player_id": "asp_3ea7f101a91d4acdb1477254244fd3bb",
-          "player_name": "瓦伦丁·布尔戈亚",
-          "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
-          "team_name": "奥伦塞",
+          "rank": 12,
+          "player_id": "asp_323b21be32374c3d80fde12f220c82ae",
+          "player_name": "卡洛斯·阿尔博莱达",
+          "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
+          "team_name": "昆卡体育",
           "value": 4
         },
         {
-          "rank": 12,
+          "rank": 13,
           "player_id": "asp_b0f8960fc70346ec8e3bbf8fd38aac9b",
           "player_name": "毛里西奥·阿隆索",
           "team_id": "ast_1c319b291950451a9e1336bceac0af07",
@@ -1938,7 +1948,7 @@
           "value": 4
         },
         {
-          "rank": 13,
+          "rank": 14,
           "player_id": "asp_e53acbd28173492a85a1d6027d7db42e",
           "player_name": "E. Patta",
           "team_id": "ast_58812e22c29f430dbbe975f627d43664",
@@ -1946,7 +1956,7 @@
           "value": 4
         },
         {
-          "rank": 14,
+          "rank": 15,
           "player_id": "asp_a345594f09794556ad17d7afe447d44a",
           "player_name": "蒂亚戈·奥萨埃塔",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
@@ -1954,7 +1964,7 @@
           "value": 4
         },
         {
-          "rank": 15,
+          "rank": 16,
           "player_id": "asp_f9abd00c49d7415eb6e05ccb5dbd6f0f",
           "player_name": "乔尔·埃斯图皮南·加西亚·路易斯",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -1962,7 +1972,7 @@
           "value": 4
         },
         {
-          "rank": 16,
+          "rank": 17,
           "player_id": "asp_56a9855af5384c729659847cb97d5d10",
           "player_name": "埃丁森·梅罗",
           "team_id": "ast_6005be18b87040c59474c7540570f1e9",
@@ -1970,7 +1980,7 @@
           "value": 4
         },
         {
-          "rank": 17,
+          "rank": 18,
           "player_id": "asp_53434330edee47f19130453b49381335",
           "player_name": "巴蒂斯塔·维亚卡瓦·卡维利亚·胡安",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -1978,7 +1988,7 @@
           "value": 4
         },
         {
-          "rank": 18,
+          "rank": 19,
           "player_id": "asp_bc16ef3be4c04795b03fc4f6869ab448",
           "player_name": "约尔林·阿尔塞",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -1986,7 +1996,7 @@
           "value": 4
         },
         {
-          "rank": 19,
+          "rank": 20,
           "player_id": "asp_5fd3e9f812974a52b4fc263d5d3cd8a4",
           "player_name": "何塞·克林格尔",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -1994,7 +2004,7 @@
           "value": 4
         },
         {
-          "rank": 20,
+          "rank": 21,
           "player_id": "asp_6afd920c071c4005896c1a1c044c0d0e",
           "player_name": "马蒂亚斯·佩雷洛",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -2002,7 +2012,7 @@
           "value": 4
         },
         {
-          "rank": 21,
+          "rank": 22,
           "player_id": "asp_88ed9d4755e24c2193e1a170c795ae71",
           "player_name": "弗朗西斯科·皮齐尼",
           "team_id": "ast_e32e2df267f7474f95603b983a467875",
@@ -2010,7 +2020,7 @@
           "value": 4
         },
         {
-          "rank": 22,
+          "rank": 23,
           "player_id": "asp_69996724dc434afcaca6c457d078164c",
           "player_name": "G. Cortéz",
           "team_id": "ast_58812e22c29f430dbbe975f627d43664",
@@ -2018,7 +2028,7 @@
           "value": 4
         },
         {
-          "rank": 23,
+          "rank": 24,
           "player_id": "asp_ac4279ee2d3b48d7989116fcae3ae390",
           "player_name": "迪约卡耶夫·雷亚斯科",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -2026,7 +2036,7 @@
           "value": 4
         },
         {
-          "rank": 24,
+          "rank": 25,
           "player_id": "asp_6ac566b6bf644da5a59b9eb2d995534a",
           "player_name": "安德烈斯·梅纳",
           "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
@@ -2034,7 +2044,7 @@
           "value": 4
         },
         {
-          "rank": 25,
+          "rank": 26,
           "player_id": "asp_4795b1c819d140ba9ebdc48f39a8cc5d",
           "player_name": "J. Troya",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2042,7 +2052,7 @@
           "value": 3
         },
         {
-          "rank": 26,
+          "rank": 27,
           "player_id": "asp_3bd2c34efdfe49f797ded23ed99955ee",
           "player_name": "阿扎里亚斯·隆多诺",
           "team_id": "ast_1c319b291950451a9e1336bceac0af07",
@@ -2050,7 +2060,7 @@
           "value": 3
         },
         {
-          "rank": 27,
+          "rank": 28,
           "player_id": "asp_886159463fad431b8c657782377bcced",
           "player_name": "胡安·安古洛",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -2058,7 +2068,7 @@
           "value": 3
         },
         {
-          "rank": 28,
+          "rank": 29,
           "player_id": "asp_442bc0cd502a4db6a7a4be4fe90af629",
           "player_name": "巴格内尔·德尔加多",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -2066,7 +2076,7 @@
           "value": 3
         },
         {
-          "rank": 29,
+          "rank": 30,
           "player_id": "asp_c0f81a73efb746ceafb79bd99812f98d",
           "player_name": "佩德罗·维拉斯科",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
@@ -2074,7 +2084,7 @@
           "value": 3
         },
         {
-          "rank": 30,
+          "rank": 31,
           "player_id": "asp_6c8f13073a5646d5ab88ad41a2d28356",
           "player_name": "阿尔纳尔多·萨姆布拉诺",
           "team_id": "ast_976261ebd4974debba981ed009e436f5",
@@ -2082,7 +2092,7 @@
           "value": 3
         },
         {
-          "rank": 31,
+          "rank": 32,
           "player_id": "asp_265b2a746dab4e43868a9b7ccb5c9233",
           "player_name": "汤姆森·敏达",
           "team_id": "ast_976261ebd4974debba981ed009e436f5",
@@ -2090,7 +2100,7 @@
           "value": 3
         },
         {
-          "rank": 32,
+          "rank": 33,
           "player_id": "asp_4d83c5c072994466aa07dfc9429ae962",
           "player_name": "雨果·金塔纳",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -2098,7 +2108,7 @@
           "value": 3
         },
         {
-          "rank": 33,
+          "rank": 34,
           "player_id": "asp_84fb37176caf4d03a780bb441cfc6ab1",
           "player_name": "路易斯·弗拉戈佐",
           "team_id": "ast_e32e2df267f7474f95603b983a467875",
@@ -2106,7 +2116,7 @@
           "value": 3
         },
         {
-          "rank": 34,
+          "rank": 35,
           "player_id": "asp_a9a59572555a481cb1bb790573617fe0",
           "player_name": "马丁·特洛",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -2114,7 +2124,7 @@
           "value": 3
         },
         {
-          "rank": 35,
+          "rank": 36,
           "player_id": "asp_8adee0f9a5174e909c5c4eabe6cfe113",
           "player_name": "尼克松·莫利纳",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
@@ -2122,7 +2132,7 @@
           "value": 3
         },
         {
-          "rank": 36,
+          "rank": 37,
           "player_id": "asp_4908b97739994419a91d4f0e4fe77f43",
           "player_name": "史密斯·赞布拉诺·佩桑特斯·埃里克",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
@@ -2130,7 +2140,7 @@
           "value": 3
         },
         {
-          "rank": 37,
+          "rank": 38,
           "player_id": "asp_54825e6c2326492da09387a406c5327b",
           "player_name": "亚历杭德罗·罗梅罗·帕迪利亚·达伊科尔",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -2138,7 +2148,7 @@
           "value": 3
         },
         {
-          "rank": 38,
+          "rank": 39,
           "player_id": "asp_30e42b8d264844d3ad55dd1b3c5d58d8",
           "player_name": "阿里尔·里维罗·赫尔曼",
           "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
@@ -2146,7 +2156,7 @@
           "value": 3
         },
         {
-          "rank": 39,
+          "rank": 40,
           "player_id": "asp_b7bf08aa654b4bee94efef5e3a373427",
           "player_name": "布莱恩·拉米雷斯",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2154,7 +2164,7 @@
           "value": 3
         },
         {
-          "rank": 40,
+          "rank": 41,
           "player_id": "asp_1b6d422386a8405ebf6199b8466b1c25",
           "player_name": "安杰洛·米纳",
           "team_id": "ast_e32e2df267f7474f95603b983a467875",
@@ -2162,7 +2172,7 @@
           "value": 3
         },
         {
-          "rank": 41,
+          "rank": 42,
           "player_id": "asp_b91ffc5519d04965ad823e0e37360131",
           "player_name": "罗纳尔多·阿罗约",
           "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
@@ -2170,7 +2180,7 @@
           "value": 3
         },
         {
-          "rank": 42,
+          "rank": 43,
           "player_id": "asp_9da4bf90e0b741dda9b661ea23dee3a8",
           "player_name": "E. Velasco",
           "team_id": "ast_976261ebd4974debba981ed009e436f5",
@@ -2178,7 +2188,7 @@
           "value": 3
         },
         {
-          "rank": 43,
+          "rank": 44,
           "player_id": "asp_9085471c235e410f93381e3c234e8c01",
           "player_name": "阿古斯丁·埃雷拉",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
@@ -2186,19 +2196,11 @@
           "value": 3
         },
         {
-          "rank": 44,
+          "rank": 45,
           "player_id": "asp_1e0b6c39ca9d4ec1978cf2fa235cd833",
           "player_name": "丹尼·卢纳",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
           "team_name": "德尔芬",
-          "value": 3
-        },
-        {
-          "rank": 45,
-          "player_id": "asp_323b21be32374c3d80fde12f220c82ae",
-          "player_name": "卡洛斯·阿尔博莱达",
-          "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
-          "team_name": "昆卡体育",
           "value": 3
         },
         {
@@ -2335,19 +2337,19 @@
         },
         {
           "rank": 12,
+          "player_id": "asp_f21a7912eb874fed9fb5fadf998a1a5b",
+          "player_name": "Luigi Agostino",
+          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
+          "team_name": "Aucas",
+          "value": 9
+        },
+        {
+          "rank": 13,
           "player_id": "asp_bc16ef3be4c04795b03fc4f6869ab448",
           "player_name": "Arce Yorlin",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
           "team_name": "Tecnico Universitario",
           "value": 9
-        },
-        {
-          "rank": 13,
-          "player_id": "asp_a091c38ebf7c44f58db377d2d4972002",
-          "player_name": "J. Morán",
-          "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
-          "team_name": "Leones del Norte",
-          "value": 8
         },
         {
           "rank": 14,
@@ -2359,14 +2361,6 @@
         },
         {
           "rank": 15,
-          "player_id": "asp_f21a7912eb874fed9fb5fadf998a1a5b",
-          "player_name": "Luigi Agostino",
-          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
-          "team_name": "Aucas",
-          "value": 8
-        },
-        {
-          "rank": 16,
           "player_id": "asp_133a6c80b2604043a2efd27db0bfbeaa",
           "player_name": "M. Ortíz",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2374,11 +2368,19 @@
           "value": 8
         },
         {
-          "rank": 17,
+          "rank": 16,
           "player_id": "asp_5b09d92b299d4ec4996134860628d8a0",
           "player_name": "Caicedo Beder",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
           "team_name": "Orense",
+          "value": 8
+        },
+        {
+          "rank": 17,
+          "player_id": "asp_a091c38ebf7c44f58db377d2d4972002",
+          "player_name": "J. Morán",
+          "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
+          "team_name": "Leones del Norte",
           "value": 8
         },
         {
@@ -2399,6 +2401,14 @@
         },
         {
           "rank": 20,
+          "player_id": "asp_b7bf08aa654b4bee94efef5e3a373427",
+          "player_name": "B. Ramírez",
+          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
+          "team_name": "Manta",
+          "value": 7
+        },
+        {
+          "rank": 21,
           "player_id": "asp_a345594f09794556ad17d7afe447d44a",
           "player_name": "T. Ozaeta",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
@@ -2406,7 +2416,7 @@
           "value": 7
         },
         {
-          "rank": 21,
+          "rank": 22,
           "player_id": "asp_88a3f1518457448faf55b9c49e917bdb",
           "player_name": "E. Zúñiga",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
@@ -2414,7 +2424,15 @@
           "value": 7
         },
         {
-          "rank": 22,
+          "rank": 23,
+          "player_id": "asp_d8ca402fbcaf4d92983a333d60e4c3cf",
+          "player_name": "A. Zova",
+          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
+          "team_name": "Aucas",
+          "value": 7
+        },
+        {
+          "rank": 24,
           "player_id": "asp_4f4f285e1a1546739e066e6c58716c75",
           "player_name": "J. Jiménez",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2422,7 +2440,7 @@
           "value": 7
         },
         {
-          "rank": 23,
+          "rank": 25,
           "player_id": "asp_dd8ee66368744ffd84595694bb85fd34",
           "player_name": "V. Griffith",
           "team_id": "ast_e32e2df267f7474f95603b983a467875",
@@ -2430,7 +2448,7 @@
           "value": 7
         },
         {
-          "rank": 24,
+          "rank": 26,
           "player_id": "asp_f38f6e571ae34f66b4bdfa3d202633a7",
           "player_name": "Jose Cazares",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -2438,15 +2456,7 @@
           "value": 7
         },
         {
-          "rank": 25,
-          "player_id": "asp_0eb2f50b3ecb4549bc2fe82e43b63295",
-          "player_name": "J. Sornoza",
-          "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
-          "team_name": "Independiente del Valle",
-          "value": 7
-        },
-        {
-          "rank": 26,
+          "rank": 27,
           "player_id": "asp_0cee1ff2c8f44688bf8d42363d13aeb7",
           "player_name": "Emiliano Griffa",
           "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
@@ -2454,7 +2464,7 @@
           "value": 7
         },
         {
-          "rank": 27,
+          "rank": 28,
           "player_id": "asp_e14abb658d95488abf59e4f5da57c1ed",
           "player_name": "M. Carabajal",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -2462,7 +2472,15 @@
           "value": 7
         },
         {
-          "rank": 28,
+          "rank": 29,
+          "player_id": "asp_0eb2f50b3ecb4549bc2fe82e43b63295",
+          "player_name": "J. Sornoza",
+          "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
+          "team_name": "Independiente del Valle",
+          "value": 7
+        },
+        {
+          "rank": 30,
           "player_id": "asp_8e9d73a4ae8843a986ad9c63f67e4b75",
           "player_name": "E. Mesa",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -2470,7 +2488,7 @@
           "value": 7
         },
         {
-          "rank": 29,
+          "rank": 31,
           "player_id": "asp_547cc45646624178b0152583c4eaff94",
           "player_name": "J. Méndez",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -2478,7 +2496,7 @@
           "value": 7
         },
         {
-          "rank": 30,
+          "rank": 32,
           "player_id": "asp_b0d01035a26946b18232aaefea757190",
           "player_name": "G. Mina",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2486,7 +2504,7 @@
           "value": 6
         },
         {
-          "rank": 31,
+          "rank": 33,
           "player_id": "asp_7108eda83727440da979996e97e7e2b2",
           "player_name": "Arroyo Luis",
           "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
@@ -2494,7 +2512,7 @@
           "value": 6
         },
         {
-          "rank": 32,
+          "rank": 34,
           "player_id": "asp_aa885d0001b140d6b9caa8cec7381294",
           "player_name": "Nazareno Juan",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2502,7 +2520,7 @@
           "value": 6
         },
         {
-          "rank": 33,
+          "rank": 35,
           "player_id": "asp_9738564a11774f5b8a7fd16a66caabb2",
           "player_name": "C. Angulo",
           "team_id": "ast_976261ebd4974debba981ed009e436f5",
@@ -2510,7 +2528,7 @@
           "value": 6
         },
         {
-          "rank": 34,
+          "rank": 36,
           "player_id": "asp_2d16c0018d954cb09622f04c3500be40",
           "player_name": "Santiago Etchebarne",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -2518,27 +2536,11 @@
           "value": 6
         },
         {
-          "rank": 35,
-          "player_id": "asp_3edc06f0f09a46c0a969af33417567b7",
-          "player_name": "Caicedo Edison",
-          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
-          "team_name": "Manta",
-          "value": 6
-        },
-        {
-          "rank": 36,
-          "player_id": "asp_726218d221fc487d9610a596e8525d9f",
-          "player_name": "J. Ordóñez",
-          "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
-          "team_name": "Deportivo Cuenca",
-          "value": 6
-        },
-        {
           "rank": 37,
-          "player_id": "asp_0731c2eab84d4846803bbb6cf3125781",
-          "player_name": "B. Carabalí",
-          "team_id": "ast_92f7b4620b7e477d8d5eb57eb8f036e6",
-          "team_name": "Barcelona Guayaquil",
+          "player_id": "asp_b1f7c66cb0984a1fb0beaf6ac6c7caeb",
+          "player_name": "Morales Santiago",
+          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
+          "team_name": "Aucas",
           "value": 6
         },
         {
@@ -2551,6 +2553,14 @@
         },
         {
           "rank": 39,
+          "player_id": "asp_5044d1275cc94e819eca3836a71f00ef",
+          "player_name": "Denilson Bolanos",
+          "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
+          "team_name": "Macara",
+          "value": 6
+        },
+        {
+          "rank": 40,
           "player_id": "asp_ea7174355ced4bccb6a222e2f2d4a184",
           "player_name": "J. Majao",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -2558,7 +2568,7 @@
           "value": 6
         },
         {
-          "rank": 40,
+          "rank": 41,
           "player_id": "asp_08c34b0e5b5c43c9aa326ba8095dd326",
           "player_name": "G. Vallecilla",
           "team_id": "ast_92f7b4620b7e477d8d5eb57eb8f036e6",
@@ -2566,7 +2576,7 @@
           "value": 6
         },
         {
-          "rank": 41,
+          "rank": 42,
           "player_id": "asp_a3b89a3e7c384f4eb7a6ece41f60f6ce",
           "player_name": "M. Cagua",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -2574,7 +2584,39 @@
           "value": 6
         },
         {
-          "rank": 42,
+          "rank": 43,
+          "player_id": "asp_3edc06f0f09a46c0a969af33417567b7",
+          "player_name": "Caicedo Edison",
+          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
+          "team_name": "Manta",
+          "value": 6
+        },
+        {
+          "rank": 44,
+          "player_id": "asp_726218d221fc487d9610a596e8525d9f",
+          "player_name": "J. Ordóñez",
+          "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
+          "team_name": "Deportivo Cuenca",
+          "value": 6
+        },
+        {
+          "rank": 45,
+          "player_id": "asp_0731c2eab84d4846803bbb6cf3125781",
+          "player_name": "B. Carabalí",
+          "team_id": "ast_92f7b4620b7e477d8d5eb57eb8f036e6",
+          "team_name": "Barcelona Guayaquil",
+          "value": 6
+        },
+        {
+          "rank": 46,
+          "player_id": "asp_4795b1c819d140ba9ebdc48f39a8cc5d",
+          "player_name": "J. Troya",
+          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
+          "team_name": "Manta",
+          "value": 6
+        },
+        {
+          "rank": 47,
           "player_id": "asp_6e11aadf60f045668c6ff84147c47e00",
           "player_name": "P. Boolsen",
           "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
@@ -2582,7 +2624,7 @@
           "value": 6
         },
         {
-          "rank": 43,
+          "rank": 48,
           "player_id": "asp_a65dc11a185545b5bda472c33c73fc96",
           "player_name": "Deyverson",
           "team_id": "ast_5786f46e30044153862cd8eca62a0556",
@@ -2590,7 +2632,7 @@
           "value": 6
         },
         {
-          "rank": 44,
+          "rank": 49,
           "player_id": "asp_b91ffc5519d04965ad823e0e37360131",
           "player_name": "Arroyo Jonathan",
           "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
@@ -2598,51 +2640,11 @@
           "value": 6
         },
         {
-          "rank": 45,
+          "rank": 50,
           "player_id": "asp_e56814f838a545c99d16068af0828313",
           "player_name": "Tobias Coppo",
           "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
           "team_name": "Leones del Norte",
-          "value": 6
-        },
-        {
-          "rank": 46,
-          "player_id": "asp_d8ca402fbcaf4d92983a333d60e4c3cf",
-          "player_name": "A. Zova",
-          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
-          "team_name": "Aucas",
-          "value": 6
-        },
-        {
-          "rank": 47,
-          "player_id": "asp_b7bf08aa654b4bee94efef5e3a373427",
-          "player_name": "B. Ramírez",
-          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
-          "team_name": "Manta",
-          "value": 6
-        },
-        {
-          "rank": 48,
-          "player_id": "asp_5da7004fbafb4074baa003696d7f0e17",
-          "player_name": "R. Biojó",
-          "team_id": "ast_976261ebd4974debba981ed009e436f5",
-          "team_name": "Mushuc Runa",
-          "value": 6
-        },
-        {
-          "rank": 49,
-          "player_id": "asp_4752dfe7ccd04182ac43f64c3ac7737a",
-          "player_name": "J. Espinoza",
-          "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
-          "team_name": "Independiente del Valle",
-          "value": 6
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_9cf96b3f9036496b97853aa63894a8e7",
-          "player_name": "G. Anangonó",
-          "team_id": "ast_1c319b291950451a9e1336bceac0af07",
-          "team_name": "Universidad Catolica Quito",
           "value": 6
         }
       ],
@@ -2737,19 +2739,19 @@
         },
         {
           "rank": 12,
+          "player_id": "asp_f21a7912eb874fed9fb5fadf998a1a5b",
+          "player_name": "路易吉·斯皮纳·阿戈斯蒂诺",
+          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
+          "team_name": "奥卡斯",
+          "value": 9
+        },
+        {
+          "rank": 13,
           "player_id": "asp_bc16ef3be4c04795b03fc4f6869ab448",
           "player_name": "约尔林·阿尔塞",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
           "team_name": "技术大学队",
           "value": 9
-        },
-        {
-          "rank": 13,
-          "player_id": "asp_a091c38ebf7c44f58db377d2d4972002",
-          "player_name": "J. Morán",
-          "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
-          "team_name": "北方狮子队",
-          "value": 8
         },
         {
           "rank": 14,
@@ -2761,14 +2763,6 @@
         },
         {
           "rank": 15,
-          "player_id": "asp_f21a7912eb874fed9fb5fadf998a1a5b",
-          "player_name": "路易吉·斯皮纳·阿戈斯蒂诺",
-          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
-          "team_name": "奥卡斯",
-          "value": 8
-        },
-        {
-          "rank": 16,
           "player_id": "asp_133a6c80b2604043a2efd27db0bfbeaa",
           "player_name": "马特奥·奥尔蒂斯",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2776,11 +2770,19 @@
           "value": 8
         },
         {
-          "rank": 17,
+          "rank": 16,
           "player_id": "asp_5b09d92b299d4ec4996134860628d8a0",
           "player_name": "胡里奥·凯塞多·拉斯特拉·贝德尔",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
           "team_name": "奥伦塞",
+          "value": 8
+        },
+        {
+          "rank": 17,
+          "player_id": "asp_a091c38ebf7c44f58db377d2d4972002",
+          "player_name": "J. Morán",
+          "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
+          "team_name": "北方狮子队",
           "value": 8
         },
         {
@@ -2801,6 +2803,14 @@
         },
         {
           "rank": 20,
+          "player_id": "asp_b7bf08aa654b4bee94efef5e3a373427",
+          "player_name": "布莱恩·拉米雷斯",
+          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
+          "team_name": "曼塔",
+          "value": 7
+        },
+        {
+          "rank": 21,
           "player_id": "asp_a345594f09794556ad17d7afe447d44a",
           "player_name": "蒂亚戈·奥萨埃塔",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
@@ -2808,7 +2818,7 @@
           "value": 7
         },
         {
-          "rank": 21,
+          "rank": 22,
           "player_id": "asp_88a3f1518457448faf55b9c49e917bdb",
           "player_name": "埃里克·祖尼加",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
@@ -2816,7 +2826,15 @@
           "value": 7
         },
         {
-          "rank": 22,
+          "rank": 23,
+          "player_id": "asp_d8ca402fbcaf4d92983a333d60e4c3cf",
+          "player_name": "A. Zova",
+          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
+          "team_name": "奥卡斯",
+          "value": 7
+        },
+        {
+          "rank": 24,
           "player_id": "asp_4f4f285e1a1546739e066e6c58716c75",
           "player_name": "胡安·希门尼斯",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2824,7 +2842,7 @@
           "value": 7
         },
         {
-          "rank": 23,
+          "rank": 25,
           "player_id": "asp_dd8ee66368744ffd84595694bb85fd34",
           "player_name": "维克托·格里菲斯",
           "team_id": "ast_e32e2df267f7474f95603b983a467875",
@@ -2832,7 +2850,7 @@
           "value": 7
         },
         {
-          "rank": 24,
+          "rank": 26,
           "player_id": "asp_f38f6e571ae34f66b4bdfa3d202633a7",
           "player_name": "何塞·卡萨雷斯",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -2840,15 +2858,7 @@
           "value": 7
         },
         {
-          "rank": 25,
-          "player_id": "asp_0eb2f50b3ecb4549bc2fe82e43b63295",
-          "player_name": "小索尔诺萨",
-          "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
-          "team_name": "独立谷",
-          "value": 7
-        },
-        {
-          "rank": 26,
+          "rank": 27,
           "player_id": "asp_0cee1ff2c8f44688bf8d42363d13aeb7",
           "player_name": "埃米利亚诺·格里法",
           "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
@@ -2856,7 +2866,7 @@
           "value": 7
         },
         {
-          "rank": 27,
+          "rank": 28,
           "player_id": "asp_e14abb658d95488abf59e4f5da57c1ed",
           "player_name": "马特奥·卡拉巴哈尔",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -2864,7 +2874,15 @@
           "value": 7
         },
         {
-          "rank": 28,
+          "rank": 29,
+          "player_id": "asp_0eb2f50b3ecb4549bc2fe82e43b63295",
+          "player_name": "小索尔诺萨",
+          "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
+          "team_name": "独立谷",
+          "value": 7
+        },
+        {
+          "rank": 30,
           "player_id": "asp_8e9d73a4ae8843a986ad9c63f67e4b75",
           "player_name": "埃尔内斯托·梅萨·梅尔卡多·埃德温",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -2872,7 +2890,7 @@
           "value": 7
         },
         {
-          "rank": 29,
+          "rank": 31,
           "player_id": "asp_547cc45646624178b0152583c4eaff94",
           "player_name": "杰赫森·门德斯",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
@@ -2880,7 +2898,7 @@
           "value": 7
         },
         {
-          "rank": 30,
+          "rank": 32,
           "player_id": "asp_b0d01035a26946b18232aaefea757190",
           "player_name": "格伦迪斯·米纳",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2888,7 +2906,7 @@
           "value": 6
         },
         {
-          "rank": 31,
+          "rank": 33,
           "player_id": "asp_7108eda83727440da979996e97e7e2b2",
           "player_name": "路易斯·阿罗约",
           "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
@@ -2896,7 +2914,7 @@
           "value": 6
         },
         {
-          "rank": 32,
+          "rank": 34,
           "player_id": "asp_aa885d0001b140d6b9caa8cec7381294",
           "player_name": "胡安·纳萨雷诺",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4",
@@ -2904,7 +2922,7 @@
           "value": 6
         },
         {
-          "rank": 33,
+          "rank": 35,
           "player_id": "asp_9738564a11774f5b8a7fd16a66caabb2",
           "player_name": "克里斯托弗·安古洛",
           "team_id": "ast_976261ebd4974debba981ed009e436f5",
@@ -2912,7 +2930,7 @@
           "value": 6
         },
         {
-          "rank": 34,
+          "rank": 36,
           "player_id": "asp_2d16c0018d954cb09622f04c3500be40",
           "player_name": "圣地亚哥·埃切巴尔内",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
@@ -2920,27 +2938,11 @@
           "value": 6
         },
         {
-          "rank": 35,
-          "player_id": "asp_3edc06f0f09a46c0a969af33417567b7",
-          "player_name": "Caicedo Edison",
-          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
-          "team_name": "曼塔",
-          "value": 6
-        },
-        {
-          "rank": 36,
-          "player_id": "asp_726218d221fc487d9610a596e8525d9f",
-          "player_name": "豪尔赫·奥尔多涅斯",
-          "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
-          "team_name": "昆卡体育",
-          "value": 6
-        },
-        {
           "rank": 37,
-          "player_id": "asp_0731c2eab84d4846803bbb6cf3125781",
-          "player_name": "布莱恩·卡拉巴利",
-          "team_id": "ast_92f7b4620b7e477d8d5eb57eb8f036e6",
-          "team_name": "巴塞罗那SC",
+          "player_id": "asp_b1f7c66cb0984a1fb0beaf6ac6c7caeb",
+          "player_name": "圣地亚哥·莫拉莱斯",
+          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
+          "team_name": "奥卡斯",
           "value": 6
         },
         {
@@ -2953,6 +2955,14 @@
         },
         {
           "rank": 39,
+          "player_id": "asp_5044d1275cc94e819eca3836a71f00ef",
+          "player_name": "德尼尔森·博拉诺斯",
+          "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae",
+          "team_name": "马卡拉",
+          "value": 6
+        },
+        {
+          "rank": 40,
           "player_id": "asp_ea7174355ced4bccb6a222e2f2d4a184",
           "player_name": "乔纳森·马贾奥",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -2960,7 +2970,7 @@
           "value": 6
         },
         {
-          "rank": 40,
+          "rank": 41,
           "player_id": "asp_08c34b0e5b5c43c9aa326ba8095dd326",
           "player_name": "古斯塔沃·瓦列西利亚",
           "team_id": "ast_92f7b4620b7e477d8d5eb57eb8f036e6",
@@ -2968,7 +2978,7 @@
           "value": 6
         },
         {
-          "rank": 41,
+          "rank": 42,
           "player_id": "asp_a3b89a3e7c384f4eb7a6ece41f60f6ce",
           "player_name": "毛里西奥·卡瓜",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
@@ -2976,7 +2986,39 @@
           "value": 6
         },
         {
-          "rank": 42,
+          "rank": 43,
+          "player_id": "asp_3edc06f0f09a46c0a969af33417567b7",
+          "player_name": "Caicedo Edison",
+          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
+          "team_name": "曼塔",
+          "value": 6
+        },
+        {
+          "rank": 44,
+          "player_id": "asp_726218d221fc487d9610a596e8525d9f",
+          "player_name": "豪尔赫·奥尔多涅斯",
+          "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
+          "team_name": "昆卡体育",
+          "value": 6
+        },
+        {
+          "rank": 45,
+          "player_id": "asp_0731c2eab84d4846803bbb6cf3125781",
+          "player_name": "布莱恩·卡拉巴利",
+          "team_id": "ast_92f7b4620b7e477d8d5eb57eb8f036e6",
+          "team_name": "巴塞罗那SC",
+          "value": 6
+        },
+        {
+          "rank": 46,
+          "player_id": "asp_4795b1c819d140ba9ebdc48f39a8cc5d",
+          "player_name": "J. Troya",
+          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
+          "team_name": "曼塔",
+          "value": 6
+        },
+        {
+          "rank": 47,
           "player_id": "asp_6e11aadf60f045668c6ff84147c47e00",
           "player_name": "帕特里西奥·布尔森",
           "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
@@ -2984,7 +3026,7 @@
           "value": 6
         },
         {
-          "rank": 43,
+          "rank": 48,
           "player_id": "asp_a65dc11a185545b5bda472c33c73fc96",
           "player_name": "德伊维森",
           "team_id": "ast_5786f46e30044153862cd8eca62a0556",
@@ -2992,7 +3034,7 @@
           "value": 6
         },
         {
-          "rank": 44,
+          "rank": 49,
           "player_id": "asp_b91ffc5519d04965ad823e0e37360131",
           "player_name": "罗纳尔多·阿罗约",
           "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
@@ -3000,51 +3042,11 @@
           "value": 6
         },
         {
-          "rank": 45,
+          "rank": 50,
           "player_id": "asp_e56814f838a545c99d16068af0828313",
           "player_name": "托比亚斯·科波",
           "team_id": "ast_85843fc20e374204a5afa3a5e0b19432",
           "team_name": "北方狮子队",
-          "value": 6
-        },
-        {
-          "rank": 46,
-          "player_id": "asp_d8ca402fbcaf4d92983a333d60e4c3cf",
-          "player_name": "A. Zova",
-          "team_id": "ast_eca758961bcb4851aaa5539cc312d4dc",
-          "team_name": "奥卡斯",
-          "value": 6
-        },
-        {
-          "rank": 47,
-          "player_id": "asp_b7bf08aa654b4bee94efef5e3a373427",
-          "player_name": "布莱恩·拉米雷斯",
-          "team_id": "ast_7d7851a20cff48739670bd26567661a4",
-          "team_name": "曼塔",
-          "value": 6
-        },
-        {
-          "rank": 48,
-          "player_id": "asp_5da7004fbafb4074baa003696d7f0e17",
-          "player_name": "罗尼·比奥霍",
-          "team_id": "ast_976261ebd4974debba981ed009e436f5",
-          "team_name": "穆舒克鲁纳",
-          "value": 6
-        },
-        {
-          "rank": 49,
-          "player_id": "asp_4752dfe7ccd04182ac43f64c3ac7737a",
-          "player_name": "约翰·埃斯皮诺萨",
-          "team_id": "ast_7084d995876b4748bd36c927edc08ee3",
-          "team_name": "独立谷",
-          "value": 6
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_9cf96b3f9036496b97853aa63894a8e7",
-          "player_name": "格雷戈里·阿南戈诺",
-          "team_id": "ast_1c319b291950451a9e1336bceac0af07",
-          "team_name": "天主教大学",
           "value": 6
         }
       ]
@@ -3177,7 +3179,7 @@
         "match_id": "as_ac71c770a03a44ee990db36735ca0a6e",
         "date": "2026-12-06",
         "time": "21:30",
-        "status": "Not Started",
+        "status": "21:30",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3189,15 +3191,13 @@
           "name": "马卡拉",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae"
         },
-        "ht_score": "-",
-        "venue": "皮钦查银行纪念碑体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_c515935e0f264bd3abff6869ce5cdc81",
         "date": "2026-12-06",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3209,15 +3209,13 @@
           "name": "德尔芬",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d"
         },
-        "ht_score": "-",
-        "venue": "Estadio Alejandro Serrano Aguilar",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_03232c12760e4c96af19b8f3db221e25",
         "date": "2026-12-06",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3229,15 +3227,13 @@
           "name": "奥伦塞",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47"
         },
-        "ht_score": "-",
-        "venue": "Estadio Bellavista",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_b8958a106bd248a4892572382a0af913",
         "date": "2026-12-05",
         "time": "21:30",
-        "status": "Not Started",
+        "status": "21:30",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3249,15 +3245,13 @@
           "name": "天主教大学",
           "team_id": "ast_1c319b291950451a9e1336bceac0af07"
         },
-        "ht_score": "-",
-        "venue": "Estadio Gonzalo Pozo Ripalda",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_c64204587b3a4e599286cc315f49408e",
         "date": "2026-12-05",
         "time": "21:30",
-        "status": "Not Started",
+        "status": "21:30",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3269,15 +3263,13 @@
           "name": "独立谷",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3"
         },
-        "ht_score": "-",
-        "venue": "罗德里戈·帕斯·德尔加多体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_452b2f90024f4e8faaeb2eaa34e50a39",
         "date": "2026-12-05",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3289,15 +3281,13 @@
           "name": "穆舒克鲁纳",
           "team_id": "ast_976261ebd4974debba981ed009e436f5"
         },
-        "ht_score": "-",
-        "venue": "何塞球场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_c2553fd515d14774af64ed0815c11f55",
         "date": "2026-11-30",
         "time": "20:30",
-        "status": "20:30",
+        "status": "FT",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3309,7 +3299,10 @@
           "name": "技术大学队",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_dbd51ff89c7a429da4b7d212c0d76009",
@@ -9716,7 +9709,7 @@
         "match_id": "as_03232c12760e4c96af19b8f3db221e25",
         "date": "2026-12-06",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -9728,15 +9721,13 @@
           "name": "奥伦塞",
           "team_id": "ast_f084cf0aec8147b1b442003952c33c47"
         },
-        "ht_score": "-",
-        "venue": "Estadio Bellavista",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_c515935e0f264bd3abff6869ce5cdc81",
         "date": "2026-12-06",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -9748,15 +9739,13 @@
           "name": "德尔芬",
           "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d"
         },
-        "ht_score": "-",
-        "venue": "Estadio Alejandro Serrano Aguilar",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_ac71c770a03a44ee990db36735ca0a6e",
         "date": "2026-12-06",
         "time": "21:30",
-        "status": "Not Started",
+        "status": "21:30",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -9768,15 +9757,13 @@
           "name": "马卡拉",
           "team_id": "ast_d4a1ae948b4942a9a93558ceb1b896ae"
         },
-        "ht_score": "-",
-        "venue": "皮钦查银行纪念碑体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_452b2f90024f4e8faaeb2eaa34e50a39",
         "date": "2026-12-05",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -9788,15 +9775,13 @@
           "name": "穆舒克鲁纳",
           "team_id": "ast_976261ebd4974debba981ed009e436f5"
         },
-        "ht_score": "-",
-        "venue": "何塞球场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_c64204587b3a4e599286cc315f49408e",
         "date": "2026-12-05",
         "time": "21:30",
-        "status": "Not Started",
+        "status": "21:30",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -9808,15 +9793,13 @@
           "name": "独立谷",
           "team_id": "ast_7084d995876b4748bd36c927edc08ee3"
         },
-        "ht_score": "-",
-        "venue": "罗德里戈·帕斯·德尔加多体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_b8958a106bd248a4892572382a0af913",
         "date": "2026-12-05",
         "time": "21:30",
-        "status": "Not Started",
+        "status": "21:30",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -9827,26 +9810,6 @@
         "away": {
           "name": "天主教大学",
           "team_id": "ast_1c319b291950451a9e1336bceac0af07"
-        },
-        "ht_score": "-",
-        "venue": "Estadio Gonzalo Pozo Ripalda",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_c2553fd515d14774af64ed0815c11f55",
-        "date": "2026-11-30",
-        "time": "20:30",
-        "status": "20:30",
-        "league": "厄瓜多尔职业联赛",
-        "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
-        "season": "2026",
-        "home": {
-          "name": "穆舒克鲁纳",
-          "team_id": "ast_976261ebd4974debba981ed009e436f5"
-        },
-        "away": {
-          "name": "技术大学队",
-          "team_id": "ast_879e96bef6454562ab9ff79246715ed7"
         },
         "venue": ""
       }
@@ -14526,13 +14489,13 @@
     }
   },
   "stats": {
-    "matches_completed": 299,
-    "total_goals": 702,
+    "matches_completed": 300,
+    "total_goals": 706,
     "avg_goals_per_match": 2.35,
     "home_wins": 135,
     "draws": 74,
-    "away_wins": 90,
-    "home_win_pct": 45.2,
+    "away_wins": 91,
+    "home_win_pct": 45.0,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -15348,7 +15311,7 @@
     "teams_all_time": 32,
     "standings_rows_current": 16,
     "matches_current_season": 312,
-    "upcoming_matches": 13
+    "upcoming_matches": 12
   },
-  "updated_at": "2026/11/30"
+  "updated_at": "2026/12/01"
 }

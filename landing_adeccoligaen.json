@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_8066e8ad4a51404b8c72e33bddd842ae",
@@ -644,6 +644,24 @@
     "season": "2026",
     "matches": [
       {
+        "match_id": "as_bb416975b7254143acc68402b2115154",
+        "date": "2026-12-06",
+        "time": "16:00",
+        "status": "16:00",
+        "league": "挪威甲级联赛",
+        "league_id": "asl_8066e8ad4a51404b8c72e33bddd842ae",
+        "season": "2026",
+        "home": {
+          "name": "孔斯文格尔",
+          "team_id": "ast_f6f24b311a814eb99fb21fb2d2675b9f"
+        },
+        "away": {
+          "name": "斯塔巴克",
+          "team_id": "ast_ccb9ff736a5b41f799e93d0da61bfbb0"
+        },
+        "venue": ""
+      },
+      {
         "match_id": "as_4c33ad7c6c184e15bdd1592d0a309d01",
         "date": "2026-11-29",
         "time": "13:30",
@@ -661,7 +679,7 @@
         },
         "ht_score": "0-1",
         "reg_score": "2-1",
-        "venue": "",
+        "venue": "纳德鲁德体育场",
         "status_label": "完场"
       },
       {
@@ -682,7 +700,7 @@
         },
         "ht_score": "1-1",
         "reg_score": "1-2",
-        "venue": "",
+        "venue": "Stavollen kunstgress",
         "status_label": "完场"
       },
       {
@@ -5810,7 +5828,26 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "match_id": "as_bb416975b7254143acc68402b2115154",
+        "date": "2026-12-06",
+        "time": "16:00",
+        "status": "16:00",
+        "league": "挪威甲级联赛",
+        "league_id": "asl_8066e8ad4a51404b8c72e33bddd842ae",
+        "season": "2026",
+        "home": {
+          "name": "孔斯文格尔",
+          "team_id": "ast_f6f24b311a814eb99fb21fb2d2675b9f"
+        },
+        "away": {
+          "name": "斯塔巴克",
+          "team_id": "ast_ccb9ff736a5b41f799e93d0da61bfbb0"
+        },
+        "venue": ""
+      }
+    ]
   },
   "champions": [
     {
@@ -8506,8 +8543,8 @@
     "distinct_title_holders": 6,
     "teams_all_time": 36,
     "standings_rows_current": 16,
-    "matches_current_season": 246,
-    "upcoming_matches": 0
+    "matches_current_season": 247,
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/11/30"
+  "updated_at": "2026/12/01"
 }

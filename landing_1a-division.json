@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026-2027",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
@@ -238,6 +238,7 @@
       },
       {
         "position": 7,
+        "team_id": "ast_657001f610c14f49b5af5e28679a27cc",
         "team": "San Marcos",
         "played": 18,
         "wins": 5,
@@ -385,7 +386,8 @@
       },
       {
         "position": 7,
-        "team": "阿帕雷西达",
+        "team_id": "ast_657001f610c14f49b5af5e28679a27cc",
+        "team": "圣马尔科斯",
         "played": 18,
         "wins": 5,
         "draws": 3,
@@ -461,6 +463,86 @@
   "fixtures": {
     "season": "2026-2027",
     "matches": [
+      {
+        "match_id": "as_f3fe02b73bad45f684cd26cb5c8bca48",
+        "date": "2026-12-07",
+        "time": "00:00",
+        "status": "Not Started",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "迪里安根",
+          "team_id": "ast_3000c58fcc1a449ba613a74960f5b392"
+        },
+        "away": {
+          "name": "皇家埃斯特利",
+          "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_a8ab697d7f004f8883b776b3f0dfb6eb",
+        "date": "2026-12-06",
+        "time": "00:00",
+        "status": "Not Started",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "马那瓜FC",
+          "team_id": "ast_39a118c6f38341a2b820af1bfb4d1d60"
+        },
+        "away": {
+          "name": "马那瓜UNAN",
+          "team_id": "ast_cc7080b99c2342688321977f209ae7a3"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_7d7423b2bef544779c5e890abb24953a",
+        "date": "2026-12-03",
+        "time": "00:00",
+        "status": "Not Started",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "马那瓜UNAN",
+          "team_id": "ast_cc7080b99c2342688321977f209ae7a3"
+        },
+        "away": {
+          "name": "马那瓜FC",
+          "team_id": "ast_39a118c6f38341a2b820af1bfb4d1d60"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_b19f44262c5f4012aeed2a97023999e6",
+        "date": "2026-12-03",
+        "time": "02:00",
+        "status": "Not Started",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "皇家埃斯特利",
+          "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
+        },
+        "away": {
+          "name": "迪里安根",
+          "team_id": "ast_3000c58fcc1a449ba613a74960f5b392"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
       {
         "match_id": "as_3759004670284a84a23b5aa96ece1752",
         "date": "2026-11-29",
@@ -2394,7 +2476,88 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "match_id": "as_f3fe02b73bad45f684cd26cb5c8bca48",
+        "date": "2026-12-07",
+        "time": "00:00",
+        "status": "Not Started",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "迪里安根",
+          "team_id": "ast_3000c58fcc1a449ba613a74960f5b392"
+        },
+        "away": {
+          "name": "皇家埃斯特利",
+          "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_a8ab697d7f004f8883b776b3f0dfb6eb",
+        "date": "2026-12-06",
+        "time": "00:00",
+        "status": "Not Started",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "马那瓜FC",
+          "team_id": "ast_39a118c6f38341a2b820af1bfb4d1d60"
+        },
+        "away": {
+          "name": "马那瓜UNAN",
+          "team_id": "ast_cc7080b99c2342688321977f209ae7a3"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_b19f44262c5f4012aeed2a97023999e6",
+        "date": "2026-12-03",
+        "time": "02:00",
+        "status": "Not Started",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "皇家埃斯特利",
+          "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
+        },
+        "away": {
+          "name": "迪里安根",
+          "team_id": "ast_3000c58fcc1a449ba613a74960f5b392"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_7d7423b2bef544779c5e890abb24953a",
+        "date": "2026-12-03",
+        "time": "00:00",
+        "status": "Not Started",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "马那瓜UNAN",
+          "team_id": "ast_cc7080b99c2342688321977f209ae7a3"
+        },
+        "away": {
+          "name": "马那瓜FC",
+          "team_id": "ast_39a118c6f38341a2b820af1bfb4d1d60"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      }
+    ]
   },
   "champions": [
     {
@@ -4727,8 +4890,8 @@
     "distinct_title_holders": 4,
     "teams_all_time": 17,
     "standings_rows_current": 10,
-    "matches_current_season": 92,
-    "upcoming_matches": 0
+    "matches_current_season": 96,
+    "upcoming_matches": 4
   },
-  "updated_at": "2026/11/30"
+  "updated_at": "2026/12/01"
 }

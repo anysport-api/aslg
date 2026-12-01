@@ -260,6 +260,20 @@
       },
       {
         "position": 6,
+        "team_id": "ast_8f1717a49e1c4c8e8bbf2715f71dfc24",
+        "team": "Legnica",
+        "played": 16,
+        "wins": 6,
+        "draws": 6,
+        "losses": 4,
+        "goals_for": 23,
+        "goals_against": 15,
+        "goal_difference": 8,
+        "points": 24,
+        "form": "WDDDD"
+      },
+      {
+        "position": 7,
         "team_id": "ast_5ccf506f54074dbf90ad37f977b0843c",
         "team": "Arka Gdynia",
         "played": 16,
@@ -273,21 +287,21 @@
         "form": "WWWDW"
       },
       {
-        "position": 7,
+        "position": 8,
         "team_id": "ast_50f437df1762416dbeb984c74674f413",
         "team": "Polonia Bytom",
-        "played": 15,
+        "played": 16,
         "wins": 6,
         "draws": 6,
-        "losses": 3,
-        "goals_for": 24,
-        "goals_against": 24,
-        "goal_difference": 0,
+        "losses": 4,
+        "goals_for": 25,
+        "goals_against": 26,
+        "goal_difference": -1,
         "points": 24,
-        "form": "LWWWW"
+        "form": "LLWWW"
       },
       {
-        "position": 8,
+        "position": 9,
         "team_id": "ast_4da3774d80c54ea19ecf044870b6a262",
         "team": "Stal Mielec",
         "played": 16,
@@ -301,7 +315,7 @@
         "form": "WDWWD"
       },
       {
-        "position": 9,
+        "position": 10,
         "team_id": "ast_30c9c77d487241918c01fa75af6f0c44",
         "team": "Ruch Chorzow",
         "played": 16,
@@ -313,20 +327,6 @@
         "goal_difference": 1,
         "points": 22,
         "form": "LLLDW"
-      },
-      {
-        "position": 10,
-        "team_id": "ast_8f1717a49e1c4c8e8bbf2715f71dfc24",
-        "team": "Legnica",
-        "played": 15,
-        "wins": 5,
-        "draws": 6,
-        "losses": 4,
-        "goals_for": 21,
-        "goals_against": 14,
-        "goal_difference": 7,
-        "points": 21,
-        "form": "DDDDW"
       },
       {
         "position": 11,
@@ -519,6 +519,21 @@
       },
       {
         "position": 6,
+        "team_id": "ast_8f1717a49e1c4c8e8bbf2715f71dfc24",
+        "team": "莱格尼察",
+        "played": 16,
+        "wins": 6,
+        "draws": 6,
+        "losses": 4,
+        "goals_for": 23,
+        "goals_against": 15,
+        "goal_difference": 8,
+        "points": 24,
+        "form": "WDDDD",
+        "form_label": "胜平平平平"
+      },
+      {
+        "position": 7,
         "team_id": "ast_5ccf506f54074dbf90ad37f977b0843c",
         "team": "阿尔卡格丁尼亚",
         "played": 16,
@@ -533,22 +548,22 @@
         "form_label": "胜胜胜平胜"
       },
       {
-        "position": 7,
+        "position": 8,
         "team_id": "ast_50f437df1762416dbeb984c74674f413",
         "team": "波兰尼亚·比托姆",
-        "played": 15,
+        "played": 16,
         "wins": 6,
         "draws": 6,
-        "losses": 3,
-        "goals_for": 24,
-        "goals_against": 24,
-        "goal_difference": 0,
+        "losses": 4,
+        "goals_for": 25,
+        "goals_against": 26,
+        "goal_difference": -1,
         "points": 24,
-        "form": "LWWWW",
-        "form_label": "负胜胜胜胜"
+        "form": "LLWWW",
+        "form_label": "负负胜胜胜"
       },
       {
-        "position": 8,
+        "position": 9,
         "team_id": "ast_4da3774d80c54ea19ecf044870b6a262",
         "team": "斯塔尔米耶莱茨",
         "played": 16,
@@ -563,7 +578,7 @@
         "form_label": "胜平胜胜平"
       },
       {
-        "position": 9,
+        "position": 10,
         "team_id": "ast_30c9c77d487241918c01fa75af6f0c44",
         "team": "鲁赫·霍尔佐夫",
         "played": 16,
@@ -576,21 +591,6 @@
         "points": 22,
         "form": "LLLDW",
         "form_label": "负负负平胜"
-      },
-      {
-        "position": 10,
-        "team_id": "ast_8f1717a49e1c4c8e8bbf2715f71dfc24",
-        "team": "莱格尼察",
-        "played": 15,
-        "wins": 5,
-        "draws": 6,
-        "losses": 4,
-        "goals_for": 21,
-        "goals_against": 14,
-        "goal_difference": 7,
-        "points": 21,
-        "form": "DDDDW",
-        "form_label": "平平平平胜"
       },
       {
         "position": 11,
@@ -3795,7 +3795,7 @@
         "match_id": "as_315cb7a3c2bd4da384f6ed7e716ba0fd",
         "date": "2026-12-07",
         "time": "16:30",
-        "status": "Not Started",
+        "status": "16:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3807,15 +3807,13 @@
           "name": "特尔马利卡B-B.",
           "team_id": "ast_736d4fd86aee40a48085b4410641d9c9"
         },
-        "ht_score": "-",
-        "venue": "Boisko ul. Pilkarska 8",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_6367e08b4a9a4774b9407d6b5ae25d0a",
         "date": "2026-12-06",
         "time": "11:00",
-        "status": "Not Started",
+        "status": "11:00",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3827,15 +3825,13 @@
           "name": "波德贝斯基",
           "team_id": "ast_f06781519182439b9bc44d7e3dc4b660"
         },
-        "ht_score": "-",
-        "venue": "Stadion Polonii",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_25a21c4176ee4c61a7d1e2b627ecccda",
         "date": "2026-12-06",
         "time": "13:30",
-        "status": "Not Started",
+        "status": "13:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3847,15 +3843,13 @@
           "name": "普斯恰",
           "team_id": "ast_6b8b03e9b2be4608b2d4ac9bf665be86"
         },
-        "ht_score": "-",
-        "venue": "Superauto.pl Stadion Slaski",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_0099733ed2374fb3a20e7c49ca2ec3d7",
         "date": "2026-12-06",
         "time": "16:00",
-        "status": "Not Started",
+        "status": "16:00",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3867,15 +3861,13 @@
           "name": "瓦尔塔波兹南",
           "team_id": "ast_2a4432d2936541feabc4aa2f7be1907a"
         },
-        "ht_score": "-",
-        "venue": "Stadion Miejski w Rzeszowie",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_bf0a068cf3904fa196ea9e398465c151",
         "date": "2026-12-05",
         "time": "14:30",
-        "status": "Not Started",
+        "status": "14:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3887,15 +3879,13 @@
           "name": "奥德拉奥波莱",
           "team_id": "ast_3c50e94f72864436b875167741a92df3"
         },
-        "ht_score": "-",
-        "venue": "城市体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_dca33939669c491b94f7ddd436918a83",
         "date": "2026-12-05",
         "time": "14:30",
-        "status": "Not Started",
+        "status": "14:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3907,15 +3897,13 @@
           "name": "赫罗布里格沃",
           "team_id": "ast_450d2bdd173e44a79b5084851e7205a1"
         },
-        "ht_score": "-",
-        "venue": "Polsat Plus Arena",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_c20649a1aad14a3280753cfe9b810d88",
         "date": "2026-12-05",
         "time": "14:30",
-        "status": "Not Started",
+        "status": "14:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3927,15 +3915,13 @@
           "name": "LKS 罗兹",
           "team_id": "ast_75d40ce70cd048f9929711ef9c2de0c3"
         },
-        "ht_score": "-",
-        "venue": "城市体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_8cab662845b34132ae4a9859c825544f",
         "date": "2026-12-04",
         "time": "17:00",
-        "status": "Not Started",
+        "status": "17:00",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3947,15 +3933,13 @@
           "name": "莱格尼察",
           "team_id": "ast_8f1717a49e1c4c8e8bbf2715f71dfc24"
         },
-        "ht_score": "-",
-        "venue": "ROSRRiT体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_36d9e1e3ce904d7697288693276dfb3c",
         "date": "2026-12-04",
         "time": "19:30",
-        "status": "Not Started",
+        "status": "19:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3967,15 +3951,13 @@
           "name": "阿尔卡格丁尼亚",
           "team_id": "ast_5ccf506f54074dbf90ad37f977b0843c"
         },
-        "ht_score": "-",
-        "venue": "Stadion Miejski przy Solskiego 1 w Mielcu",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_ea521abf42c74e28b2e7127753cb4156",
         "date": "2026-11-30",
         "time": "16:15",
-        "status": "16:15",
+        "status": "FT",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3987,7 +3969,10 @@
           "name": "波兰尼亚·比托姆",
           "team_id": "ast_50f437df1762416dbeb984c74674f413"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_68f2241aac5b44f8bbdd08378619eed6",
@@ -7178,7 +7163,7 @@
         "match_id": "as_315cb7a3c2bd4da384f6ed7e716ba0fd",
         "date": "2026-12-07",
         "time": "16:30",
-        "status": "Not Started",
+        "status": "16:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7190,15 +7175,13 @@
           "name": "特尔马利卡B-B.",
           "team_id": "ast_736d4fd86aee40a48085b4410641d9c9"
         },
-        "ht_score": "-",
-        "venue": "Boisko ul. Pilkarska 8",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_0099733ed2374fb3a20e7c49ca2ec3d7",
         "date": "2026-12-06",
         "time": "16:00",
-        "status": "Not Started",
+        "status": "16:00",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7210,15 +7193,13 @@
           "name": "瓦尔塔波兹南",
           "team_id": "ast_2a4432d2936541feabc4aa2f7be1907a"
         },
-        "ht_score": "-",
-        "venue": "Stadion Miejski w Rzeszowie",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_25a21c4176ee4c61a7d1e2b627ecccda",
         "date": "2026-12-06",
         "time": "13:30",
-        "status": "Not Started",
+        "status": "13:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7230,15 +7211,13 @@
           "name": "普斯恰",
           "team_id": "ast_6b8b03e9b2be4608b2d4ac9bf665be86"
         },
-        "ht_score": "-",
-        "venue": "Superauto.pl Stadion Slaski",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_6367e08b4a9a4774b9407d6b5ae25d0a",
         "date": "2026-12-06",
         "time": "11:00",
-        "status": "Not Started",
+        "status": "11:00",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7250,15 +7229,13 @@
           "name": "波德贝斯基",
           "team_id": "ast_f06781519182439b9bc44d7e3dc4b660"
         },
-        "ht_score": "-",
-        "venue": "Stadion Polonii",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_c20649a1aad14a3280753cfe9b810d88",
         "date": "2026-12-05",
         "time": "14:30",
-        "status": "Not Started",
+        "status": "14:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7270,15 +7247,13 @@
           "name": "LKS 罗兹",
           "team_id": "ast_75d40ce70cd048f9929711ef9c2de0c3"
         },
-        "ht_score": "-",
-        "venue": "城市体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_dca33939669c491b94f7ddd436918a83",
         "date": "2026-12-05",
         "time": "14:30",
-        "status": "Not Started",
+        "status": "14:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7290,15 +7265,13 @@
           "name": "赫罗布里格沃",
           "team_id": "ast_450d2bdd173e44a79b5084851e7205a1"
         },
-        "ht_score": "-",
-        "venue": "Polsat Plus Arena",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_bf0a068cf3904fa196ea9e398465c151",
         "date": "2026-12-05",
         "time": "14:30",
-        "status": "Not Started",
+        "status": "14:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7310,15 +7283,13 @@
           "name": "奥德拉奥波莱",
           "team_id": "ast_3c50e94f72864436b875167741a92df3"
         },
-        "ht_score": "-",
-        "venue": "城市体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_36d9e1e3ce904d7697288693276dfb3c",
         "date": "2026-12-04",
         "time": "19:30",
-        "status": "Not Started",
+        "status": "19:30",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7330,15 +7301,13 @@
           "name": "阿尔卡格丁尼亚",
           "team_id": "ast_5ccf506f54074dbf90ad37f977b0843c"
         },
-        "ht_score": "-",
-        "venue": "Stadion Miejski przy Solskiego 1 w Mielcu",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_8cab662845b34132ae4a9859c825544f",
         "date": "2026-12-04",
         "time": "17:00",
-        "status": "Not Started",
+        "status": "17:00",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7349,26 +7318,6 @@
         "away": {
           "name": "莱格尼察",
           "team_id": "ast_8f1717a49e1c4c8e8bbf2715f71dfc24"
-        },
-        "ht_score": "-",
-        "venue": "ROSRRiT体育场",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_ea521abf42c74e28b2e7127753cb4156",
-        "date": "2026-11-30",
-        "time": "16:15",
-        "status": "16:15",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
-        "season": "2026/2027",
-        "home": {
-          "name": "莱格尼察",
-          "team_id": "ast_8f1717a49e1c4c8e8bbf2715f71dfc24"
-        },
-        "away": {
-          "name": "波兰尼亚·比托姆",
-          "team_id": "ast_50f437df1762416dbeb984c74674f413"
         },
         "venue": ""
       }
@@ -14062,13 +14011,13 @@
     }
   },
   "stats": {
-    "matches_completed": 143,
-    "total_goals": 385,
+    "matches_completed": 144,
+    "total_goals": 388,
     "avg_goals_per_match": 2.69,
-    "home_wins": 62,
+    "home_wins": 63,
     "draws": 38,
     "away_wins": 43,
-    "home_win_pct": 43.4,
+    "home_win_pct": 43.8,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -14866,7 +14815,7 @@
     "teams_all_time": 78,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 19
+    "upcoming_matches": 18
   },
-  "updated_at": "2026/11/30"
+  "updated_at": "2026/12/01"
 }
