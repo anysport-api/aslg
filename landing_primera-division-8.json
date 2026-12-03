@@ -3017,7 +3017,7 @@
         "match_id": "as_f47ecf9b341c44b8ab9c426d65a40daf",
         "date": "2026-12-02",
         "time": "22:00",
-        "status": "22:00",
+        "status": "FT",
         "league": "巴拉圭甲级联赛",
         "league_id": "asl_4f1a72b9df0e4f3aa27f17c58f65db4e",
         "season": "2026",
@@ -3029,7 +3029,10 @@
           "name": "卢奎诺体育",
           "team_id": "ast_dc69c491da244bc584c7ceaaa2db3acf"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_0ccea5c22798419b85a5c8371d7a705d",
@@ -3070,7 +3073,7 @@
         },
         "ht_score": "0-1",
         "reg_score": "3-1",
-        "venue": "",
+        "venue": "蒂戈·拉韦尔塔体育场",
         "status_label": "完场"
       },
       {
@@ -8540,24 +8543,6 @@
           "team_id": "ast_22af90edab57462cbd2f20a33cd31406"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_f47ecf9b341c44b8ab9c426d65a40daf",
-        "date": "2026-12-02",
-        "time": "22:00",
-        "status": "22:00",
-        "league": "巴拉圭甲级联赛",
-        "league_id": "asl_4f1a72b9df0e4f3aa27f17c58f65db4e",
-        "season": "2026",
-        "home": {
-          "name": "雷科莱塔",
-          "team_id": "ast_601351189aab40b0beefdb417a63e630"
-        },
-        "away": {
-          "name": "卢奎诺体育",
-          "team_id": "ast_dc69c491da244bc584c7ceaaa2db3acf"
-        },
-        "venue": ""
       }
     ]
   },
@@ -10148,13 +10133,13 @@
     }
   },
   "stats": {
-    "matches_completed": 258,
-    "total_goals": 644,
+    "matches_completed": 259,
+    "total_goals": 648,
     "avg_goals_per_match": 2.5,
     "home_wins": 110,
     "draws": 66,
-    "away_wins": 82,
-    "home_win_pct": 42.6,
+    "away_wins": 83,
+    "home_win_pct": 42.5,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -10965,7 +10950,7 @@
     "teams_all_time": 23,
     "standings_rows_current": 12,
     "matches_current_season": 264,
-    "upcoming_matches": 6
+    "upcoming_matches": 5
   },
-  "updated_at": "2026/12/01"
+  "updated_at": "2026/12/03"
 }

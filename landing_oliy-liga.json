@@ -150,15 +150,15 @@
         "position": 1,
         "team_id": "ast_23304dd4b8a54025b647ae709e267b56",
         "team": "Neftchi Fargona",
-        "played": 29,
+        "played": 30,
         "wins": 20,
         "draws": 5,
-        "losses": 4,
+        "losses": 5,
         "goals_for": 69,
-        "goals_against": 28,
-        "goal_difference": 41,
+        "goals_against": 29,
+        "goal_difference": 40,
         "points": 65,
-        "form": "DLWWW"
+        "form": "LDLWW"
       },
       {
         "position": 2,
@@ -360,15 +360,15 @@
         "position": 16,
         "team_id": "ast_9c74f35ba7bd45e493adee4ffabef9d0",
         "team": "Mashal Muborak",
-        "played": 29,
-        "wins": 1,
+        "played": 30,
+        "wins": 2,
         "draws": 3,
         "losses": 25,
-        "goals_for": 14,
+        "goals_for": 15,
         "goals_against": 57,
-        "goal_difference": -43,
-        "points": 6,
-        "form": "DLDLL"
+        "goal_difference": -42,
+        "points": 9,
+        "form": "WDLDL"
       }
     ],
     "zh": [
@@ -376,16 +376,16 @@
         "position": 1,
         "team_id": "ast_23304dd4b8a54025b647ae709e267b56",
         "team": "尼夫奇法尔戈纳",
-        "played": 29,
+        "played": 30,
         "wins": 20,
         "draws": 5,
-        "losses": 4,
+        "losses": 5,
         "goals_for": 69,
-        "goals_against": 28,
-        "goal_difference": 41,
+        "goals_against": 29,
+        "goal_difference": 40,
         "points": 65,
-        "form": "DLWWW",
-        "form_label": "平负胜胜胜"
+        "form": "LDLWW",
+        "form_label": "负平负胜胜"
       },
       {
         "position": 2,
@@ -601,16 +601,16 @@
         "position": 16,
         "team_id": "ast_9c74f35ba7bd45e493adee4ffabef9d0",
         "team": "马沙尔·穆博拉克",
-        "played": 29,
-        "wins": 1,
+        "played": 30,
+        "wins": 2,
         "draws": 3,
         "losses": 25,
-        "goals_for": 14,
+        "goals_for": 15,
         "goals_against": 57,
-        "goal_difference": -43,
-        "points": 6,
-        "form": "DLDLL",
-        "form_label": "平负平负负"
+        "goal_difference": -42,
+        "points": 9,
+        "form": "WDLDL",
+        "form_label": "胜平负平负"
       }
     ]
   },
@@ -761,7 +761,7 @@
         "match_id": "as_6a0eae688d6849cbab0976eaa14801eb",
         "date": "2026-12-02",
         "time": "11:00",
-        "status": "11:00",
+        "status": "FT",
         "league": "乌兹别克斯坦Oliy Liga",
         "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
         "season": "2026",
@@ -773,7 +773,10 @@
           "name": "尼夫奇法尔戈纳",
           "team_id": "ast_23304dd4b8a54025b647ae709e267b56"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_959b35634e324fe492965207cb0c5330",
@@ -5774,41 +5777,6 @@
           "team_id": "ast_b87e15a2d67a4e0485a87e04d995af66"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_ec52a334996b426e8f95de30511bc453",
-        "date": "2026-12-02",
-        "time": "11:00",
-        "status": "11:00",
-        "league": "乌兹别克斯坦Oliy Liga",
-        "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
-        "home": {
-          "name": "马沙尔·穆博拉克",
-          "team_id": "ast_9c74f35ba7bd45e493adee4ffabef9d0"
-        },
-        "away": {
-          "name": "尼夫奇法尔戈纳",
-          "team_id": "ast_23304dd4b8a54025b647ae709e267b56"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_6a0eae688d6849cbab0976eaa14801eb",
-        "date": "2026-12-02",
-        "time": "11:00",
-        "status": "11:00",
-        "league": "乌兹别克斯坦Oliy Liga",
-        "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
-        "season": "2026",
-        "home": {
-          "name": "马沙尔·穆博拉克",
-          "team_id": "ast_9c74f35ba7bd45e493adee4ffabef9d0"
-        },
-        "away": {
-          "name": "尼夫奇法尔戈纳",
-          "team_id": "ast_23304dd4b8a54025b647ae709e267b56"
-        },
-        "venue": ""
       }
     ]
   },
@@ -7692,13 +7660,13 @@
     }
   },
   "stats": {
-    "matches_completed": 232,
-    "total_goals": 607,
-    "avg_goals_per_match": 2.62,
-    "home_wins": 96,
+    "matches_completed": 233,
+    "total_goals": 608,
+    "avg_goals_per_match": 2.61,
+    "home_wins": 97,
     "draws": 54,
     "away_wins": 82,
-    "home_win_pct": 41.4,
+    "home_win_pct": 41.6,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -7726,7 +7694,7 @@
     "leader": {
       "team": "Neftchi Fargona",
       "points": 65,
-      "played": 29
+      "played": 30
     }
   },
   "coverage": {
@@ -7823,15 +7791,15 @@
             "position": 1,
             "team_id": "ast_23304dd4b8a54025b647ae709e267b56",
             "team": "Neftchi Fargona",
-            "played": 29,
+            "played": 30,
             "wins": 20,
             "draws": 5,
-            "losses": 4,
+            "losses": 5,
             "goals_for": 69,
-            "goals_against": 28,
-            "goal_difference": 41,
+            "goals_against": 29,
+            "goal_difference": 40,
             "points": 65,
-            "form": "DLWWW"
+            "form": "LDLWW"
           },
           {
             "position": 2,
@@ -8496,7 +8464,7 @@
     "teams_all_time": 22,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 9
+    "upcoming_matches": 7
   },
-  "updated_at": "2026/12/01"
+  "updated_at": "2026/12/03"
 }

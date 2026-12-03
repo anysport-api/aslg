@@ -246,6 +246,20 @@
       },
       {
         "position": 2,
+        "team_id": "ast_3d550b4f137847668053ce7aebced65b",
+        "team": "Liberec",
+        "played": 16,
+        "wins": 10,
+        "draws": 3,
+        "losses": 3,
+        "goals_for": 24,
+        "goals_against": 12,
+        "goal_difference": 12,
+        "points": 33,
+        "form": "WDWWW"
+      },
+      {
+        "position": 3,
         "team_id": "ast_8639397e0fee4ae9bea22603e676a247",
         "team": "Mlada Boleslav",
         "played": 16,
@@ -257,20 +271,6 @@
         "goal_difference": 9,
         "points": 31,
         "form": "WWDWD"
-      },
-      {
-        "position": 3,
-        "team_id": "ast_3d550b4f137847668053ce7aebced65b",
-        "team": "Liberec",
-        "played": 15,
-        "wins": 9,
-        "draws": 3,
-        "losses": 3,
-        "goals_for": 21,
-        "goals_against": 11,
-        "goal_difference": 10,
-        "points": 30,
-        "form": "DWWWL"
       },
       {
         "position": 4,
@@ -416,15 +416,15 @@
         "position": 14,
         "team_id": "ast_0b06723622d24ec7b9814a8dcf0c6404",
         "team": "Ostrava",
-        "played": 15,
+        "played": 16,
         "wins": 4,
         "draws": 2,
-        "losses": 9,
-        "goals_for": 13,
-        "goals_against": 28,
-        "goal_difference": -15,
+        "losses": 10,
+        "goals_for": 14,
+        "goals_against": 31,
+        "goal_difference": -17,
         "points": 14,
-        "form": "LLWLD"
+        "form": "LLLWL"
       },
       {
         "position": 15,
@@ -473,6 +473,21 @@
       },
       {
         "position": 2,
+        "team_id": "ast_3d550b4f137847668053ce7aebced65b",
+        "team": "利贝雷茨斯洛伐克",
+        "played": 16,
+        "wins": 10,
+        "draws": 3,
+        "losses": 3,
+        "goals_for": 24,
+        "goals_against": 12,
+        "goal_difference": 12,
+        "points": 33,
+        "form": "WDWWW",
+        "form_label": "胜平胜胜胜"
+      },
+      {
+        "position": 3,
         "team_id": "ast_8639397e0fee4ae9bea22603e676a247",
         "team": "姆拉达博莱斯拉夫",
         "played": 16,
@@ -485,21 +500,6 @@
         "points": 31,
         "form": "WWDWD",
         "form_label": "胜胜平胜平"
-      },
-      {
-        "position": 3,
-        "team_id": "ast_3d550b4f137847668053ce7aebced65b",
-        "team": "利贝雷茨斯洛伐克",
-        "played": 15,
-        "wins": 9,
-        "draws": 3,
-        "losses": 3,
-        "goals_for": 21,
-        "goals_against": 11,
-        "goal_difference": 10,
-        "points": 30,
-        "form": "DWWWL",
-        "form_label": "平胜胜胜负"
       },
       {
         "position": 4,
@@ -655,16 +655,16 @@
         "position": 14,
         "team_id": "ast_0b06723622d24ec7b9814a8dcf0c6404",
         "team": "奥斯特拉瓦",
-        "played": 15,
+        "played": 16,
         "wins": 4,
         "draws": 2,
-        "losses": 9,
-        "goals_for": 13,
-        "goals_against": 28,
-        "goal_difference": -15,
+        "losses": 10,
+        "goals_for": 14,
+        "goals_against": 31,
+        "goal_difference": -17,
         "points": 14,
-        "form": "LLWLD",
-        "form_label": "负负胜负平"
+        "form": "LLLWL",
+        "form_label": "负负负胜负"
       },
       {
         "position": 15,
@@ -5349,7 +5349,7 @@
         "match_id": "as_d499cba39b5c41b4ba4bb171bab130e0",
         "date": "2026-12-02",
         "time": "17:00",
-        "status": "17:00",
+        "status": "FT",
         "league": "捷克甲级联赛",
         "league_id": "asl_dd3df7c4b4814203bfcc413b86144445",
         "season": "2026/2027",
@@ -5361,7 +5361,10 @@
           "name": "奥斯特拉瓦",
           "team_id": "ast_0b06723622d24ec7b9814a8dcf0c6404"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "3-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_d3890bc0d3cb4dbdae7f59782a82a8b3",
@@ -8333,24 +8336,6 @@
         "away": {
           "name": "布拉格斯拉维亚",
           "team_id": "ast_55f012d76c6b46d99a0c9f1ff0516a15"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_d499cba39b5c41b4ba4bb171bab130e0",
-        "date": "2026-12-02",
-        "time": "17:00",
-        "status": "17:00",
-        "league": "捷克甲级联赛",
-        "league_id": "asl_dd3df7c4b4814203bfcc413b86144445",
-        "season": "2026/2027",
-        "home": {
-          "name": "利贝雷茨斯洛伐克",
-          "team_id": "ast_3d550b4f137847668053ce7aebced65b"
-        },
-        "away": {
-          "name": "奥斯特拉瓦",
-          "team_id": "ast_0b06723622d24ec7b9814a8dcf0c6404"
         },
         "venue": ""
       }
@@ -13880,13 +13865,13 @@
     }
   },
   "stats": {
-    "matches_completed": 127,
-    "total_goals": 357,
-    "avg_goals_per_match": 2.81,
-    "home_wins": 52,
+    "matches_completed": 128,
+    "total_goals": 361,
+    "avg_goals_per_match": 2.82,
+    "home_wins": 53,
     "draws": 29,
     "away_wins": 46,
-    "home_win_pct": 40.9,
+    "home_win_pct": 41.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -14023,6 +14008,20 @@
           },
           {
             "position": 2,
+            "team_id": "ast_3d550b4f137847668053ce7aebced65b",
+            "team": "Liberec",
+            "played": 16,
+            "wins": 10,
+            "draws": 3,
+            "losses": 3,
+            "goals_for": 24,
+            "goals_against": 12,
+            "goal_difference": 12,
+            "points": 33,
+            "form": "WDWWW"
+          },
+          {
+            "position": 3,
             "team_id": "ast_8639397e0fee4ae9bea22603e676a247",
             "team": "Mlada Boleslav",
             "played": 16,
@@ -14034,20 +14033,6 @@
             "goal_difference": 9,
             "points": 31,
             "form": "WWDWD"
-          },
-          {
-            "position": 3,
-            "team_id": "ast_3d550b4f137847668053ce7aebced65b",
-            "team": "Liberec",
-            "played": 15,
-            "wins": 9,
-            "draws": 3,
-            "losses": 3,
-            "goals_for": 21,
-            "goals_against": 11,
-            "goal_difference": 10,
-            "points": 30,
-            "form": "DWWWL"
           }
         ],
         "meta": {
@@ -14684,7 +14669,7 @@
     "teams_all_time": 30,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 17
+    "upcoming_matches": 16
   },
-  "updated_at": "2026/12/01"
+  "updated_at": "2026/12/03"
 }

@@ -688,42 +688,41 @@
       {
         "match_id": "as_9d79b28a40dd4830b67a20a9fd20c893",
         "date": "2026-12-05",
-        "time": "14:00",
-        "status": "Not Started",
+        "time": "10:00",
+        "status": "10:00",
         "league": "白俄罗斯超级联赛",
         "league_id": "asl_e756d0575fef46dd9ddc5de5a5db0d3b",
         "season": "2026",
         "home": {
-          "name": "阿森纳季尔任斯克",
-          "team_id": "ast_cb43279d453a437eb27a35efe7810c4e"
-        },
-        "away": {
           "name": "斯卢茨克",
           "team_id": "ast_b424c60a729a4828887aa86adcf0ff5b"
         },
-        "ht_score": "-",
-        "venue": "Gorodskoy Stadion",
-        "status_label": "未开赛"
+        "away": {
+          "name": "阿森纳季尔任斯克",
+          "team_id": "ast_cb43279d453a437eb27a35efe7810c4e"
+        },
+        "venue": ""
       },
       {
         "match_id": "as_47642ea6dce24ec587cf82a0f2bb4af5",
         "date": "2026-12-02",
-        "time": "14:00",
-        "status": "Not Started",
+        "time": "15:00",
+        "status": "FT",
         "league": "白俄罗斯超级联赛",
         "league_id": "asl_e756d0575fef46dd9ddc5de5a5db0d3b",
         "season": "2026",
         "home": {
-          "name": "斯卢茨克",
-          "team_id": "ast_b424c60a729a4828887aa86adcf0ff5b"
-        },
-        "away": {
           "name": "阿森纳季尔任斯克",
           "team_id": "ast_cb43279d453a437eb27a35efe7810c4e"
         },
-        "ht_score": "-",
-        "venue": "市立体育场",
-        "status_label": "未开赛"
+        "away": {
+          "name": "斯卢茨克",
+          "team_id": "ast_b424c60a729a4828887aa86adcf0ff5b"
+        },
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_245026d333bb4bf1b710290e22a1791d",
@@ -5770,28 +5769,8 @@
       {
         "match_id": "as_9d79b28a40dd4830b67a20a9fd20c893",
         "date": "2026-12-05",
-        "time": "14:00",
-        "status": "Not Started",
-        "league": "白俄罗斯超级联赛",
-        "league_id": "asl_e756d0575fef46dd9ddc5de5a5db0d3b",
-        "season": "2026",
-        "home": {
-          "name": "阿森纳季尔任斯克",
-          "team_id": "ast_cb43279d453a437eb27a35efe7810c4e"
-        },
-        "away": {
-          "name": "斯卢茨克",
-          "team_id": "ast_b424c60a729a4828887aa86adcf0ff5b"
-        },
-        "ht_score": "-",
-        "venue": "Gorodskoy Stadion",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_47642ea6dce24ec587cf82a0f2bb4af5",
-        "date": "2026-12-02",
-        "time": "14:00",
-        "status": "Not Started",
+        "time": "10:00",
+        "status": "10:00",
         "league": "白俄罗斯超级联赛",
         "league_id": "asl_e756d0575fef46dd9ddc5de5a5db0d3b",
         "season": "2026",
@@ -5803,9 +5782,7 @@
           "name": "阿森纳季尔任斯克",
           "team_id": "ast_cb43279d453a437eb27a35efe7810c4e"
         },
-        "ht_score": "-",
-        "venue": "市立体育场",
-        "status_label": "未开赛"
+        "venue": ""
       }
     ]
   },
@@ -9965,13 +9942,13 @@
     }
   },
   "stats": {
-    "matches_completed": 240,
-    "total_goals": 637,
+    "matches_completed": 241,
+    "total_goals": 638,
     "avg_goals_per_match": 2.65,
-    "home_wins": 99,
+    "home_wins": 100,
     "draws": 55,
     "away_wins": 86,
-    "home_win_pct": 41.2,
+    "home_win_pct": 41.5,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -10767,7 +10744,7 @@
     "teams_all_time": 31,
     "standings_rows_current": 16,
     "matches_current_season": 242,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/01"
+  "updated_at": "2026/12/03"
 }

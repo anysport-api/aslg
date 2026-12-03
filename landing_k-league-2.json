@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_58f97cf2806f4c20a4f873c156e1f20c",
@@ -622,7 +622,7 @@
         "match_id": "as_66ab6beb07ee471d8bdd9b958dc37690",
         "date": "2026-12-02",
         "time": "10:00",
-        "status": "10:00",
+        "status": "FT",
         "league": "韩国乙级联赛",
         "league_id": "asl_58f97cf2806f4c20a4f873c156e1f20c",
         "season": "2026",
@@ -634,13 +634,16 @@
           "name": "华城",
           "team_id": "ast_bec607ded1cc4e2cb56b91ff74615dde"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_cb0c5b7ae64b40ada25a0ea1c23c85b1",
         "date": "2026-12-02",
         "time": "10:00",
-        "status": "10:00",
+        "status": "FT",
         "league": "韩国乙级联赛",
         "league_id": "asl_58f97cf2806f4c20a4f873c156e1f20c",
         "season": "2026",
@@ -652,7 +655,10 @@
           "name": "釜山",
           "team_id": "ast_428dc24ee7884a209151a451c128c5f2"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_7961e39b39a64d1e9882be14c0c7cf37",
@@ -6367,44 +6373,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_cb0c5b7ae64b40ada25a0ea1c23c85b1",
-        "date": "2026-12-02",
-        "time": "10:00",
-        "status": "10:00",
-        "league": "韩国乙级联赛",
-        "league_id": "asl_58f97cf2806f4c20a4f873c156e1f20c",
-        "season": "2026",
-        "home": {
-          "name": "首尔E-Land",
-          "team_id": "ast_311e5366590741a1acd19a3be2022863"
-        },
-        "away": {
-          "name": "釜山",
-          "team_id": "ast_428dc24ee7884a209151a451c128c5f2"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_66ab6beb07ee471d8bdd9b958dc37690",
-        "date": "2026-12-02",
-        "time": "10:00",
-        "status": "10:00",
-        "league": "韩国乙级联赛",
-        "league_id": "asl_58f97cf2806f4c20a4f873c156e1f20c",
-        "season": "2026",
-        "home": {
-          "name": "大邱",
-          "team_id": "ast_91940d07d4b24557ac2c59a3d3681bc3"
-        },
-        "away": {
-          "name": "华城",
-          "team_id": "ast_bec607ded1cc4e2cb56b91ff74615dde"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -8066,13 +8035,13 @@
     }
   },
   "stats": {
-    "matches_completed": 272,
-    "total_goals": 744,
-    "avg_goals_per_match": 2.74,
+    "matches_completed": 274,
+    "total_goals": 748,
+    "avg_goals_per_match": 2.73,
     "home_wins": 99,
-    "draws": 85,
+    "draws": 87,
     "away_wins": 88,
-    "home_win_pct": 36.4,
+    "home_win_pct": 36.1,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -8870,7 +8839,7 @@
     "teams_all_time": 24,
     "standings_rows_current": 17,
     "matches_current_season": 274,
-    "upcoming_matches": 2
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/01"
+  "updated_at": "2026/12/03"
 }

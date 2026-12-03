@@ -160,17 +160,17 @@
     "en": [
       {
         "position": 1,
-        "team_id": "ast_829c97ff50444a71ac8269c744ec46d0",
-        "team": "America De Cali",
-        "played": 3,
-        "wins": 1,
+        "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461",
+        "team": "Millonarios",
+        "played": 4,
+        "wins": 2,
         "draws": 2,
         "losses": 0,
-        "goals_for": 4,
-        "goals_against": 3,
-        "goal_difference": 1,
-        "points": 5,
-        "form": "DWD"
+        "goals_for": 5,
+        "goals_against": 1,
+        "goal_difference": 4,
+        "points": 8,
+        "form": "WDWD"
       },
       {
         "position": 1,
@@ -202,17 +202,31 @@
       },
       {
         "position": 2,
-        "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461",
-        "team": "Millonarios",
-        "played": 3,
+        "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
+        "team": "Bucaramanga",
+        "played": 4,
         "wins": 1,
         "draws": 2,
-        "losses": 0,
-        "goals_for": 4,
-        "goals_against": 1,
-        "goal_difference": 3,
+        "losses": 1,
+        "goals_for": 8,
+        "goals_against": 8,
+        "goal_difference": 0,
         "points": 5,
-        "form": "DWD"
+        "form": "WDLD"
+      },
+      {
+        "position": 3,
+        "team_id": "ast_829c97ff50444a71ac8269c744ec46d0",
+        "team": "America De Cali",
+        "played": 4,
+        "wins": 1,
+        "draws": 2,
+        "losses": 1,
+        "goals_for": 4,
+        "goals_against": 4,
+        "goal_difference": 0,
+        "points": 5,
+        "form": "LDWD"
       },
       {
         "position": 3,
@@ -229,18 +243,18 @@
         "form": "DWL"
       },
       {
-        "position": 3,
+        "position": 4,
         "team_id": "ast_f7a9559f489d49a990829229b659d955",
         "team": "Dep. Cali",
-        "played": 3,
+        "played": 4,
         "wins": 0,
         "draws": 2,
-        "losses": 1,
-        "goals_for": 2,
-        "goals_against": 3,
-        "goal_difference": -1,
+        "losses": 2,
+        "goals_for": 3,
+        "goals_against": 7,
+        "goal_difference": -4,
         "points": 2,
-        "form": "DLD"
+        "form": "LDLD"
       },
       {
         "position": 4,
@@ -255,20 +269,6 @@
         "goal_difference": -4,
         "points": 1,
         "form": "LLD"
-      },
-      {
-        "position": 4,
-        "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
-        "team": "Bucaramanga",
-        "played": 3,
-        "wins": 0,
-        "draws": 2,
-        "losses": 1,
-        "goals_for": 4,
-        "goals_against": 7,
-        "goal_difference": -3,
-        "points": 2,
-        "form": "DLD"
       },
       {
         "position": 9,
@@ -442,18 +442,18 @@
     "zh": [
       {
         "position": 1,
-        "team_id": "ast_829c97ff50444a71ac8269c744ec46d0",
-        "team": "美洲队（卡利）",
-        "played": 3,
-        "wins": 1,
+        "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461",
+        "team": "米隆纳里奥斯",
+        "played": 4,
+        "wins": 2,
         "draws": 2,
         "losses": 0,
-        "goals_for": 4,
-        "goals_against": 3,
-        "goal_difference": 1,
-        "points": 5,
-        "form": "DWD",
-        "form_label": "平胜平"
+        "goals_for": 5,
+        "goals_against": 1,
+        "goal_difference": 4,
+        "points": 8,
+        "form": "WDWD",
+        "form_label": "胜平胜平"
       },
       {
         "position": 1,
@@ -487,18 +487,33 @@
       },
       {
         "position": 2,
-        "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461",
-        "team": "米隆纳里奥斯",
-        "played": 3,
+        "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
+        "team": "布卡拉曼加",
+        "played": 4,
         "wins": 1,
         "draws": 2,
-        "losses": 0,
-        "goals_for": 4,
-        "goals_against": 1,
-        "goal_difference": 3,
+        "losses": 1,
+        "goals_for": 8,
+        "goals_against": 8,
+        "goal_difference": 0,
         "points": 5,
-        "form": "DWD",
-        "form_label": "平胜平"
+        "form": "WDLD",
+        "form_label": "胜平负平"
+      },
+      {
+        "position": 3,
+        "team_id": "ast_829c97ff50444a71ac8269c744ec46d0",
+        "team": "美洲队（卡利）",
+        "played": 4,
+        "wins": 1,
+        "draws": 2,
+        "losses": 1,
+        "goals_for": 4,
+        "goals_against": 4,
+        "goal_difference": 0,
+        "points": 5,
+        "form": "LDWD",
+        "form_label": "负平胜平"
       },
       {
         "position": 3,
@@ -516,19 +531,19 @@
         "form_label": "平胜负"
       },
       {
-        "position": 3,
+        "position": 4,
         "team_id": "ast_f7a9559f489d49a990829229b659d955",
         "team": "卡利体育",
-        "played": 3,
+        "played": 4,
         "wins": 0,
         "draws": 2,
-        "losses": 1,
-        "goals_for": 2,
-        "goals_against": 3,
-        "goal_difference": -1,
+        "losses": 2,
+        "goals_for": 3,
+        "goals_against": 7,
+        "goal_difference": -4,
         "points": 2,
-        "form": "DLD",
-        "form_label": "平负平"
+        "form": "LDLD",
+        "form_label": "负平负平"
       },
       {
         "position": 4,
@@ -544,21 +559,6 @@
         "points": 1,
         "form": "LLD",
         "form_label": "负负平"
-      },
-      {
-        "position": 4,
-        "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
-        "team": "布卡拉曼加",
-        "played": 3,
-        "wins": 0,
-        "draws": 2,
-        "losses": 1,
-        "goals_for": 4,
-        "goals_against": 7,
-        "goal_difference": -3,
-        "points": 2,
-        "form": "DLD",
-        "form_label": "平负平"
       },
       {
         "position": 9,
@@ -795,30 +795,14 @@
         },
         {
           "rank": 7,
-          "player_id": "asp_eb24de0dd1ce4b6a922e7896ca562537",
-          "player_name": "A. Rentería",
-          "team_id": "ast_7c10e80a1f5f42d0834eac923ab6e26a",
-          "team_name": "Jaguares de Cordoba",
-          "value": 11
+          "player_id": "asp_c85f6392666b45a5b2d174c45693d455",
+          "player_name": "Emerson Batalla",
+          "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
+          "team_name": "Atletico Bucaramanga",
+          "value": 12
         },
         {
           "rank": 8,
-          "player_id": "asp_e36d9e1ce7e24674b025de5ccea22430",
-          "player_name": "Luis Muriel",
-          "team_id": "ast_2c299f4478224035904293082be2d2e1",
-          "team_name": "Junior",
-          "value": 11
-        },
-        {
-          "rank": 9,
-          "player_id": "asp_4543bb033a7c42189d1ced9add8a350b",
-          "player_name": "J. Zapata",
-          "team_id": "ast_63a202e1a79c4259aa5f785753fb11b4",
-          "team_name": "Once Caldas",
-          "value": 11
-        },
-        {
-          "rank": 10,
           "player_id": "asp_d458669fc4b040b6a6579add155e88b0",
           "player_name": "R. Contreras",
           "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461",
@@ -826,7 +810,31 @@
           "value": 11
         },
         {
+          "rank": 9,
+          "player_id": "asp_eb24de0dd1ce4b6a922e7896ca562537",
+          "player_name": "A. Rentería",
+          "team_id": "ast_7c10e80a1f5f42d0834eac923ab6e26a",
+          "team_name": "Jaguares de Cordoba",
+          "value": 11
+        },
+        {
+          "rank": 10,
+          "player_id": "asp_e36d9e1ce7e24674b025de5ccea22430",
+          "player_name": "Luis Muriel",
+          "team_id": "ast_2c299f4478224035904293082be2d2e1",
+          "team_name": "Junior",
+          "value": 11
+        },
+        {
           "rank": 11,
+          "player_id": "asp_4543bb033a7c42189d1ced9add8a350b",
+          "player_name": "J. Zapata",
+          "team_id": "ast_63a202e1a79c4259aa5f785753fb11b4",
+          "team_name": "Once Caldas",
+          "value": 11
+        },
+        {
+          "rank": 12,
           "player_id": "asp_98ab4ec67f3c4d7aae1f0223a8d87950",
           "player_name": "S. Rodríguez",
           "team_id": "ast_f7a9559f489d49a990829229b659d955",
@@ -834,7 +842,7 @@
           "value": 10
         },
         {
-          "rank": 12,
+          "rank": 13,
           "player_id": "asp_457fd4e8202d4b2f8dd8b8fec6e39a01",
           "player_name": "Rivaldo Jorge",
           "team_id": "ast_73af39088e1c4b949951c57177e7ab61",
@@ -842,7 +850,7 @@
           "value": 9
         },
         {
-          "rank": 13,
+          "rank": 14,
           "player_id": "asp_a2ed9902856b409c94aa57c6661c4055",
           "player_name": "L. Castro",
           "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461",
@@ -850,7 +858,7 @@
           "value": 9
         },
         {
-          "rank": 14,
+          "rank": 15,
           "player_id": "asp_6cf1956184bd46f3b0aeea66a3e84d55",
           "player_name": "Sanguinetti Fabricio",
           "team_id": "ast_1105ed1453fa4f0d8b914bf0253d7e6c",
@@ -858,19 +866,11 @@
           "value": 9
         },
         {
-          "rank": 15,
+          "rank": 16,
           "player_id": "asp_b561f0e882be4c478f90aa7b2627365a",
           "player_name": "T. Gutiérrez",
           "team_id": "ast_2c299f4478224035904293082be2d2e1",
           "team_name": "Junior",
-          "value": 9
-        },
-        {
-          "rank": 16,
-          "player_id": "asp_c85f6392666b45a5b2d174c45693d455",
-          "player_name": "Emerson Batalla",
-          "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
-          "team_name": "Atletico Bucaramanga",
           "value": 9
         },
         {
@@ -1197,30 +1197,14 @@
         },
         {
           "rank": 7,
-          "player_id": "asp_eb24de0dd1ce4b6a922e7896ca562537",
-          "player_name": "安德烈斯·伦特里亚",
-          "team_id": "ast_7c10e80a1f5f42d0834eac923ab6e26a",
-          "team_name": "科尔多瓦美洲虎",
-          "value": 11
+          "player_id": "asp_c85f6392666b45a5b2d174c45693d455",
+          "player_name": "埃默森·巴塔拉",
+          "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
+          "team_name": "布卡拉曼加",
+          "value": 12
         },
         {
           "rank": 8,
-          "player_id": "asp_e36d9e1ce7e24674b025de5ccea22430",
-          "player_name": "路易斯·穆里尔",
-          "team_id": "ast_2c299f4478224035904293082be2d2e1",
-          "team_name": "青年",
-          "value": 11
-        },
-        {
-          "rank": 9,
-          "player_id": "asp_4543bb033a7c42189d1ced9add8a350b",
-          "player_name": "阿尔利·萨帕塔·拉米雷斯·赫夫里",
-          "team_id": "ast_63a202e1a79c4259aa5f785753fb11b4",
-          "team_name": "翁斯卡尔达斯",
-          "value": 11
-        },
-        {
-          "rank": 10,
           "player_id": "asp_d458669fc4b040b6a6579add155e88b0",
           "player_name": "罗德里戈·孔特雷拉斯",
           "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461",
@@ -1228,7 +1212,31 @@
           "value": 11
         },
         {
+          "rank": 9,
+          "player_id": "asp_eb24de0dd1ce4b6a922e7896ca562537",
+          "player_name": "安德烈斯·伦特里亚",
+          "team_id": "ast_7c10e80a1f5f42d0834eac923ab6e26a",
+          "team_name": "科尔多瓦美洲虎",
+          "value": 11
+        },
+        {
+          "rank": 10,
+          "player_id": "asp_e36d9e1ce7e24674b025de5ccea22430",
+          "player_name": "路易斯·穆里尔",
+          "team_id": "ast_2c299f4478224035904293082be2d2e1",
+          "team_name": "青年",
+          "value": 11
+        },
+        {
           "rank": 11,
+          "player_id": "asp_4543bb033a7c42189d1ced9add8a350b",
+          "player_name": "阿尔利·萨帕塔·拉米雷斯·赫夫里",
+          "team_id": "ast_63a202e1a79c4259aa5f785753fb11b4",
+          "team_name": "翁斯卡尔达斯",
+          "value": 11
+        },
+        {
+          "rank": 12,
           "player_id": "asp_98ab4ec67f3c4d7aae1f0223a8d87950",
           "player_name": "提提",
           "team_id": "ast_f7a9559f489d49a990829229b659d955",
@@ -1236,7 +1244,7 @@
           "value": 10
         },
         {
-          "rank": 12,
+          "rank": 13,
           "player_id": "asp_457fd4e8202d4b2f8dd8b8fec6e39a01",
           "player_name": "豪尔赫·里瓦尔多",
           "team_id": "ast_73af39088e1c4b949951c57177e7ab61",
@@ -1244,7 +1252,7 @@
           "value": 9
         },
         {
-          "rank": 13,
+          "rank": 14,
           "player_id": "asp_a2ed9902856b409c94aa57c6661c4055",
           "player_name": "莱昂纳多·卡斯特罗",
           "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461",
@@ -1252,7 +1260,7 @@
           "value": 9
         },
         {
-          "rank": 14,
+          "rank": 15,
           "player_id": "asp_6cf1956184bd46f3b0aeea66a3e84d55",
           "player_name": "法布里西奥·桑吉内蒂",
           "team_id": "ast_1105ed1453fa4f0d8b914bf0253d7e6c",
@@ -1260,19 +1268,11 @@
           "value": 9
         },
         {
-          "rank": 15,
+          "rank": 16,
           "player_id": "asp_b561f0e882be4c478f90aa7b2627365a",
           "player_name": "特奥菲洛·古铁雷斯",
           "team_id": "ast_2c299f4478224035904293082be2d2e1",
           "team_name": "青年",
-          "value": 9
-        },
-        {
-          "rank": 16,
-          "player_id": "asp_c85f6392666b45a5b2d174c45693d455",
-          "player_name": "埃默森·巴塔拉",
-          "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
-          "team_name": "布卡拉曼加",
           "value": 9
         },
         {
@@ -3169,7 +3169,7 @@
         "match_id": "as_150ac3ced42a4a9188bdac6a81704f59",
         "date": "2026-12-06",
         "time": "21:00",
-        "status": "Not Started",
+        "status": "21:00",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3181,15 +3181,13 @@
           "name": "国民竞技",
           "team_id": "ast_456335a042874375864b6bbe473786d2"
         },
-        "ht_score": "-",
-        "venue": "阿塔纳西奥·吉拉多特体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_d36f2d72a92a4519a91fa17baee74b10",
         "date": "2026-12-06",
         "time": "21:00",
-        "status": "Not Started",
+        "status": "21:00",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3201,15 +3199,13 @@
           "name": "圣菲",
           "team_id": "ast_344e8de6baa8495a803963313b5b7d0c"
         },
-        "ht_score": "-",
-        "venue": "帕洛格兰德体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_f7e285ec584243ffbb9da94e98cf0045",
         "date": "2026-12-05",
         "time": "21:00",
-        "status": "Not Started",
+        "status": "21:00",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3221,15 +3217,13 @@
           "name": "米隆纳里奥斯",
           "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_9c8f83a1f25a406092ab02a11cadd736",
         "date": "2026-12-05",
         "time": "21:00",
-        "status": "Not Started",
+        "status": "21:00",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3241,9 +3235,7 @@
           "name": "美洲队（卡利）",
           "team_id": "ast_829c97ff50444a71ac8269c744ec46d0"
         },
-        "ht_score": "-",
-        "venue": "卡利体育体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_a5547b063d0c497bb0b541cf7d047bbd",
@@ -3267,7 +3259,7 @@
         "match_id": "as_735c0d7caa0c4c9093702de1d32b9dae",
         "date": "2026-12-02",
         "time": "01:30",
-        "status": "01:30",
+        "status": "FT",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3279,13 +3271,16 @@
           "name": "米隆纳里奥斯",
           "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_5e96c8ee5dce4a94a00274355e1ed6f9",
         "date": "2026-12-02",
         "time": "23:20",
-        "status": "23:20",
+        "status": "87",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3297,13 +3292,15 @@
           "name": "麦德林独立",
           "team_id": "ast_e90f52fb079b43f9ac0c32bf7e877f7a"
         },
+        "ht_score": "1-0",
+        "reg_score": "2-1",
         "venue": ""
       },
       {
         "match_id": "as_2f65fa5fdcca49b4b5ce49a73c946596",
         "date": "2026-12-01",
         "time": "23:20",
-        "status": "23:20",
+        "status": "FT",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3315,7 +3312,10 @@
           "name": "卡利体育",
           "team_id": "ast_f7a9559f489d49a990829229b659d955"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "4-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_c4393a9ef7d7483096f0f1c21e32d98d",
@@ -3356,7 +3356,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "1-0",
-        "venue": "",
+        "venue": "阿塔纳西奥·吉拉多特体育场",
         "status_label": "完场"
       },
       {
@@ -11849,7 +11849,7 @@
         "match_id": "as_d36f2d72a92a4519a91fa17baee74b10",
         "date": "2026-12-06",
         "time": "21:00",
-        "status": "Not Started",
+        "status": "21:00",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -11861,15 +11861,13 @@
           "name": "圣菲",
           "team_id": "ast_344e8de6baa8495a803963313b5b7d0c"
         },
-        "ht_score": "-",
-        "venue": "帕洛格兰德体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_150ac3ced42a4a9188bdac6a81704f59",
         "date": "2026-12-06",
         "time": "21:00",
-        "status": "Not Started",
+        "status": "21:00",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -11881,15 +11879,13 @@
           "name": "国民竞技",
           "team_id": "ast_456335a042874375864b6bbe473786d2"
         },
-        "ht_score": "-",
-        "venue": "阿塔纳西奥·吉拉多特体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_9c8f83a1f25a406092ab02a11cadd736",
         "date": "2026-12-05",
         "time": "21:00",
-        "status": "Not Started",
+        "status": "21:00",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -11901,15 +11897,13 @@
           "name": "美洲队（卡利）",
           "team_id": "ast_829c97ff50444a71ac8269c744ec46d0"
         },
-        "ht_score": "-",
-        "venue": "卡利体育体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_f7e285ec584243ffbb9da94e98cf0045",
         "date": "2026-12-05",
         "time": "21:00",
-        "status": "Not Started",
+        "status": "21:00",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -11921,9 +11915,7 @@
           "name": "米隆纳里奥斯",
           "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_a5547b063d0c497bb0b541cf7d047bbd",
@@ -11940,60 +11932,6 @@
         "away": {
           "name": "圣菲",
           "team_id": "ast_344e8de6baa8495a803963313b5b7d0c"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_5e96c8ee5dce4a94a00274355e1ed6f9",
-        "date": "2026-12-02",
-        "time": "23:20",
-        "status": "23:20",
-        "league": "哥伦比亚甲级联赛",
-        "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
-        "season": "2026",
-        "home": {
-          "name": "翁斯卡尔达斯",
-          "team_id": "ast_63a202e1a79c4259aa5f785753fb11b4"
-        },
-        "away": {
-          "name": "麦德林独立",
-          "team_id": "ast_e90f52fb079b43f9ac0c32bf7e877f7a"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_735c0d7caa0c4c9093702de1d32b9dae",
-        "date": "2026-12-02",
-        "time": "01:30",
-        "status": "01:30",
-        "league": "哥伦比亚甲级联赛",
-        "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
-        "season": "2026",
-        "home": {
-          "name": "美洲队（卡利）",
-          "team_id": "ast_829c97ff50444a71ac8269c744ec46d0"
-        },
-        "away": {
-          "name": "米隆纳里奥斯",
-          "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_2f65fa5fdcca49b4b5ce49a73c946596",
-        "date": "2026-12-01",
-        "time": "23:20",
-        "status": "23:20",
-        "league": "哥伦比亚甲级联赛",
-        "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
-        "season": "2026",
-        "home": {
-          "name": "布卡拉曼加",
-          "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c"
-        },
-        "away": {
-          "name": "卡利体育",
-          "team_id": "ast_f7a9559f489d49a990829229b659d955"
         },
         "venue": ""
       }
@@ -14093,13 +14031,13 @@
     }
   },
   "stats": {
-    "matches_completed": 406,
-    "total_goals": 1014,
+    "matches_completed": 409,
+    "total_goals": 1023,
     "avg_goals_per_match": 2.5,
-    "home_wins": 190,
+    "home_wins": 192,
     "draws": 123,
-    "away_wins": 93,
-    "home_win_pct": 46.8,
+    "away_wins": 94,
+    "home_win_pct": 46.9,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -14125,9 +14063,9 @@
       }
     },
     "leader": {
-      "team": "America De Cali",
-      "points": 5,
-      "played": 3
+      "team": "Millonarios",
+      "points": 8,
+      "played": 4
     }
   },
   "coverage": {
@@ -14229,17 +14167,17 @@
         "data": [
           {
             "position": 1,
-            "team_id": "ast_829c97ff50444a71ac8269c744ec46d0",
-            "team": "America De Cali",
-            "played": 3,
-            "wins": 1,
+            "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461",
+            "team": "Millonarios",
+            "played": 4,
+            "wins": 2,
             "draws": 2,
             "losses": 0,
-            "goals_for": 4,
-            "goals_against": 3,
-            "goal_difference": 1,
-            "points": 5,
-            "form": "DWD"
+            "goals_for": 5,
+            "goals_against": 1,
+            "goal_difference": 4,
+            "points": 8,
+            "form": "WDWD"
           },
           {
             "position": 1,
@@ -14901,7 +14839,7 @@
     "teams_all_time": 27,
     "standings_rows_current": 20,
     "matches_current_season": 414,
-    "upcoming_matches": 8
+    "upcoming_matches": 5
   },
-  "updated_at": "2026/12/01"
+  "updated_at": "2026/12/03"
 }

@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_1b1e8572c4cd4cf6a84e860dd0012059",
@@ -661,6 +661,42 @@
   "fixtures": {
     "season": "2026",
     "matches": [
+      {
+        "match_id": "as_e2ebbf22ef2b4af3b6227880383c4a1e",
+        "date": "2026-12-06",
+        "time": "22:00",
+        "status": "22:00",
+        "league": "乌拉圭甲级联赛",
+        "league_id": "asl_1b1e8572c4cd4cf6a84e860dd0012059",
+        "season": "2026",
+        "home": {
+          "name": "佩纳罗尔",
+          "team_id": "ast_9020ced125d94f0eb8d61d459ae32f7b"
+        },
+        "away": {
+          "name": "利物浦M队",
+          "team_id": "ast_abc5ea409b554a69ab8ddd5b9c3b395b"
+        },
+        "venue": ""
+      },
+      {
+        "match_id": "as_85decf5ff2b240979c53f36d7f484920",
+        "date": "2026-12-03",
+        "time": "23:00",
+        "status": "23:00",
+        "league": "乌拉圭甲级联赛",
+        "league_id": "asl_1b1e8572c4cd4cf6a84e860dd0012059",
+        "season": "2026",
+        "home": {
+          "name": "利物浦M队",
+          "team_id": "ast_abc5ea409b554a69ab8ddd5b9c3b395b"
+        },
+        "away": {
+          "name": "佩纳罗尔",
+          "team_id": "ast_9020ced125d94f0eb8d61d459ae32f7b"
+        },
+        "venue": ""
+      },
       {
         "match_id": "as_d33526eacad44d0baa3045299fb865ba",
         "date": "2026-11-27",
@@ -6922,7 +6958,44 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "match_id": "as_e2ebbf22ef2b4af3b6227880383c4a1e",
+        "date": "2026-12-06",
+        "time": "22:00",
+        "status": "22:00",
+        "league": "乌拉圭甲级联赛",
+        "league_id": "asl_1b1e8572c4cd4cf6a84e860dd0012059",
+        "season": "2026",
+        "home": {
+          "name": "佩纳罗尔",
+          "team_id": "ast_9020ced125d94f0eb8d61d459ae32f7b"
+        },
+        "away": {
+          "name": "利物浦M队",
+          "team_id": "ast_abc5ea409b554a69ab8ddd5b9c3b395b"
+        },
+        "venue": ""
+      },
+      {
+        "match_id": "as_85decf5ff2b240979c53f36d7f484920",
+        "date": "2026-12-03",
+        "time": "23:00",
+        "status": "23:00",
+        "league": "乌拉圭甲级联赛",
+        "league_id": "asl_1b1e8572c4cd4cf6a84e860dd0012059",
+        "season": "2026",
+        "home": {
+          "name": "利物浦M队",
+          "team_id": "ast_abc5ea409b554a69ab8ddd5b9c3b395b"
+        },
+        "away": {
+          "name": "佩纳罗尔",
+          "team_id": "ast_9020ced125d94f0eb8d61d459ae32f7b"
+        },
+        "venue": ""
+      }
+    ]
   },
   "champions": [
     {
@@ -13011,8 +13084,8 @@
     "distinct_title_holders": 7,
     "teams_all_time": 34,
     "standings_rows_current": 16,
-    "matches_current_season": 298,
-    "upcoming_matches": 0
+    "matches_current_season": 300,
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/11/29"
+  "updated_at": "2026/12/03"
 }
