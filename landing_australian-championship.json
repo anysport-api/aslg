@@ -1669,30 +1669,10 @@
     ],
     "upcoming": [
       {
-        "match_id": "as_3bd6541be2b048a58b579f230c7c75a4",
-        "date": "2026-12-05",
-        "time": "04:00",
-        "status": "Not Started",
-        "league": "澳大利亚锦标赛",
-        "league_id": "asl_6fb76d7f469d4c6bbdc5279d0ec79797",
-        "season": "2026",
-        "home": {
-          "name": "普雷斯顿狮子",
-          "team_id": "ast_bcb0df3fc55e41c7beaf8018e2982202"
-        },
-        "away": {
-          "name": "悉尼联",
-          "team_id": "ast_6a16d80d6af24c318f6e81b49fb5dad7"
-        },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
-      },
-      {
         "match_id": "as_f8824d5df6294939b67206f30fd3d33e",
         "date": "2026-12-05",
         "time": "04:00",
-        "status": "Not Started",
+        "status": "04:00",
         "league": "澳大利亚锦标赛",
         "league_id": "asl_6fb76d7f469d4c6bbdc5279d0ec79797",
         "season": "2026",
@@ -1704,9 +1684,25 @@
           "name": "南墨尔本",
           "team_id": "ast_6bb86f30123c48449d7219c3251ca5f7"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
+      },
+      {
+        "match_id": "as_3bd6541be2b048a58b579f230c7c75a4",
+        "date": "2026-12-04",
+        "time": "08:30",
+        "status": "08:30",
+        "league": "澳大利亚锦标赛",
+        "league_id": "asl_6fb76d7f469d4c6bbdc5279d0ec79797",
+        "season": "2026",
+        "home": {
+          "name": "普雷斯顿狮子",
+          "team_id": "ast_bcb0df3fc55e41c7beaf8018e2982202"
+        },
+        "away": {
+          "name": "悉尼联",
+          "team_id": "ast_6a16d80d6af24c318f6e81b49fb5dad7"
+        },
+        "venue": ""
       }
     ]
   },
@@ -2845,5 +2841,5 @@
     "matches_current_season": 55,
     "upcoming_matches": 2
   },
-  "updated_at": "2026/11/30"
+  "updated_at": "2026/12/04"
 }

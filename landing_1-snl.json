@@ -242,6 +242,20 @@
       },
       {
         "position": 3,
+        "team_id": "ast_938b38c528ba47648f71c28fb3513ec4",
+        "team": "Celje",
+        "played": 17,
+        "wins": 8,
+        "draws": 6,
+        "losses": 3,
+        "goals_for": 27,
+        "goals_against": 15,
+        "goal_difference": 12,
+        "points": 30,
+        "form": "WDWWW"
+      },
+      {
+        "position": 4,
         "team_id": "ast_ad4154a760e647edac5e3537d1168d32",
         "team": "O. Ljubljana",
         "played": 17,
@@ -255,7 +269,7 @@
         "form": "WWDWD"
       },
       {
-        "position": 4,
+        "position": 5,
         "team_id": "ast_e0576bc74a854f54bb881d33c2ac271c",
         "team": "Bravo",
         "played": 17,
@@ -267,20 +281,6 @@
         "goal_difference": 2,
         "points": 27,
         "form": "DWWLD"
-      },
-      {
-        "position": 5,
-        "team_id": "ast_938b38c528ba47648f71c28fb3513ec4",
-        "team": "Celje",
-        "played": 16,
-        "wins": 7,
-        "draws": 6,
-        "losses": 3,
-        "goals_for": 22,
-        "goals_against": 14,
-        "goal_difference": 8,
-        "points": 27,
-        "form": "DWWWD"
       },
       {
         "position": 6,
@@ -342,15 +342,15 @@
         "position": 10,
         "team_id": "ast_041e52aa90df4f758a96723898739b70",
         "team": "Radomlje",
-        "played": 16,
+        "played": 17,
         "wins": 1,
         "draws": 5,
-        "losses": 10,
-        "goals_for": 17,
-        "goals_against": 35,
-        "goal_difference": -18,
+        "losses": 11,
+        "goals_for": 18,
+        "goals_against": 40,
+        "goal_difference": -22,
         "points": 8,
-        "form": "LLLLD"
+        "form": "LLLLL"
       }
     ],
     "zh": [
@@ -386,6 +386,21 @@
       },
       {
         "position": 3,
+        "team_id": "ast_938b38c528ba47648f71c28fb3513ec4",
+        "team": "切尔耶",
+        "played": 17,
+        "wins": 8,
+        "draws": 6,
+        "losses": 3,
+        "goals_for": 27,
+        "goals_against": 15,
+        "goal_difference": 12,
+        "points": 30,
+        "form": "WDWWW",
+        "form_label": "胜平胜胜胜"
+      },
+      {
+        "position": 4,
         "team_id": "ast_ad4154a760e647edac5e3537d1168d32",
         "team": "奥林匹亚卢布尔雅那",
         "played": 17,
@@ -400,7 +415,7 @@
         "form_label": "胜胜平胜平"
       },
       {
-        "position": 4,
+        "position": 5,
         "team_id": "ast_e0576bc74a854f54bb881d33c2ac271c",
         "team": "布拉沃",
         "played": 17,
@@ -413,21 +428,6 @@
         "points": 27,
         "form": "DWWLD",
         "form_label": "平胜胜负平"
-      },
-      {
-        "position": 5,
-        "team_id": "ast_938b38c528ba47648f71c28fb3513ec4",
-        "team": "切尔耶",
-        "played": 16,
-        "wins": 7,
-        "draws": 6,
-        "losses": 3,
-        "goals_for": 22,
-        "goals_against": 14,
-        "goal_difference": 8,
-        "points": 27,
-        "form": "DWWWD",
-        "form_label": "平胜胜胜平"
       },
       {
         "position": 6,
@@ -493,16 +493,16 @@
         "position": 10,
         "team_id": "ast_041e52aa90df4f758a96723898739b70",
         "team": "拉多姆列",
-        "played": 16,
+        "played": 17,
         "wins": 1,
         "draws": 5,
-        "losses": 10,
-        "goals_for": 17,
-        "goals_against": 35,
-        "goal_difference": -18,
+        "losses": 11,
+        "goals_for": 18,
+        "goals_against": 40,
+        "goal_difference": -22,
         "points": 8,
-        "form": "LLLLD",
-        "form_label": "负负负负平"
+        "form": "LLLLL",
+        "form_label": "负负负负负"
       }
     ]
   },
@@ -2417,7 +2417,7 @@
         "match_id": "as_8dcf142808274e7d95f5f2e1c5001d0e",
         "date": "2026-12-03",
         "time": "16:30",
-        "status": "16:30",
+        "status": "FT",
         "league": "斯洛文尼亚甲级联赛",
         "league_id": "asl_82a5b8020c1e4fa69851d468af0100c6",
         "season": "2026/2027",
@@ -2429,7 +2429,10 @@
           "name": "拉多姆列",
           "team_id": "ast_041e52aa90df4f758a96723898739b70"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "5-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_95c9ff4261f848819428cba8606ed2b1",
@@ -4284,24 +4287,6 @@
         "away": {
           "name": "穆拉",
           "team_id": "ast_6a61b557534148c980c7edec5095beb4"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_8dcf142808274e7d95f5f2e1c5001d0e",
-        "date": "2026-12-03",
-        "time": "16:30",
-        "status": "16:30",
-        "league": "斯洛文尼亚甲级联赛",
-        "league_id": "asl_82a5b8020c1e4fa69851d468af0100c6",
-        "season": "2026/2027",
-        "home": {
-          "name": "切尔耶",
-          "team_id": "ast_938b38c528ba47648f71c28fb3513ec4"
-        },
-        "away": {
-          "name": "拉多姆列",
-          "team_id": "ast_041e52aa90df4f758a96723898739b70"
         },
         "venue": ""
       }
@@ -8157,13 +8142,13 @@
     }
   },
   "stats": {
-    "matches_completed": 84,
-    "total_goals": 215,
-    "avg_goals_per_match": 2.56,
-    "home_wins": 29,
+    "matches_completed": 85,
+    "total_goals": 221,
+    "avg_goals_per_match": 2.6,
+    "home_wins": 30,
     "draws": 28,
     "away_wins": 27,
-    "home_win_pct": 34.5,
+    "home_win_pct": 35.3,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -8314,17 +8299,17 @@
           },
           {
             "position": 3,
-            "team_id": "ast_ad4154a760e647edac5e3537d1168d32",
-            "team": "O. Ljubljana",
+            "team_id": "ast_938b38c528ba47648f71c28fb3513ec4",
+            "team": "Celje",
             "played": 17,
             "wins": 8,
-            "draws": 5,
-            "losses": 4,
-            "goals_for": 19,
-            "goals_against": 13,
-            "goal_difference": 6,
-            "points": 29,
-            "form": "WWDWD"
+            "draws": 6,
+            "losses": 3,
+            "goals_for": 27,
+            "goals_against": 15,
+            "goal_difference": 12,
+            "points": 30,
+            "form": "WDWWW"
           }
         ],
         "meta": {
@@ -8958,7 +8943,7 @@
     "teams_all_time": 28,
     "standings_rows_current": 10,
     "matches_current_season": 180,
-    "upcoming_matches": 6
+    "upcoming_matches": 5
   },
-  "updated_at": "2026/12/03"
+  "updated_at": "2026/12/04"
 }

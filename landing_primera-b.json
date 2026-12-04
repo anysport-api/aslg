@@ -599,7 +599,7 @@
         "match_id": "as_edf6a12d68844738a74e95ba89aaf942",
         "date": "2026-12-03",
         "time": "00:30",
-        "status": "13",
+        "status": "FT",
         "league": "智利B级联赛",
         "league_id": "asl_cdead360d3674c78a3ae77db31577405",
         "season": "2026",
@@ -611,7 +611,10 @@
           "name": "安托法加斯塔",
           "team_id": "ast_86faf5a093c04da5a07943234315037a"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_c53e5586166842f58b478da415fc8e9c",
@@ -5860,24 +5863,6 @@
           "team_id": "ast_7b26c0410dac45bbaeca5c47b984b939"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_edf6a12d68844738a74e95ba89aaf942",
-        "date": "2026-12-03",
-        "time": "00:30",
-        "status": "13",
-        "league": "智利B级联赛",
-        "league_id": "asl_cdead360d3674c78a3ae77db31577405",
-        "season": "2026",
-        "home": {
-          "name": "圣马尔科斯德阿里卡",
-          "team_id": "ast_7b26c0410dac45bbaeca5c47b984b939"
-        },
-        "away": {
-          "name": "安托法加斯塔",
-          "team_id": "ast_86faf5a093c04da5a07943234315037a"
-        },
-        "venue": ""
       }
     ]
   },
@@ -7988,13 +7973,13 @@
     }
   },
   "stats": {
-    "matches_completed": 248,
-    "total_goals": 660,
+    "matches_completed": 249,
+    "total_goals": 663,
     "avg_goals_per_match": 2.66,
     "home_wins": 108,
     "draws": 73,
-    "away_wins": 67,
-    "home_win_pct": 43.5,
+    "away_wins": 68,
+    "home_win_pct": 43.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -8792,7 +8777,7 @@
     "teams_all_time": 27,
     "standings_rows_current": 16,
     "matches_current_season": 251,
-    "upcoming_matches": 3
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/12/03"
+  "updated_at": "2026/12/04"
 }

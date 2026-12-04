@@ -1245,7 +1245,7 @@
         "match_id": "as_02ea6506820145e581f8983f1d1a3b3b",
         "date": "2026-12-02",
         "time": "23:00",
-        "status": "81",
+        "status": "FT",
         "league": "阿根廷甲级联赛B组",
         "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
         "season": "2026",
@@ -1257,13 +1257,16 @@
           "name": "特里斯坦·苏亚雷斯",
           "team_id": "ast_5d46c26afa85429a8096c7a7b192d012"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_ca19af6282f7499bb48b2c4ac61b2b88",
         "date": "2026-12-02",
         "time": "23:00",
-        "status": "79",
+        "status": "FT",
         "league": "阿根廷甲级联赛B组",
         "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
         "season": "2026",
@@ -1275,7 +1278,10 @@
           "name": "亚特兰大竞技",
           "team_id": "ast_c3b484d3316f45e9b206d75e29ffdbbc"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_edb96b5bc19544f58c402c3629ae94cf",
@@ -19038,13 +19044,13 @@
     }
   },
   "stats": {
-    "matches_completed": 664,
-    "total_goals": 1294,
+    "matches_completed": 666,
+    "total_goals": 1298,
     "avg_goals_per_match": 1.95,
-    "home_wins": 308,
+    "home_wins": 310,
     "draws": 211,
     "away_wins": 145,
-    "home_win_pct": 46.4,
+    "home_win_pct": 46.5,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -19844,5 +19850,5 @@
     "matches_current_season": 668,
     "upcoming_matches": 2
   },
-  "updated_at": "2026/12/03"
+  "updated_at": "2026/12/04"
 }

@@ -503,7 +503,7 @@
         "match_id": "as_7d7423b2bef544779c5e890abb24953a",
         "date": "2026-12-03",
         "time": "00:00",
-        "status": "00:00",
+        "status": "FT",
         "league": "尼加拉瓜甲级联赛",
         "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
         "season": "2026/2027",
@@ -515,13 +515,16 @@
           "name": "马那瓜FC",
           "team_id": "ast_39a118c6f38341a2b820af1bfb4d1d60"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "1-5",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_b19f44262c5f4012aeed2a97023999e6",
         "date": "2026-12-03",
         "time": "02:00",
-        "status": "02:00",
+        "status": "FT",
         "league": "尼加拉瓜甲级联赛",
         "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
         "season": "2026/2027",
@@ -533,7 +536,10 @@
           "name": "迪里安根",
           "team_id": "ast_3000c58fcc1a449ba613a74960f5b392"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_3759004670284a84a23b5aa96ece1752",
@@ -2504,42 +2510,6 @@
           "team_id": "ast_cc7080b99c2342688321977f209ae7a3"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_b19f44262c5f4012aeed2a97023999e6",
-        "date": "2026-12-03",
-        "time": "02:00",
-        "status": "02:00",
-        "league": "尼加拉瓜甲级联赛",
-        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
-        "season": "2026/2027",
-        "home": {
-          "name": "皇家埃斯特利",
-          "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
-        },
-        "away": {
-          "name": "迪里安根",
-          "team_id": "ast_3000c58fcc1a449ba613a74960f5b392"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_7d7423b2bef544779c5e890abb24953a",
-        "date": "2026-12-03",
-        "time": "00:00",
-        "status": "00:00",
-        "league": "尼加拉瓜甲级联赛",
-        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
-        "season": "2026/2027",
-        "home": {
-          "name": "马那瓜UNAN",
-          "team_id": "ast_cc7080b99c2342688321977f209ae7a3"
-        },
-        "away": {
-          "name": "马那瓜FC",
-          "team_id": "ast_39a118c6f38341a2b820af1bfb4d1d60"
-        },
-        "venue": ""
       }
     ]
   },
@@ -4071,13 +4041,13 @@
     }
   },
   "stats": {
-    "matches_completed": 92,
-    "total_goals": 273,
-    "avg_goals_per_match": 2.97,
-    "home_wins": 36,
+    "matches_completed": 94,
+    "total_goals": 281,
+    "avg_goals_per_match": 2.99,
+    "home_wins": 37,
     "draws": 16,
-    "away_wins": 40,
-    "home_win_pct": 39.1,
+    "away_wins": 41,
+    "home_win_pct": 39.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -4875,7 +4845,7 @@
     "teams_all_time": 17,
     "standings_rows_current": 10,
     "matches_current_season": 96,
-    "upcoming_matches": 4
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/12/03"
+  "updated_at": "2026/12/04"
 }

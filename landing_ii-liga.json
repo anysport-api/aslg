@@ -184,6 +184,20 @@
       },
       {
         "position": 4,
+        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
+        "team": "Sandecja Nowy S.",
+        "played": 18,
+        "wins": 8,
+        "draws": 5,
+        "losses": 5,
+        "goals_for": 25,
+        "goals_against": 20,
+        "goal_difference": 5,
+        "points": 29,
+        "form": "WWDLW"
+      },
+      {
+        "position": 5,
         "team_id": "ast_a438016db7844fadb2d5ca0a925432d8",
         "team": "Zawisza",
         "played": 16,
@@ -197,7 +211,7 @@
         "form": "WWWWL"
       },
       {
-        "position": 5,
+        "position": 6,
         "team_id": "ast_94fc953b100b4c559fb2f0691a5db666",
         "team": "Chojniczanka",
         "played": 18,
@@ -209,20 +223,6 @@
         "goal_difference": 2,
         "points": 28,
         "form": "WDLWW"
-      },
-      {
-        "position": 6,
-        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
-        "team": "Sandecja Nowy S.",
-        "played": 17,
-        "wins": 7,
-        "draws": 5,
-        "losses": 5,
-        "goals_for": 24,
-        "goals_against": 20,
-        "goal_difference": 4,
-        "points": 26,
-        "form": "WDLWL"
       },
       {
         "position": 7,
@@ -312,15 +312,15 @@
         "position": 13,
         "team_id": "ast_6068e14e2e9b40daa991d60ec339992f",
         "team": "Legia II",
-        "played": 17,
+        "played": 18,
         "wins": 7,
         "draws": 1,
-        "losses": 9,
+        "losses": 10,
         "goals_for": 34,
-        "goals_against": 36,
-        "goal_difference": -2,
+        "goals_against": 37,
+        "goal_difference": -3,
         "points": 22,
-        "form": "LLWWW"
+        "form": "LLLWW"
       },
       {
         "position": 14,
@@ -441,6 +441,21 @@
       },
       {
         "position": 4,
+        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
+        "team": "桑德恰诺维新",
+        "played": 18,
+        "wins": 8,
+        "draws": 5,
+        "losses": 5,
+        "goals_for": 25,
+        "goals_against": 20,
+        "goal_difference": 5,
+        "points": 29,
+        "form": "WWDLW",
+        "form_label": "胜胜平负胜"
+      },
+      {
+        "position": 5,
         "team_id": "ast_a438016db7844fadb2d5ca0a925432d8",
         "team": "扎维沙",
         "played": 16,
@@ -455,7 +470,7 @@
         "form_label": "胜胜胜胜负"
       },
       {
-        "position": 5,
+        "position": 6,
         "team_id": "ast_94fc953b100b4c559fb2f0691a5db666",
         "team": "霍伊尼茨卡",
         "played": 18,
@@ -468,21 +483,6 @@
         "points": 28,
         "form": "WDLWW",
         "form_label": "胜平负胜胜"
-      },
-      {
-        "position": 6,
-        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
-        "team": "桑德恰诺维新",
-        "played": 17,
-        "wins": 7,
-        "draws": 5,
-        "losses": 5,
-        "goals_for": 24,
-        "goals_against": 20,
-        "goal_difference": 4,
-        "points": 26,
-        "form": "WDLWL",
-        "form_label": "胜平负胜负"
       },
       {
         "position": 7,
@@ -578,16 +578,16 @@
         "position": 13,
         "team_id": "ast_6068e14e2e9b40daa991d60ec339992f",
         "team": "莱吉亚二队",
-        "played": 17,
+        "played": 18,
         "wins": 7,
         "draws": 1,
-        "losses": 9,
+        "losses": 10,
         "goals_for": 34,
-        "goals_against": 36,
-        "goal_difference": -2,
+        "goals_against": 37,
+        "goal_difference": -3,
         "points": 22,
-        "form": "LLWWW",
-        "form_label": "负负胜胜胜"
+        "form": "LLLWW",
+        "form_label": "负负负胜胜"
       },
       {
         "position": 14,
@@ -3447,7 +3447,7 @@
         "match_id": "as_2bad54327a8d4147bd98c6ddc43df19f",
         "date": "2026-12-10",
         "time": "17:00",
-        "status": "Not Started",
+        "status": "17:00",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -3459,9 +3459,7 @@
           "name": "蒂希",
           "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_e5fe5b54e6fd4e67afff8ffd8d0bfbe8",
@@ -6952,7 +6950,7 @@
         "match_id": "as_2bad54327a8d4147bd98c6ddc43df19f",
         "date": "2026-12-10",
         "time": "17:00",
-        "status": "Not Started",
+        "status": "17:00",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -6964,9 +6962,7 @@
           "name": "蒂希",
           "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_698fcc8732194e9abadae0110128995c",
@@ -10910,5 +10906,5 @@
     "matches_current_season": 306,
     "upcoming_matches": 7
   },
-  "updated_at": "2026/12/03"
+  "updated_at": "2026/12/04"
 }
