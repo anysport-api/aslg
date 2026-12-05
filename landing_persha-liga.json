@@ -224,15 +224,15 @@
         "position": 5,
         "team_id": "ast_0d939af663944f7892eb58c02a84d5d0",
         "team": "Kulikiv",
-        "played": 17,
+        "played": 18,
         "wins": 8,
-        "draws": 4,
+        "draws": 5,
         "losses": 5,
-        "goals_for": 34,
-        "goals_against": 19,
+        "goals_for": 35,
+        "goals_against": 20,
         "goal_difference": 15,
-        "points": 28,
-        "form": "LWDWL"
+        "points": 29,
+        "form": "DLWDW"
       },
       {
         "position": 6,
@@ -266,15 +266,15 @@
         "position": 8,
         "team_id": "ast_2b62e8fb423a46f6bfe5f7bbc01298f5",
         "team": "Metalist Kharkiv",
-        "played": 17,
+        "played": 18,
         "wins": 7,
-        "draws": 4,
+        "draws": 5,
         "losses": 6,
-        "goals_for": 22,
-        "goals_against": 18,
+        "goals_for": 23,
+        "goals_against": 19,
         "goal_difference": 4,
-        "points": 25,
-        "form": "DWWWL"
+        "points": 26,
+        "form": "DDWWW"
       },
       {
         "position": 9,
@@ -454,16 +454,16 @@
         "position": 5,
         "team_id": "ast_0d939af663944f7892eb58c02a84d5d0",
         "team": "库利基夫",
-        "played": 17,
+        "played": 18,
         "wins": 8,
-        "draws": 4,
+        "draws": 5,
         "losses": 5,
-        "goals_for": 34,
-        "goals_against": 19,
+        "goals_for": 35,
+        "goals_against": 20,
         "goal_difference": 15,
-        "points": 28,
-        "form": "LWDWL",
-        "form_label": "负胜平胜负"
+        "points": 29,
+        "form": "DLWDW",
+        "form_label": "平负胜平胜"
       },
       {
         "position": 6,
@@ -499,16 +499,16 @@
         "position": 8,
         "team_id": "ast_2b62e8fb423a46f6bfe5f7bbc01298f5",
         "team": "梅塔利斯特哈尔科夫",
-        "played": 17,
+        "played": 18,
         "wins": 7,
-        "draws": 4,
+        "draws": 5,
         "losses": 6,
-        "goals_for": 22,
-        "goals_against": 18,
+        "goals_for": 23,
+        "goals_against": 19,
         "goal_difference": 4,
-        "points": 25,
-        "form": "DWWWL",
-        "form_label": "平胜胜胜负"
+        "points": 26,
+        "form": "DDWWW",
+        "form_label": "平平胜胜胜"
       },
       {
         "position": 9,
@@ -2609,7 +2609,7 @@
         "match_id": "as_2334151f24ed4ad1b37e683c61b431af",
         "date": "2026-12-04",
         "time": "10:00",
-        "status": "10:00",
+        "status": "FT",
         "league": "乌克兰甲级联赛",
         "league_id": "asl_5ac438ae525a485ab245db30856fb833",
         "season": "2026/2027",
@@ -2621,7 +2621,10 @@
           "name": "库利基夫",
           "team_id": "ast_0d939af663944f7892eb58c02a84d5d0"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_c4e897635e1b4e0ca3409a2bab172d9d",
@@ -2732,7 +2735,7 @@
         "match_id": "as_b3af7cdfed0245e3ab31f95ead66a0da",
         "date": "2026-11-28",
         "time": "10:00",
-        "status": "Abandoned",
+        "status": "FT",
         "league": "乌克兰甲级联赛",
         "league_id": "asl_5ac438ae525a485ab245db30856fb833",
         "season": "2026/2027",
@@ -2747,7 +2750,7 @@
         "ht_score": "0-4",
         "reg_score": "0-5",
         "venue": "",
-        "status_label": "中断废弃"
+        "status_label": "完场"
       },
       {
         "match_id": "as_200d1fdcab584dc9acde1e49ab37ab26",
@@ -5621,24 +5624,6 @@
           "team_id": "ast_02c2906fb3d44ea28647a866d9323ead"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_2334151f24ed4ad1b37e683c61b431af",
-        "date": "2026-12-04",
-        "time": "10:00",
-        "status": "10:00",
-        "league": "乌克兰甲级联赛",
-        "league_id": "asl_5ac438ae525a485ab245db30856fb833",
-        "season": "2026/2027",
-        "home": {
-          "name": "梅塔利斯特哈尔科夫",
-          "team_id": "ast_2b62e8fb423a46f6bfe5f7bbc01298f5"
-        },
-        "away": {
-          "name": "库利基夫",
-          "team_id": "ast_0d939af663944f7892eb58c02a84d5d0"
-        },
-        "venue": ""
       }
     ]
   },
@@ -8182,13 +8167,13 @@
     }
   },
   "stats": {
-    "matches_completed": 141,
-    "total_goals": 361,
+    "matches_completed": 142,
+    "total_goals": 363,
     "avg_goals_per_match": 2.56,
     "home_wins": 64,
-    "draws": 43,
+    "draws": 44,
     "away_wins": 34,
-    "home_win_pct": 45.4,
+    "home_win_pct": 45.1,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -9007,7 +8992,7 @@
     "teams_all_time": 54,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 3
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

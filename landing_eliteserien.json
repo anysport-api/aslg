@@ -160,6 +160,20 @@
     "en": [
       {
         "position": 1,
+        "team_id": "ast_26a0e48973d346d18d8ea1a8038a48dd",
+        "team": "Viking",
+        "played": 29,
+        "wins": 22,
+        "draws": 2,
+        "losses": 5,
+        "goals_for": 83,
+        "goals_against": 35,
+        "goal_difference": 48,
+        "points": 68,
+        "form": "WWLWL"
+      },
+      {
+        "position": 2,
         "team_id": "ast_2165cc625a10478a8b3957350880a31a",
         "team": "Bodo/Glimt",
         "played": 28,
@@ -171,20 +185,6 @@
         "goal_difference": 48,
         "points": 68,
         "form": "WWWWL"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_26a0e48973d346d18d8ea1a8038a48dd",
-        "team": "Viking",
-        "played": 28,
-        "wins": 21,
-        "draws": 2,
-        "losses": 5,
-        "goals_for": 78,
-        "goals_against": 32,
-        "goal_difference": 46,
-        "points": 65,
-        "form": "WLWLW"
       },
       {
         "position": 3,
@@ -218,15 +218,15 @@
         "position": 5,
         "team_id": "ast_822e9321d74d455480d0678ae71284d0",
         "team": "Molde",
-        "played": 28,
+        "played": 29,
         "wins": 13,
         "draws": 5,
-        "losses": 10,
-        "goals_for": 67,
-        "goals_against": 50,
-        "goal_difference": 17,
+        "losses": 11,
+        "goals_for": 70,
+        "goals_against": 55,
+        "goal_difference": 15,
         "points": 44,
-        "form": "LLDLW"
+        "form": "LLLDL"
       },
       {
         "position": 6,
@@ -386,6 +386,21 @@
     "zh": [
       {
         "position": 1,
+        "team_id": "ast_26a0e48973d346d18d8ea1a8038a48dd",
+        "team": "维京",
+        "played": 29,
+        "wins": 22,
+        "draws": 2,
+        "losses": 5,
+        "goals_for": 83,
+        "goals_against": 35,
+        "goal_difference": 48,
+        "points": 68,
+        "form": "WWLWL",
+        "form_label": "胜胜负胜负"
+      },
+      {
+        "position": 2,
         "team_id": "ast_2165cc625a10478a8b3957350880a31a",
         "team": "博多/格林特",
         "played": 28,
@@ -398,21 +413,6 @@
         "points": 68,
         "form": "WWWWL",
         "form_label": "胜胜胜胜负"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_26a0e48973d346d18d8ea1a8038a48dd",
-        "team": "维京",
-        "played": 28,
-        "wins": 21,
-        "draws": 2,
-        "losses": 5,
-        "goals_for": 78,
-        "goals_against": 32,
-        "goal_difference": 46,
-        "points": 65,
-        "form": "WLWLW",
-        "form_label": "胜负胜负胜"
       },
       {
         "position": 3,
@@ -448,16 +448,16 @@
         "position": 5,
         "team_id": "ast_822e9321d74d455480d0678ae71284d0",
         "team": "莫尔德",
-        "played": 28,
+        "played": 29,
         "wins": 13,
         "draws": 5,
-        "losses": 10,
-        "goals_for": 67,
-        "goals_against": 50,
-        "goal_difference": 17,
+        "losses": 11,
+        "goals_for": 70,
+        "goals_against": 55,
+        "goal_difference": 15,
         "points": 44,
-        "form": "LLDLW",
-        "form_label": "负负平负胜"
+        "form": "LLLDL",
+        "form_label": "负负负平负"
       },
       {
         "position": 6,
@@ -3323,7 +3323,7 @@
         "match_id": "as_38be67a47fae46d795e1cb3f02ecb8cb",
         "date": "2026-12-04",
         "time": "18:00",
-        "status": "18:00",
+        "status": "FT",
         "league": "挪威超级联赛",
         "league_id": "asl_f8ab555940a444639795e64518520ed4",
         "season": "2026",
@@ -3335,7 +3335,10 @@
           "name": "维京",
           "team_id": "ast_26a0e48973d346d18d8ea1a8038a48dd"
         },
-        "venue": ""
+        "ht_score": "2-2",
+        "reg_score": "3-5",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_21a676daa86a4230b41342f50aeaeec2",
@@ -8328,24 +8331,6 @@
           "team_id": "ast_2165cc625a10478a8b3957350880a31a"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_38be67a47fae46d795e1cb3f02ecb8cb",
-        "date": "2026-12-04",
-        "time": "18:00",
-        "status": "18:00",
-        "league": "挪威超级联赛",
-        "league_id": "asl_f8ab555940a444639795e64518520ed4",
-        "season": "2026",
-        "home": {
-          "name": "莫尔德",
-          "team_id": "ast_822e9321d74d455480d0678ae71284d0"
-        },
-        "away": {
-          "name": "维京",
-          "team_id": "ast_26a0e48973d346d18d8ea1a8038a48dd"
-        },
-        "venue": ""
       }
     ]
   },
@@ -9919,13 +9904,13 @@
     }
   },
   "stats": {
-    "matches_completed": 224,
-    "total_goals": 755,
-    "avg_goals_per_match": 3.37,
+    "matches_completed": 225,
+    "total_goals": 763,
+    "avg_goals_per_match": 3.39,
     "home_wins": 112,
     "draws": 45,
-    "away_wins": 67,
-    "home_win_pct": 50.0,
+    "away_wins": 68,
+    "home_win_pct": 49.8,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -9951,9 +9936,9 @@
       }
     },
     "leader": {
-      "team": "Bodo/Glimt",
+      "team": "Viking",
       "points": 68,
-      "played": 28
+      "played": 29
     }
   },
   "coverage": {
@@ -10055,6 +10040,20 @@
         "data": [
           {
             "position": 1,
+            "team_id": "ast_26a0e48973d346d18d8ea1a8038a48dd",
+            "team": "Viking",
+            "played": 29,
+            "wins": 22,
+            "draws": 2,
+            "losses": 5,
+            "goals_for": 83,
+            "goals_against": 35,
+            "goal_difference": 48,
+            "points": 68,
+            "form": "WWLWL"
+          },
+          {
+            "position": 2,
             "team_id": "ast_2165cc625a10478a8b3957350880a31a",
             "team": "Bodo/Glimt",
             "played": 28,
@@ -10066,20 +10065,6 @@
             "goal_difference": 48,
             "points": 68,
             "form": "WWWWL"
-          },
-          {
-            "position": 2,
-            "team_id": "ast_26a0e48973d346d18d8ea1a8038a48dd",
-            "team": "Viking",
-            "played": 28,
-            "wins": 21,
-            "draws": 2,
-            "losses": 5,
-            "goals_for": 78,
-            "goals_against": 32,
-            "goal_difference": 46,
-            "points": 65,
-            "form": "WLWLW"
           },
           {
             "position": 3,
@@ -10743,7 +10728,7 @@
     "teams_all_time": 24,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 16
+    "upcoming_matches": 15
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

@@ -274,15 +274,15 @@
         "position": 9,
         "team_id": "ast_68982d83670b40c1a7d2a962f804cbd7",
         "team": "Krylya Sovetov",
-        "played": 16,
-        "wins": 4,
+        "played": 17,
+        "wins": 5,
         "draws": 7,
         "losses": 5,
-        "goals_for": 19,
-        "goals_against": 23,
-        "goal_difference": -4,
-        "points": 19,
-        "form": "DLWLW"
+        "goals_for": 21,
+        "goals_against": 24,
+        "goal_difference": -3,
+        "points": 22,
+        "form": "WDLWL"
       },
       {
         "position": 10,
@@ -330,15 +330,15 @@
         "position": 13,
         "team_id": "ast_e8c0e06cce804e56b5e206b205d1b6ee",
         "team": "Dynamo Makhachkala",
-        "played": 16,
+        "played": 17,
         "wins": 5,
         "draws": 2,
-        "losses": 9,
-        "goals_for": 19,
-        "goals_against": 29,
-        "goal_difference": -10,
+        "losses": 10,
+        "goals_for": 20,
+        "goals_against": 31,
+        "goal_difference": -11,
         "points": 17,
-        "form": "LDWLL"
+        "form": "LLDWL"
       },
       {
         "position": 14,
@@ -508,16 +508,16 @@
         "position": 9,
         "team_id": "ast_68982d83670b40c1a7d2a962f804cbd7",
         "team": "克里利亚·索维托夫",
-        "played": 16,
-        "wins": 4,
+        "played": 17,
+        "wins": 5,
         "draws": 7,
         "losses": 5,
-        "goals_for": 19,
-        "goals_against": 23,
-        "goal_difference": -4,
-        "points": 19,
-        "form": "DLWLW",
-        "form_label": "平负胜负胜"
+        "goals_for": 21,
+        "goals_against": 24,
+        "goal_difference": -3,
+        "points": 22,
+        "form": "WDLWL",
+        "form_label": "胜平负胜负"
       },
       {
         "position": 10,
@@ -568,16 +568,16 @@
         "position": 13,
         "team_id": "ast_e8c0e06cce804e56b5e206b205d1b6ee",
         "team": "马哈奇卡拉迪纳摩",
-        "played": 16,
+        "played": 17,
         "wins": 5,
         "draws": 2,
-        "losses": 9,
-        "goals_for": 19,
-        "goals_against": 29,
-        "goal_difference": -10,
+        "losses": 10,
+        "goals_for": 20,
+        "goals_against": 31,
+        "goal_difference": -11,
         "points": 17,
-        "form": "LDWLL",
-        "form_label": "负平胜负负"
+        "form": "LLDWL",
+        "form_label": "负负平胜负"
       },
       {
         "position": 14,
@@ -5189,7 +5189,7 @@
         "match_id": "as_2f2f3b4153934ac88a6d5bbadf26ae10",
         "date": "2026-12-05",
         "time": "10:00",
-        "status": "10:00",
+        "status": "81",
         "league": "俄罗斯超级联赛",
         "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
         "season": "2026/2027",
@@ -5201,6 +5201,8 @@
           "name": "奥伦堡",
           "team_id": "ast_a957f9c610744afa97916767ae96f3d2"
         },
+        "ht_score": "1-0",
+        "reg_score": "1-0",
         "venue": ""
       },
       {
@@ -5243,7 +5245,7 @@
         "match_id": "as_11ce76157cf64957b3cbffa0e279f7dd",
         "date": "2026-12-04",
         "time": "16:30",
-        "status": "16:30",
+        "status": "FT",
         "league": "俄罗斯超级联赛",
         "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
         "season": "2026/2027",
@@ -5255,7 +5257,10 @@
           "name": "克里利亚·索维托夫",
           "team_id": "ast_68982d83670b40c1a7d2a962f804cbd7"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_538f53b22dc24ff3965ba9f781dfc2b1",
@@ -8041,7 +8046,7 @@
         "match_id": "as_2f2f3b4153934ac88a6d5bbadf26ae10",
         "date": "2026-12-05",
         "time": "10:00",
-        "status": "10:00",
+        "status": "81",
         "league": "俄罗斯超级联赛",
         "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
         "season": "2026/2027",
@@ -8053,6 +8058,8 @@
           "name": "奥伦堡",
           "team_id": "ast_a957f9c610744afa97916767ae96f3d2"
         },
+        "ht_score": "1-0",
+        "reg_score": "1-0",
         "venue": ""
       },
       {
@@ -8070,24 +8077,6 @@
         "away": {
           "name": "莫斯科火车头",
           "team_id": "ast_7218f41fbdbf4281895edff8429b368d"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_11ce76157cf64957b3cbffa0e279f7dd",
-        "date": "2026-12-04",
-        "time": "16:30",
-        "status": "16:30",
-        "league": "俄罗斯超级联赛",
-        "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
-        "season": "2026/2027",
-        "home": {
-          "name": "马哈奇卡拉迪纳摩",
-          "team_id": "ast_e8c0e06cce804e56b5e206b205d1b6ee"
-        },
-        "away": {
-          "name": "克里利亚·索维托夫",
-          "team_id": "ast_68982d83670b40c1a7d2a962f804cbd7"
         },
         "venue": ""
       }
@@ -13372,13 +13361,13 @@
     }
   },
   "stats": {
-    "matches_completed": 128,
-    "total_goals": 338,
-    "avg_goals_per_match": 2.64,
-    "home_wins": 49,
+    "matches_completed": 130,
+    "total_goals": 342,
+    "avg_goals_per_match": 2.63,
+    "home_wins": 50,
     "draws": 38,
-    "away_wins": 41,
-    "home_win_pct": 38.3,
+    "away_wins": 42,
+    "home_win_pct": 38.5,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -14176,7 +14165,7 @@
     "teams_all_time": 41,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 8
+    "upcoming_matches": 7
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

@@ -3515,6 +3515,26 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_85a2cc6a94a143fdb49069290b71ae81",
+        "date": "2027-01-19",
+        "time": "20:00",
+        "status": "Not Started",
+        "league": "直布罗陀国家联赛",
+        "league_id": "asl_e9d145f102f84909b28adf7e1dcdb78d",
+        "season": "2026/2027",
+        "home": {
+          "name": "林肯红印",
+          "team_id": "ast_69cd7d78d55d47808c800d70c586e8a5"
+        },
+        "away": {
+          "name": "林克斯",
+          "team_id": "ast_474e8b648b9d4b91841ff600b9225198"
+        },
+        "ht_score": "-",
+        "venue": "维多利亚体育场",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_d1f4c7759fa546308bd614f6a3e07b67",
         "date": "2027-01-17",
         "time": "18:30",
@@ -3858,7 +3878,7 @@
         "match_id": "as_df845f9201664e58aedc8d338e28787c",
         "date": "2026-12-12",
         "time": "18:30",
-        "status": "Not Started",
+        "status": "18:30",
         "league": "直布罗陀国家联赛",
         "league_id": "asl_e9d145f102f84909b28adf7e1dcdb78d",
         "season": "2026/2027",
@@ -3870,15 +3890,13 @@
           "name": "直布罗陀狮子队",
           "team_id": "ast_a77676df8f6d482aa7238d069b37f7b8"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_234b9d7da8054efeb4318890a32ade9b",
         "date": "2026-12-12",
         "time": "15:30",
-        "status": "Not Started",
+        "status": "15:30",
         "league": "直布罗陀国家联赛",
         "league_id": "asl_e9d145f102f84909b28adf7e1dcdb78d",
         "season": "2026/2027",
@@ -3890,15 +3908,13 @@
           "name": "欧洲 FC",
           "team_id": "ast_3c6d945b8a974dcc8ebd372a94d8ec0c"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_fac749df93a54ee689d493f03b34952e",
         "date": "2026-12-11",
         "time": "20:00",
-        "status": "Not Started",
+        "status": "20:00",
         "league": "直布罗陀国家联赛",
         "league_id": "asl_e9d145f102f84909b28adf7e1dcdb78d",
         "season": "2026/2027",
@@ -3910,9 +3926,7 @@
           "name": "林克斯",
           "team_id": "ast_474e8b648b9d4b91841ff600b9225198"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_379ec6d059824ac3b5882520f3ccb4c3",
@@ -3983,24 +3997,6 @@
         "away": {
           "name": "喜鹊",
           "team_id": "ast_2217849dcce44cb5be391e57953687ba"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_048eedb9d44840d6be7bced88de9fd11",
-        "date": "2026-12-04",
-        "time": "20:00",
-        "status": "20:00",
-        "league": "直布罗陀国家联赛",
-        "league_id": "asl_e9d145f102f84909b28adf7e1dcdb78d",
-        "season": "2026/2027",
-        "home": {
-          "name": "林肯红印",
-          "team_id": "ast_69cd7d78d55d47808c800d70c586e8a5"
-        },
-        "away": {
-          "name": "格拉西斯联",
-          "team_id": "ast_86000bddb79845c88441cb6ad82a2bc2"
         },
         "venue": ""
       }
@@ -5066,5 +5062,5 @@
     "matches_current_season": 147,
     "upcoming_matches": 25
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

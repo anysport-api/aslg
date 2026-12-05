@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_246ba5d5a1d94f57b20ee2fe19bf055a",
@@ -468,8 +468,8 @@
       {
         "match_id": "as_360fc0f04138469db28ce17ace2143b0",
         "date": "2026-12-05",
-        "time": "10:00",
-        "status": "Not Started",
+        "time": "08:30",
+        "status": "FT",
         "league": "乌兹别克斯坦职业联赛",
         "league_id": "asl_246ba5d5a1d94f57b20ee2fe19bf055a",
         "season": "2026",
@@ -481,9 +481,10 @@
           "name": "奥林匹克-莫比乌斯",
           "team_id": "ast_9617ff3314734d51a7cb89c45c2ccddd"
         },
-        "ht_score": "-",
+        "ht_score": "0-0",
+        "reg_score": "1-2",
         "venue": "",
-        "status_label": "未开赛"
+        "status_label": "完场"
       },
       {
         "match_id": "as_5989c644c13946da83e3b0215f22d840",
@@ -4356,8 +4357,8 @@
       {
         "match_id": "as_360fc0f04138469db28ce17ace2143b0",
         "date": "2026-12-05",
-        "time": "10:00",
-        "status": "Not Started",
+        "time": "08:30",
+        "status": "FT",
         "league": "乌兹别克斯坦职业联赛",
         "league_id": "asl_246ba5d5a1d94f57b20ee2fe19bf055a",
         "season": "2026",
@@ -4369,9 +4370,10 @@
           "name": "奥林匹克-莫比乌斯",
           "team_id": "ast_9617ff3314734d51a7cb89c45c2ccddd"
         },
-        "ht_score": "-",
+        "ht_score": "0-0",
+        "reg_score": "1-2",
         "venue": "",
-        "status_label": "未开赛"
+        "status_label": "完场"
       }
     ]
   },
@@ -4758,13 +4760,13 @@
     }
   },
   "stats": {
-    "matches_completed": 184,
-    "total_goals": 533,
+    "matches_completed": 185,
+    "total_goals": 536,
     "avg_goals_per_match": 2.9,
     "home_wins": 78,
     "draws": 33,
-    "away_wins": 73,
-    "home_win_pct": 42.4,
+    "away_wins": 74,
+    "home_win_pct": 42.2,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -5563,5 +5565,5 @@
     "matches_current_season": 185,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/11/30"
+  "updated_at": "2026/12/05"
 }

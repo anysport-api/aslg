@@ -603,14 +603,6 @@
         },
         {
           "rank": 14,
-          "player_id": "asp_69c8357cb0d64bda8227dfc8558592e5",
-          "player_name": "M. Ayodeji",
-          "team_id": "ast_bd18c2e366b14d8185121c05f928e632",
-          "team_name": "Bylis",
-          "value": 3
-        },
-        {
-          "rank": 14,
           "player_id": "asp_52c020d0599c4cc0b402a78dca3f208d",
           "player_name": "M. Beshiraj",
           "team_id": "ast_95793f476c384dc5b697cc183af8058b",
@@ -655,6 +647,14 @@
           "player_name": "V. Isgandarli",
           "team_id": "ast_79b86b8bdb894a44bafbf4a284d9a2a0",
           "team_name": "Partizani",
+          "value": 3
+        },
+        {
+          "rank": 14,
+          "player_id": "asp_69c8357cb0d64bda8227dfc8558592e5",
+          "player_name": "M. Ayodeji",
+          "team_id": "ast_bd18c2e366b14d8185121c05f928e632",
+          "team_name": "Bylis",
           "value": 3
         }
       ],
@@ -765,14 +765,6 @@
         },
         {
           "rank": 14,
-          "player_id": "asp_69c8357cb0d64bda8227dfc8558592e5",
-          "player_name": "马洛莫·阿约德吉",
-          "team_id": "ast_bd18c2e366b14d8185121c05f928e632",
-          "team_name": "比利斯",
-          "value": 3
-        },
-        {
-          "rank": 14,
           "player_id": "asp_52c020d0599c4cc0b402a78dca3f208d",
           "player_name": "M. Beshiraj",
           "team_id": "ast_95793f476c384dc5b697cc183af8058b",
@@ -817,6 +809,14 @@
           "player_name": "武萨尔·伊斯甘达尔利",
           "team_id": "ast_79b86b8bdb894a44bafbf4a284d9a2a0",
           "team_name": "帕尔蒂扎尼",
+          "value": 3
+        },
+        {
+          "rank": 14,
+          "player_id": "asp_69c8357cb0d64bda8227dfc8558592e5",
+          "player_name": "马洛莫·阿约德吉",
+          "team_id": "ast_bd18c2e366b14d8185121c05f928e632",
+          "team_name": "比利斯",
           "value": 3
         }
       ]
@@ -5069,7 +5069,7 @@
         "match_id": "as_3871b35c4cac4d3b850969754076f0ad",
         "date": "2026-12-12",
         "time": "17:30",
-        "status": "Not Started",
+        "status": "17:30",
         "league": "阿尔巴尼亚超级联赛",
         "league_id": "asl_8e10d4f1fad747e8869aa1fcebd23ccf",
         "season": "2026/2027",
@@ -5081,15 +5081,13 @@
           "name": "地拉那迪纳摩",
           "team_id": "ast_df62acf90d9d4553a9650c52c50e5856"
         },
-        "ht_score": "-",
-        "venue": "尼科·多瓦纳体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_7ad453d677d142cbb8e8a92ace7a4b48",
         "date": "2026-12-12",
         "time": "12:30",
-        "status": "Not Started",
+        "status": "12:30",
         "league": "阿尔巴尼亚超级联赛",
         "league_id": "asl_8e10d4f1fad747e8869aa1fcebd23ccf",
         "season": "2026/2027",
@@ -5101,15 +5099,13 @@
           "name": "KF 提拉纳",
           "team_id": "ast_fa284fc1bf3b474f9ac32147076f8153"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_70f953e613584cd2a7e6ce51131df873",
         "date": "2026-12-12",
         "time": "15:00",
-        "status": "Not Started",
+        "status": "15:00",
         "league": "阿尔巴尼亚超级联赛",
         "league_id": "asl_8e10d4f1fad747e8869aa1fcebd23ccf",
         "season": "2026/2027",
@@ -5121,9 +5117,7 @@
           "name": "斯肯德尔贝乌",
           "team_id": "ast_62ce2bd0d4ea46aeb6e74cc9e5b7e956"
         },
-        "ht_score": "-",
-        "venue": "爱尔巴桑竞技场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_d5f051eed316484fb2867a06b2084bf7",
@@ -9975,5 +9969,5 @@
     "matches_current_season": 190,
     "upcoming_matches": 20
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

@@ -300,18 +300,32 @@
         "position": 7,
         "team_id": "ast_bba8f12c8c9b4e2e9f073a6102b649f3",
         "team": "Aluminij",
-        "played": 17,
+        "played": 18,
         "wins": 4,
         "draws": 6,
-        "losses": 7,
+        "losses": 8,
         "goals_for": 22,
-        "goals_against": 17,
-        "goal_difference": 5,
+        "goals_against": 18,
+        "goal_difference": 4,
         "points": 18,
-        "form": "DLLWD"
+        "form": "LDLLW"
       },
       {
         "position": 8,
+        "team_id": "ast_6a61b557534148c980c7edec5095beb4",
+        "team": "Mura",
+        "played": 18,
+        "wins": 3,
+        "draws": 8,
+        "losses": 7,
+        "goals_for": 17,
+        "goals_against": 32,
+        "goal_difference": -15,
+        "points": 17,
+        "form": "WLLDD"
+      },
+      {
+        "position": 9,
         "team_id": "ast_062ff6db72204d3c9a347e8ffd0c1706",
         "team": "Grosuplje",
         "played": 17,
@@ -323,20 +337,6 @@
         "goal_difference": -12,
         "points": 16,
         "form": "LLWDD"
-      },
-      {
-        "position": 9,
-        "team_id": "ast_6a61b557534148c980c7edec5095beb4",
-        "team": "Mura",
-        "played": 17,
-        "wins": 2,
-        "draws": 8,
-        "losses": 7,
-        "goals_for": 16,
-        "goals_against": 32,
-        "goal_difference": -16,
-        "points": 14,
-        "form": "LLDDD"
       },
       {
         "position": 10,
@@ -448,19 +448,34 @@
         "position": 7,
         "team_id": "ast_bba8f12c8c9b4e2e9f073a6102b649f3",
         "team": "阿卢米尼",
-        "played": 17,
+        "played": 18,
         "wins": 4,
         "draws": 6,
-        "losses": 7,
+        "losses": 8,
         "goals_for": 22,
-        "goals_against": 17,
-        "goal_difference": 5,
+        "goals_against": 18,
+        "goal_difference": 4,
         "points": 18,
-        "form": "DLLWD",
-        "form_label": "平负负胜平"
+        "form": "LDLLW",
+        "form_label": "负平负负胜"
       },
       {
         "position": 8,
+        "team_id": "ast_6a61b557534148c980c7edec5095beb4",
+        "team": "穆拉",
+        "played": 18,
+        "wins": 3,
+        "draws": 8,
+        "losses": 7,
+        "goals_for": 17,
+        "goals_against": 32,
+        "goal_difference": -15,
+        "points": 17,
+        "form": "WLLDD",
+        "form_label": "胜负负平平"
+      },
+      {
+        "position": 9,
         "team_id": "ast_062ff6db72204d3c9a347e8ffd0c1706",
         "team": "格鲁苏普列",
         "played": 17,
@@ -473,21 +488,6 @@
         "points": 16,
         "form": "LLWDD",
         "form_label": "负负胜平平"
-      },
-      {
-        "position": 9,
-        "team_id": "ast_6a61b557534148c980c7edec5095beb4",
-        "team": "穆拉",
-        "played": 17,
-        "wins": 2,
-        "draws": 8,
-        "losses": 7,
-        "goals_for": 16,
-        "goals_against": 32,
-        "goal_difference": -16,
-        "points": 14,
-        "form": "LLDDD",
-        "form_label": "负负平平平"
       },
       {
         "position": 10,
@@ -2399,7 +2399,7 @@
         "match_id": "as_d62e4738aebb476fb2a763b0b9fba06d",
         "date": "2026-12-04",
         "time": "14:00",
-        "status": "14:00",
+        "status": "FT",
         "league": "斯洛文尼亚甲级联赛",
         "league_id": "asl_82a5b8020c1e4fa69851d468af0100c6",
         "season": "2026/2027",
@@ -2411,7 +2411,10 @@
           "name": "穆拉",
           "team_id": "ast_6a61b557534148c980c7edec5095beb4"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_8dcf142808274e7d95f5f2e1c5001d0e",
@@ -4269,24 +4272,6 @@
         "away": {
           "name": "格鲁苏普列",
           "team_id": "ast_062ff6db72204d3c9a347e8ffd0c1706"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_d62e4738aebb476fb2a763b0b9fba06d",
-        "date": "2026-12-04",
-        "time": "14:00",
-        "status": "14:00",
-        "league": "斯洛文尼亚甲级联赛",
-        "league_id": "asl_82a5b8020c1e4fa69851d468af0100c6",
-        "season": "2026/2027",
-        "home": {
-          "name": "阿卢米尼",
-          "team_id": "ast_bba8f12c8c9b4e2e9f073a6102b649f3"
-        },
-        "away": {
-          "name": "穆拉",
-          "team_id": "ast_6a61b557534148c980c7edec5095beb4"
         },
         "venue": ""
       }
@@ -8142,13 +8127,13 @@
     }
   },
   "stats": {
-    "matches_completed": 85,
-    "total_goals": 221,
-    "avg_goals_per_match": 2.6,
+    "matches_completed": 86,
+    "total_goals": 222,
+    "avg_goals_per_match": 2.58,
     "home_wins": 30,
     "draws": 28,
-    "away_wins": 27,
-    "home_win_pct": 35.3,
+    "away_wins": 28,
+    "home_win_pct": 34.9,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -8943,7 +8928,7 @@
     "teams_all_time": 28,
     "standings_rows_current": 10,
     "matches_current_season": 180,
-    "upcoming_matches": 5
+    "upcoming_matches": 4
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

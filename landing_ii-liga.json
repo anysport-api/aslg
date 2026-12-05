@@ -3465,7 +3465,7 @@
         "match_id": "as_e5fe5b54e6fd4e67afff8ffd8d0bfbe8",
         "date": "2026-12-06",
         "time": "11:00",
-        "status": "11:00",
+        "status": "Postp.",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -3477,7 +3477,8 @@
           "name": "莱赫兹纳",
           "team_id": "ast_4d116fa5e8f84a4d9fa1ac90781a9e9f"
         },
-        "venue": ""
+        "venue": "",
+        "status_label": "延期"
       },
       {
         "match_id": "as_18bfed31fcdd443aa5495bb46a794303",
@@ -3501,7 +3502,7 @@
         "match_id": "as_698fcc8732194e9abadae0110128995c",
         "date": "2026-12-06",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Postp.",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -3513,13 +3514,14 @@
           "name": "沃拉",
           "team_id": "ast_10fe21b099774a4e8fdbc47acfb7e9e1"
         },
-        "venue": ""
+        "venue": "",
+        "status_label": "延期"
       },
       {
         "match_id": "as_ca5be75a20cc4d6f98c56f3ae4b7ff22",
         "date": "2026-12-05",
         "time": "11:00",
-        "status": "11:00",
+        "status": "13",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -3531,6 +3533,8 @@
           "name": "克莱切夫",
           "team_id": "ast_6cb05acf3e554030806f7ec2df4252ee"
         },
+        "ht_score": "0-0",
+        "reg_score": "0-0",
         "venue": ""
       },
       {
@@ -6968,7 +6972,7 @@
         "match_id": "as_698fcc8732194e9abadae0110128995c",
         "date": "2026-12-06",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Postp.",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -6980,7 +6984,8 @@
           "name": "沃拉",
           "team_id": "ast_10fe21b099774a4e8fdbc47acfb7e9e1"
         },
-        "venue": ""
+        "venue": "",
+        "status_label": "延期"
       },
       {
         "match_id": "as_18bfed31fcdd443aa5495bb46a794303",
@@ -7004,7 +7009,7 @@
         "match_id": "as_e5fe5b54e6fd4e67afff8ffd8d0bfbe8",
         "date": "2026-12-06",
         "time": "11:00",
-        "status": "11:00",
+        "status": "Postp.",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -7016,7 +7021,8 @@
           "name": "莱赫兹纳",
           "team_id": "ast_4d116fa5e8f84a4d9fa1ac90781a9e9f"
         },
-        "venue": ""
+        "venue": "",
+        "status_label": "延期"
       },
       {
         "match_id": "as_04b2281fe58045a793a54bb5d04d7f80",
@@ -7058,7 +7064,7 @@
         "match_id": "as_ca5be75a20cc4d6f98c56f3ae4b7ff22",
         "date": "2026-12-05",
         "time": "11:00",
-        "status": "11:00",
+        "status": "13",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -7070,6 +7076,8 @@
           "name": "克莱切夫",
           "team_id": "ast_6cb05acf3e554030806f7ec2df4252ee"
         },
+        "ht_score": "0-0",
+        "reg_score": "0-0",
         "venue": ""
       }
     ]
@@ -10103,13 +10111,13 @@
     }
   },
   "stats": {
-    "matches_completed": 158,
+    "matches_completed": 159,
     "total_goals": 474,
-    "avg_goals_per_match": 3.0,
+    "avg_goals_per_match": 2.98,
     "home_wins": 67,
-    "draws": 39,
+    "draws": 40,
     "away_wins": 52,
-    "home_win_pct": 42.4,
+    "home_win_pct": 42.1,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -10906,5 +10914,5 @@
     "matches_current_season": 306,
     "upcoming_matches": 7
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

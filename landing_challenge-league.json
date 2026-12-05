@@ -246,6 +246,20 @@
       },
       {
         "position": 5,
+        "team_id": "ast_4b41e604443646059bca14daa382d07b",
+        "team": "Kriens",
+        "played": 16,
+        "wins": 5,
+        "draws": 5,
+        "losses": 6,
+        "goals_for": 26,
+        "goals_against": 27,
+        "goal_difference": -1,
+        "points": 20,
+        "form": "DLLWD"
+      },
+      {
+        "position": 6,
         "team_id": "ast_16089911d3ba41a7a66eb93a0c9da833",
         "team": "Wil",
         "played": 15,
@@ -257,20 +271,6 @@
         "goal_difference": -3,
         "points": 20,
         "form": "WWWLD"
-      },
-      {
-        "position": 6,
-        "team_id": "ast_4b41e604443646059bca14daa382d07b",
-        "team": "Kriens",
-        "played": 15,
-        "wins": 5,
-        "draws": 4,
-        "losses": 6,
-        "goals_for": 23,
-        "goals_against": 24,
-        "goal_difference": -1,
-        "points": 19,
-        "form": "LLWDL"
       },
       {
         "position": 7,
@@ -318,15 +318,15 @@
         "position": 10,
         "team_id": "ast_e20d413e689b4715b4311ffe1f2e475e",
         "team": "Stade Nyonnais",
-        "played": 15,
+        "played": 16,
         "wins": 2,
-        "draws": 2,
+        "draws": 3,
         "losses": 11,
-        "goals_for": 13,
-        "goals_against": 36,
+        "goals_for": 16,
+        "goals_against": 39,
         "goal_difference": -23,
-        "points": 8,
-        "form": "LLLWL"
+        "points": 9,
+        "form": "DLLLW"
       }
     ],
     "zh": [
@@ -392,6 +392,21 @@
       },
       {
         "position": 5,
+        "team_id": "ast_4b41e604443646059bca14daa382d07b",
+        "team": "克里恩斯",
+        "played": 16,
+        "wins": 5,
+        "draws": 5,
+        "losses": 6,
+        "goals_for": 26,
+        "goals_against": 27,
+        "goal_difference": -1,
+        "points": 20,
+        "form": "DLLWD",
+        "form_label": "平负负胜平"
+      },
+      {
+        "position": 6,
         "team_id": "ast_16089911d3ba41a7a66eb93a0c9da833",
         "team": "维尔",
         "played": 15,
@@ -404,21 +419,6 @@
         "points": 20,
         "form": "WWWLD",
         "form_label": "胜胜胜负平"
-      },
-      {
-        "position": 6,
-        "team_id": "ast_4b41e604443646059bca14daa382d07b",
-        "team": "克里恩斯",
-        "played": 15,
-        "wins": 5,
-        "draws": 4,
-        "losses": 6,
-        "goals_for": 23,
-        "goals_against": 24,
-        "goal_difference": -1,
-        "points": 19,
-        "form": "LLWDL",
-        "form_label": "负负胜平负"
       },
       {
         "position": 7,
@@ -469,16 +469,16 @@
         "position": 10,
         "team_id": "ast_e20d413e689b4715b4311ffe1f2e475e",
         "team": "尼永体育场",
-        "played": 15,
+        "played": 16,
         "wins": 2,
-        "draws": 2,
+        "draws": 3,
         "losses": 11,
-        "goals_for": 13,
-        "goals_against": 36,
+        "goals_for": 16,
+        "goals_against": 39,
         "goal_difference": -23,
-        "points": 8,
-        "form": "LLLWL",
-        "form_label": "负负负胜负"
+        "points": 9,
+        "form": "DLLLW",
+        "form_label": "平负负负胜"
       }
     ]
   },
@@ -516,7 +516,7 @@
           "team_id": "ast_fca8ce4dd0dc46c3b0618e71e296b2b9"
         },
         "ht_score": "-",
-        "venue": "",
+        "venue": "小田野体育场",
         "status_label": "未开赛"
       },
       {
@@ -643,7 +643,7 @@
         "match_id": "as_90b821abadfa458dbfb628266be7356a",
         "date": "2026-12-12",
         "time": "17:00",
-        "status": "Not Started",
+        "status": "17:00",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -655,15 +655,13 @@
           "name": "克里恩斯",
           "team_id": "ast_4b41e604443646059bca14daa382d07b"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_a4254720419b421eb73734be774ec910",
         "date": "2026-12-11",
         "time": "19:15",
-        "status": "Not Started",
+        "status": "19:15",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -675,15 +673,13 @@
           "name": "尼永体育场",
           "team_id": "ast_e20d413e689b4715b4311ffe1f2e475e"
         },
-        "ht_score": "-",
-        "venue": "丰特内特体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_c359b01623ef448786a3b3f979870856",
         "date": "2026-12-11",
         "time": "19:15",
-        "status": "Not Started",
+        "status": "19:15",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -695,9 +691,7 @@
           "name": "阿劳",
           "team_id": "ast_1b581060a59f4b23a243bf8bc7a60c56"
         },
-        "ht_score": "-",
-        "venue": "拉蓬泰斯奥林匹克体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_be9ec9e5709a4a5d913451687f64f10a",
@@ -775,7 +769,7 @@
         "match_id": "as_0f63062b83fa42b7b6eb4d728311ab61",
         "date": "2026-12-04",
         "time": "19:15",
-        "status": "19:15",
+        "status": "FT",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -787,7 +781,10 @@
           "name": "克里恩斯",
           "team_id": "ast_4b41e604443646059bca14daa382d07b"
         },
-        "venue": ""
+        "ht_score": "3-1",
+        "reg_score": "3-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_a5bebd162a5c4e53bf145310e32183d7",
@@ -2383,7 +2380,7 @@
           "team_id": "ast_fca8ce4dd0dc46c3b0618e71e296b2b9"
         },
         "ht_score": "-",
-        "venue": "",
+        "venue": "小田野体育场",
         "status_label": "未开赛"
       },
       {
@@ -2510,7 +2507,7 @@
         "match_id": "as_90b821abadfa458dbfb628266be7356a",
         "date": "2026-12-12",
         "time": "17:00",
-        "status": "Not Started",
+        "status": "17:00",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -2522,15 +2519,13 @@
           "name": "克里恩斯",
           "team_id": "ast_4b41e604443646059bca14daa382d07b"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_c359b01623ef448786a3b3f979870856",
         "date": "2026-12-11",
         "time": "19:15",
-        "status": "Not Started",
+        "status": "19:15",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -2542,15 +2537,13 @@
           "name": "阿劳",
           "team_id": "ast_1b581060a59f4b23a243bf8bc7a60c56"
         },
-        "ht_score": "-",
-        "venue": "拉蓬泰斯奥林匹克体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_a4254720419b421eb73734be774ec910",
         "date": "2026-12-11",
         "time": "19:15",
-        "status": "Not Started",
+        "status": "19:15",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -2562,9 +2555,7 @@
           "name": "尼永体育场",
           "team_id": "ast_e20d413e689b4715b4311ffe1f2e475e"
         },
-        "ht_score": "-",
-        "venue": "丰特内特体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_b97dc21e614742cfa7f9dfb842b20a16",
@@ -2635,24 +2626,6 @@
         "away": {
           "name": "伊夫尔登",
           "team_id": "ast_9d70bed1241f4e37852bb2ff465c65ea"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_0f63062b83fa42b7b6eb4d728311ab61",
-        "date": "2026-12-04",
-        "time": "19:15",
-        "status": "19:15",
-        "league": "瑞士挑战联赛",
-        "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
-        "season": "2026/2027",
-        "home": {
-          "name": "尼永体育场",
-          "team_id": "ast_e20d413e689b4715b4311ffe1f2e475e"
-        },
-        "away": {
-          "name": "克里恩斯",
-          "team_id": "ast_4b41e604443646059bca14daa382d07b"
         },
         "venue": ""
       }
@@ -6013,13 +5986,13 @@
     }
   },
   "stats": {
-    "matches_completed": 75,
-    "total_goals": 231,
-    "avg_goals_per_match": 3.08,
+    "matches_completed": 76,
+    "total_goals": 237,
+    "avg_goals_per_match": 3.12,
     "home_wins": 33,
-    "draws": 18,
+    "draws": 19,
     "away_wins": 24,
-    "home_win_pct": 44.0,
+    "home_win_pct": 43.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -6817,7 +6790,7 @@
     "teams_all_time": 30,
     "standings_rows_current": 10,
     "matches_current_season": 90,
-    "upcoming_matches": 15
+    "upcoming_matches": 14
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

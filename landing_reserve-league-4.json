@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_6c2e04d03aca4000a31f7ac32a65861a",
@@ -1115,6 +1115,24 @@
   "fixtures": {
     "season": "2026",
     "matches": [
+      {
+        "match_id": "as_56a5334b7a0c4ccc8a16951818edd319",
+        "date": "2026-12-08",
+        "time": "21:00",
+        "status": "21:00",
+        "league": "阿根廷预备联赛",
+        "league_id": "asl_6c2e04d03aca4000a31f7ac32a65861a",
+        "season": "2026",
+        "home": {
+          "name": "塔列雷斯科尔多巴2",
+          "team_id": "ast_712a0152b45645dc911c05141134f2c2"
+        },
+        "away": {
+          "name": "博卡青年二队",
+          "team_id": "ast_121ef42718024a928f578466cae4928b"
+        },
+        "venue": ""
+      },
       {
         "match_id": "as_f0932a2ac21b41a9ae01259f0b9c12c6",
         "date": "2026-12-04",
@@ -14999,10 +15017,10 @@
     ],
     "upcoming": [
       {
-        "match_id": "as_f0932a2ac21b41a9ae01259f0b9c12c6",
-        "date": "2026-12-04",
-        "time": "00:00",
-        "status": "FT",
+        "match_id": "as_56a5334b7a0c4ccc8a16951818edd319",
+        "date": "2026-12-08",
+        "time": "21:00",
+        "status": "21:00",
         "league": "阿根廷预备联赛",
         "league_id": "asl_6c2e04d03aca4000a31f7ac32a65861a",
         "season": "2026",
@@ -15011,13 +15029,10 @@
           "team_id": "ast_712a0152b45645dc911c05141134f2c2"
         },
         "away": {
-          "name": "河床2",
-          "team_id": "ast_b70ab46f4d774426ae874de08cb9a7b5"
+          "name": "博卡青年二队",
+          "team_id": "ast_121ef42718024a928f578466cae4928b"
         },
-        "ht_score": "2-1",
-        "reg_score": "4-1",
-        "venue": "",
-        "status_label": "完场"
+        "venue": ""
       }
     ]
   },
@@ -16922,8 +16937,8 @@
     "distinct_title_holders": 1,
     "teams_all_time": 36,
     "standings_rows_current": 36,
-    "matches_current_season": 661,
+    "matches_current_season": 662,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

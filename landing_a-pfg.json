@@ -340,15 +340,15 @@
         "position": 9,
         "team_id": "ast_941aa3f357384142a24b55e499150344",
         "team": "Slavia Sofia",
-        "played": 16,
+        "played": 17,
         "wins": 2,
         "draws": 10,
-        "losses": 4,
+        "losses": 5,
         "goals_for": 10,
-        "goals_against": 10,
-        "goal_difference": 0,
+        "goals_against": 11,
+        "goal_difference": -1,
         "points": 16,
-        "form": "DDDDD"
+        "form": "LDDDD"
       },
       {
         "position": 10,
@@ -366,6 +366,20 @@
       },
       {
         "position": 11,
+        "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
+        "team": "Botev Vratsa",
+        "played": 16,
+        "wins": 3,
+        "draws": 5,
+        "losses": 8,
+        "goals_for": 13,
+        "goals_against": 25,
+        "goal_difference": -12,
+        "points": 14,
+        "form": "WDLLD"
+      },
+      {
+        "position": 12,
         "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
         "team": "Dunav Ruse",
         "played": 15,
@@ -379,7 +393,7 @@
         "form": "LDLWW"
       },
       {
-        "position": 12,
+        "position": 13,
         "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11",
         "team": "Septemvri Sofia",
         "played": 15,
@@ -391,20 +405,6 @@
         "goal_difference": -13,
         "points": 12,
         "form": "DWLLL"
-      },
-      {
-        "position": 13,
-        "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
-        "team": "Botev Vratsa",
-        "played": 15,
-        "wins": 2,
-        "draws": 5,
-        "losses": 8,
-        "goals_for": 12,
-        "goals_against": 25,
-        "goal_difference": -13,
-        "points": 11,
-        "form": "DLLDL"
       },
       {
         "position": 14,
@@ -546,16 +546,16 @@
         "position": 9,
         "team_id": "ast_941aa3f357384142a24b55e499150344",
         "team": "索非亚斯拉维亚",
-        "played": 16,
+        "played": 17,
         "wins": 2,
         "draws": 10,
-        "losses": 4,
+        "losses": 5,
         "goals_for": 10,
-        "goals_against": 10,
-        "goal_difference": 0,
+        "goals_against": 11,
+        "goal_difference": -1,
         "points": 16,
-        "form": "DDDDD",
-        "form_label": "平平平平平"
+        "form": "LDDDD",
+        "form_label": "负平平平平"
       },
       {
         "position": 10,
@@ -574,6 +574,21 @@
       },
       {
         "position": 11,
+        "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
+        "team": "博特夫弗拉察",
+        "played": 16,
+        "wins": 3,
+        "draws": 5,
+        "losses": 8,
+        "goals_for": 13,
+        "goals_against": 25,
+        "goal_difference": -12,
+        "points": 14,
+        "form": "WDLLD",
+        "form_label": "胜平负负平"
+      },
+      {
+        "position": 12,
         "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
         "team": "杜纳夫·鲁塞",
         "played": 15,
@@ -588,7 +603,7 @@
         "form_label": "负平负胜胜"
       },
       {
-        "position": 12,
+        "position": 13,
         "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11",
         "team": "塞普特姆夫里·索非亚",
         "played": 15,
@@ -601,21 +616,6 @@
         "points": 12,
         "form": "DWLLL",
         "form_label": "平胜负负负"
-      },
-      {
-        "position": 13,
-        "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde",
-        "team": "博特夫弗拉察",
-        "played": 15,
-        "wins": 2,
-        "draws": 5,
-        "losses": 8,
-        "goals_for": 12,
-        "goals_against": 25,
-        "goal_difference": -13,
-        "points": 11,
-        "form": "DLLDL",
-        "form_label": "平负负平负"
       },
       {
         "position": 14,
@@ -4429,7 +4429,7 @@
         "match_id": "as_20372edcf1374429b613ac9288036c3a",
         "date": "2026-12-04",
         "time": "10:30",
-        "status": "10:30",
+        "status": "FT",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
@@ -4441,7 +4441,10 @@
           "name": "博特夫弗拉察",
           "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_795cf11ce34c4374a550c63b22f7a7e9",
@@ -6896,24 +6899,6 @@
         "away": {
           "name": "索非亚火车头",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_20372edcf1374429b613ac9288036c3a",
-        "date": "2026-12-04",
-        "time": "10:30",
-        "status": "10:30",
-        "league": "保加利亚甲级联赛",
-        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
-        "season": "2026/2027",
-        "home": {
-          "name": "索非亚斯拉维亚",
-          "team_id": "ast_941aa3f357384142a24b55e499150344"
-        },
-        "away": {
-          "name": "博特夫弗拉察",
-          "team_id": "ast_c7e2df65a86541b59e226d85e82f7dde"
         },
         "venue": ""
       }
@@ -12331,13 +12316,13 @@
     }
   },
   "stats": {
-    "matches_completed": 109,
-    "total_goals": 286,
-    "avg_goals_per_match": 2.62,
+    "matches_completed": 110,
+    "total_goals": 287,
+    "avg_goals_per_match": 2.61,
     "home_wins": 47,
     "draws": 31,
-    "away_wins": 31,
-    "home_win_pct": 43.1,
+    "away_wins": 32,
+    "home_win_pct": 42.7,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -13135,7 +13120,7 @@
     "teams_all_time": 48,
     "standings_rows_current": 14,
     "matches_current_season": 182,
-    "upcoming_matches": 7
+    "upcoming_matches": 6
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
@@ -632,6 +632,42 @@
     "season": "2026",
     "matches": [
       {
+        "match_id": "as_a9bd54ad9c844958a210255fc1cd1128",
+        "date": "2026-12-06",
+        "time": "09:30",
+        "status": "09:30",
+        "league": "乌兹别克斯坦Oliy Liga",
+        "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
+        "season": "2026",
+        "home": {
+          "name": "特尔梅兹苏尔洪",
+          "team_id": "ast_455f1d8b06e5453e8121baf47d8afc7c"
+        },
+        "away": {
+          "name": "科汗1912",
+          "team_id": "ast_68e30855de3c48089677835afb30692a"
+        },
+        "venue": ""
+      },
+      {
+        "match_id": "as_3744c13df808483ca2d9d2e8638c714c",
+        "date": "2026-12-06",
+        "time": "12:00",
+        "status": "12:00",
+        "league": "乌兹别克斯坦Oliy Liga",
+        "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
+        "season": "2026",
+        "home": {
+          "name": "霍拉兹姆乌尔甘奇",
+          "team_id": "ast_37c7b4e902464fed8a40867876ed09a7"
+        },
+        "away": {
+          "name": "布纽德科尔",
+          "team_id": "ast_8dd53582da4549eab8b50427784dda97"
+        },
+        "venue": ""
+      },
+      {
         "match_id": "as_a93ba552ad1346dea9e4883b4dc4ef32",
         "date": "2026-12-03",
         "time": "11:15",
@@ -796,7 +832,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "1-0",
-        "venue": "",
+        "venue": "Stadion Guzor",
         "status_label": "完场"
       },
       {
@@ -5672,7 +5708,44 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "match_id": "as_3744c13df808483ca2d9d2e8638c714c",
+        "date": "2026-12-06",
+        "time": "12:00",
+        "status": "12:00",
+        "league": "乌兹别克斯坦Oliy Liga",
+        "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
+        "season": "2026",
+        "home": {
+          "name": "霍拉兹姆乌尔甘奇",
+          "team_id": "ast_37c7b4e902464fed8a40867876ed09a7"
+        },
+        "away": {
+          "name": "布纽德科尔",
+          "team_id": "ast_8dd53582da4549eab8b50427784dda97"
+        },
+        "venue": ""
+      },
+      {
+        "match_id": "as_a9bd54ad9c844958a210255fc1cd1128",
+        "date": "2026-12-06",
+        "time": "09:30",
+        "status": "09:30",
+        "league": "乌兹别克斯坦Oliy Liga",
+        "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
+        "season": "2026",
+        "home": {
+          "name": "特尔梅兹苏尔洪",
+          "team_id": "ast_455f1d8b06e5453e8121baf47d8afc7c"
+        },
+        "away": {
+          "name": "科汗1912",
+          "team_id": "ast_68e30855de3c48089677835afb30692a"
+        },
+        "venue": ""
+      }
+    ]
   },
   "champions": [
     {
@@ -8357,8 +8430,8 @@
     "distinct_title_holders": 3,
     "teams_all_time": 22,
     "standings_rows_current": 16,
-    "matches_current_season": 240,
-    "upcoming_matches": 0
+    "matches_current_season": 242,
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

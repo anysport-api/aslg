@@ -653,7 +653,7 @@
         "match_id": "as_425c11cabbcc4a6fbe81c862f4ae7634",
         "date": "2026-12-04",
         "time": "21:00",
-        "status": "21:00",
+        "status": "FT",
         "league": "哥伦比亚B级联赛",
         "league_id": "asl_c610176969bf4912bab3d9f4874fb30f",
         "season": "2026",
@@ -665,7 +665,10 @@
           "name": "卡塔赫纳",
           "team_id": "ast_3560427e4dc34e6c9278a287e0074a54"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_2791600e744345cf8d23243efcc2e7f4",
@@ -6820,24 +6823,6 @@
         "ht_score": "-",
         "venue": "",
         "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_425c11cabbcc4a6fbe81c862f4ae7634",
-        "date": "2026-12-04",
-        "time": "21:00",
-        "status": "21:00",
-        "league": "哥伦比亚B级联赛",
-        "league_id": "asl_c610176969bf4912bab3d9f4874fb30f",
-        "season": "2026",
-        "home": {
-          "name": "恩维加多",
-          "team_id": "ast_0124bee95a3e42de9c45188b58cb0a12"
-        },
-        "away": {
-          "name": "卡塔赫纳",
-          "team_id": "ast_3560427e4dc34e6c9278a287e0074a54"
-        },
-        "venue": ""
       }
     ]
   },
@@ -11402,13 +11387,13 @@
     }
   },
   "stats": {
-    "matches_completed": 292,
-    "total_goals": 640,
+    "matches_completed": 293,
+    "total_goals": 641,
     "avg_goals_per_match": 2.19,
-    "home_wins": 105,
+    "home_wins": 106,
     "draws": 95,
     "away_wins": 92,
-    "home_win_pct": 36.0,
+    "home_win_pct": 36.2,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -12206,7 +12191,7 @@
     "teams_all_time": 34,
     "standings_rows_current": 16,
     "matches_current_season": 294,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/04"
+  "updated_at": "2026/12/05"
 }

@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_4b04d7a821fd40dfaaa9053c24929f9b",
@@ -3101,7 +3101,7 @@
         "match_id": "as_349688c9f4e644099fdc4f6ee299a9c4",
         "date": "2026-12-05",
         "time": "01:30",
-        "status": "01:30",
+        "status": "FT",
         "league": "秘鲁甲级联赛",
         "league_id": "asl_4b04d7a821fd40dfaaa9053c24929f9b",
         "season": "2026",
@@ -3113,7 +3113,10 @@
           "name": "万凯约体育",
           "team_id": "ast_f42d60f2ef214287a29bce2293928dd6"
         },
-        "venue": ""
+        "ht_score": "2-1",
+        "reg_score": "3-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_dd7e71ab4f93473fb92b5bc7e8ac2e8c",
@@ -9568,7 +9571,7 @@
         "match_id": "as_349688c9f4e644099fdc4f6ee299a9c4",
         "date": "2026-12-05",
         "time": "01:30",
-        "status": "01:30",
+        "status": "FT",
         "league": "秘鲁甲级联赛",
         "league_id": "asl_4b04d7a821fd40dfaaa9053c24929f9b",
         "season": "2026",
@@ -9580,7 +9583,10 @@
           "name": "万凯约体育",
           "team_id": "ast_f42d60f2ef214287a29bce2293928dd6"
         },
-        "venue": ""
+        "ht_score": "2-1",
+        "reg_score": "3-1",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -15045,13 +15051,13 @@
     }
   },
   "stats": {
-    "matches_completed": 307,
-    "total_goals": 869,
+    "matches_completed": 308,
+    "total_goals": 873,
     "avg_goals_per_match": 2.83,
-    "home_wins": 158,
+    "home_wins": 159,
     "draws": 77,
     "away_wins": 72,
-    "home_win_pct": 51.5,
+    "home_win_pct": 51.6,
     "biggest_win": {
       "margin": 8,
       "match": {
@@ -15858,5 +15864,5 @@
     "matches_current_season": 308,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/12/01"
+  "updated_at": "2026/12/05"
 }
