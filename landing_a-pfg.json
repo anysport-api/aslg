@@ -226,6 +226,20 @@
     "en": [
       {
         "position": 1,
+        "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
+        "team": "CSKA Sofia",
+        "played": 16,
+        "wins": 11,
+        "draws": 5,
+        "losses": 0,
+        "goals_for": 36,
+        "goals_against": 12,
+        "goal_difference": 24,
+        "points": 38,
+        "form": "WDWDW"
+      },
+      {
+        "position": 2,
         "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
         "team": "Ludogorets",
         "played": 15,
@@ -237,20 +251,6 @@
         "goal_difference": 17,
         "points": 36,
         "form": "WWDWL"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
-        "team": "CSKA Sofia",
-        "played": 15,
-        "wins": 10,
-        "draws": 5,
-        "losses": 0,
-        "goals_for": 35,
-        "goals_against": 12,
-        "goal_difference": 23,
-        "points": 35,
-        "form": "DWDWW"
       },
       {
         "position": 3,
@@ -270,15 +270,15 @@
         "position": 4,
         "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
         "team": "CSKA 1948 Sofia",
-        "played": 16,
+        "played": 17,
         "wins": 9,
         "draws": 3,
-        "losses": 4,
-        "goals_for": 35,
-        "goals_against": 19,
-        "goal_difference": 16,
+        "losses": 5,
+        "goals_for": 37,
+        "goals_against": 22,
+        "goal_difference": 15,
         "points": 30,
-        "form": "LDDWW"
+        "form": "LLDDW"
       },
       {
         "position": 5,
@@ -380,6 +380,20 @@
       },
       {
         "position": 12,
+        "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
+        "team": "Lok. Sofia",
+        "played": 17,
+        "wins": 2,
+        "draws": 7,
+        "losses": 8,
+        "goals_for": 19,
+        "goals_against": 32,
+        "goal_difference": -13,
+        "points": 13,
+        "form": "WDLLL"
+      },
+      {
+        "position": 13,
         "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
         "team": "Dunav Ruse",
         "played": 15,
@@ -393,37 +407,38 @@
         "form": "LDLWW"
       },
       {
-        "position": 13,
+        "position": 14,
         "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11",
         "team": "Septemvri Sofia",
-        "played": 15,
+        "played": 16,
         "wins": 3,
         "draws": 3,
-        "losses": 9,
+        "losses": 10,
         "goals_for": 12,
-        "goals_against": 25,
-        "goal_difference": -13,
-        "points": 12,
-        "form": "DWLLL"
-      },
-      {
-        "position": 14,
-        "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
-        "team": "Lok. Sofia",
-        "played": 16,
-        "wins": 1,
-        "draws": 7,
-        "losses": 8,
-        "goals_for": 16,
-        "goals_against": 30,
+        "goals_against": 26,
         "goal_difference": -14,
-        "points": 10,
-        "form": "DLLLD"
+        "points": 12,
+        "form": "LDWLL"
       }
     ],
     "zh": [
       {
         "position": 1,
+        "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
+        "team": "索非亚中央陆军",
+        "played": 16,
+        "wins": 11,
+        "draws": 5,
+        "losses": 0,
+        "goals_for": 36,
+        "goals_against": 12,
+        "goal_difference": 24,
+        "points": 38,
+        "form": "WDWDW",
+        "form_label": "胜平胜平胜"
+      },
+      {
+        "position": 2,
         "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
         "team": "卢多戈雷茨",
         "played": 15,
@@ -436,21 +451,6 @@
         "points": 36,
         "form": "WWDWL",
         "form_label": "胜胜平胜负"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
-        "team": "索非亚中央陆军",
-        "played": 15,
-        "wins": 10,
-        "draws": 5,
-        "losses": 0,
-        "goals_for": 35,
-        "goals_against": 12,
-        "goal_difference": 23,
-        "points": 35,
-        "form": "DWDWW",
-        "form_label": "平胜平胜胜"
       },
       {
         "position": 3,
@@ -471,16 +471,16 @@
         "position": 4,
         "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92",
         "team": "索非亚CSKA 1948",
-        "played": 16,
+        "played": 17,
         "wins": 9,
         "draws": 3,
-        "losses": 4,
-        "goals_for": 35,
-        "goals_against": 19,
-        "goal_difference": 16,
+        "losses": 5,
+        "goals_for": 37,
+        "goals_against": 22,
+        "goal_difference": 15,
         "points": 30,
-        "form": "LDDWW",
-        "form_label": "负平平胜胜"
+        "form": "LLDDW",
+        "form_label": "负负平平胜"
       },
       {
         "position": 5,
@@ -589,6 +589,21 @@
       },
       {
         "position": 12,
+        "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
+        "team": "索非亚火车头",
+        "played": 17,
+        "wins": 2,
+        "draws": 7,
+        "losses": 8,
+        "goals_for": 19,
+        "goals_against": 32,
+        "goal_difference": -13,
+        "points": 13,
+        "form": "WDLLL",
+        "form_label": "胜平负负负"
+      },
+      {
+        "position": 13,
         "team_id": "ast_7d27f7874005429b96887f38cbbce87b",
         "team": "杜纳夫·鲁塞",
         "played": 15,
@@ -603,34 +618,19 @@
         "form_label": "负平负胜胜"
       },
       {
-        "position": 13,
+        "position": 14,
         "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11",
         "team": "塞普特姆夫里·索非亚",
-        "played": 15,
+        "played": 16,
         "wins": 3,
         "draws": 3,
-        "losses": 9,
+        "losses": 10,
         "goals_for": 12,
-        "goals_against": 25,
-        "goal_difference": -13,
-        "points": 12,
-        "form": "DWLLL",
-        "form_label": "平胜负负负"
-      },
-      {
-        "position": 14,
-        "team_id": "ast_543ef31737ad40e8bcbc25b315223014",
-        "team": "索非亚火车头",
-        "played": 16,
-        "wins": 1,
-        "draws": 7,
-        "losses": 8,
-        "goals_for": 16,
-        "goals_against": 30,
+        "goals_against": 26,
         "goal_difference": -14,
-        "points": 10,
-        "form": "DLLLD",
-        "form_label": "平负负负平"
+        "points": 12,
+        "form": "LDWLL",
+        "form_label": "负平胜负负"
       }
     ]
   },
@@ -4339,7 +4339,7 @@
         "match_id": "as_235a7d92d5e74299be48cfa409308afd",
         "date": "2026-12-06",
         "time": "10:45",
-        "status": "10:45",
+        "status": "5",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
@@ -4393,7 +4393,7 @@
         "match_id": "as_12d6ae0a562b41839047f2fe3b36bc4a",
         "date": "2026-12-05",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
@@ -4405,13 +4405,16 @@
           "name": "索非亚火车头",
           "team_id": "ast_543ef31737ad40e8bcbc25b315223014"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "2-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_e8403717674943a19f18c1375ea1cdc7",
         "date": "2026-12-05",
         "time": "15:30",
-        "status": "15:30",
+        "status": "FT",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
@@ -4423,7 +4426,10 @@
           "name": "塞普特姆夫里·索非亚",
           "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_20372edcf1374429b613ac9288036c3a",
@@ -4464,7 +4470,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "0-1",
-        "venue": "",
+        "venue": "Vivacom Arena Georgi Asparuhov",
         "status_label": "完场"
       },
       {
@@ -6852,7 +6858,7 @@
         "match_id": "as_235a7d92d5e74299be48cfa409308afd",
         "date": "2026-12-06",
         "time": "10:45",
-        "status": "10:45",
+        "status": "5",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
@@ -6863,42 +6869,6 @@
         "away": {
           "name": "杜纳夫·鲁塞",
           "team_id": "ast_7d27f7874005429b96887f38cbbce87b"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_e8403717674943a19f18c1375ea1cdc7",
-        "date": "2026-12-05",
-        "time": "15:30",
-        "status": "15:30",
-        "league": "保加利亚甲级联赛",
-        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
-        "season": "2026/2027",
-        "home": {
-          "name": "索非亚中央陆军",
-          "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9"
-        },
-        "away": {
-          "name": "塞普特姆夫里·索非亚",
-          "team_id": "ast_c5b2c9b61a3647bea9484eeff7190b11"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_12d6ae0a562b41839047f2fe3b36bc4a",
-        "date": "2026-12-05",
-        "time": "13:00",
-        "status": "13:00",
-        "league": "保加利亚甲级联赛",
-        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
-        "season": "2026/2027",
-        "home": {
-          "name": "索非亚CSKA 1948",
-          "team_id": "ast_c22a8d77cb554b65998fce4f5453bb92"
-        },
-        "away": {
-          "name": "索非亚火车头",
-          "team_id": "ast_543ef31737ad40e8bcbc25b315223014"
         },
         "venue": ""
       }
@@ -12316,13 +12286,13 @@
     }
   },
   "stats": {
-    "matches_completed": 110,
-    "total_goals": 287,
-    "avg_goals_per_match": 2.61,
-    "home_wins": 47,
+    "matches_completed": 112,
+    "total_goals": 293,
+    "avg_goals_per_match": 2.62,
+    "home_wins": 48,
     "draws": 31,
-    "away_wins": 32,
-    "home_win_pct": 42.7,
+    "away_wins": 33,
+    "home_win_pct": 42.9,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -12348,9 +12318,9 @@
       }
     },
     "leader": {
-      "team": "Ludogorets",
-      "points": 36,
-      "played": 15
+      "team": "CSKA Sofia",
+      "points": 38,
+      "played": 16
     }
   },
   "coverage": {
@@ -12445,6 +12415,20 @@
         "data": [
           {
             "position": 1,
+            "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
+            "team": "CSKA Sofia",
+            "played": 16,
+            "wins": 11,
+            "draws": 5,
+            "losses": 0,
+            "goals_for": 36,
+            "goals_against": 12,
+            "goal_difference": 24,
+            "points": 38,
+            "form": "WDWDW"
+          },
+          {
+            "position": 2,
             "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
             "team": "Ludogorets",
             "played": 15,
@@ -12456,20 +12440,6 @@
             "goal_difference": 17,
             "points": 36,
             "form": "WWDWL"
-          },
-          {
-            "position": 2,
-            "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
-            "team": "CSKA Sofia",
-            "played": 15,
-            "wins": 10,
-            "draws": 5,
-            "losses": 0,
-            "goals_for": 35,
-            "goals_against": 12,
-            "goal_difference": 23,
-            "points": 35,
-            "form": "DWDWW"
           },
           {
             "position": 3,
@@ -13120,7 +13090,7 @@
     "teams_all_time": 48,
     "standings_rows_current": 14,
     "matches_current_season": 182,
-    "upcoming_matches": 6
+    "upcoming_matches": 4
   },
-  "updated_at": "2026/12/05"
+  "updated_at": "2026/12/06"
 }

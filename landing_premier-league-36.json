@@ -8700,6 +8700,26 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_940da523f6cd45aaaf0b1d7be772d1b2",
+        "date": "2027-01-20",
+        "time": "13:00",
+        "status": "Not Started",
+        "league": "埃塞俄比亚超级联赛",
+        "league_id": "asl_05038bb9232f4a74bce7292d364d648a",
+        "season": "2026/2027",
+        "home": {
+          "name": "Gamo Chencha",
+          "team_id": "ast_22d38ad32be7489e87173949e3631fb7"
+        },
+        "away": {
+          "name": "西达马布纳",
+          "team_id": "ast_20e54fc279da44adb21fa80aef86ebcf"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_9759e70e38724290873306494a812a85",
         "date": "2027-01-17",
         "time": "13:00",
@@ -9643,7 +9663,7 @@
         "match_id": "as_2e24e6de94294bc194f31de342c75977",
         "date": "2026-12-13",
         "time": "13:00",
-        "status": "Not Started",
+        "status": "13:00",
         "league": "埃塞俄比亚超级联赛",
         "league_id": "asl_05038bb9232f4a74bce7292d364d648a",
         "season": "2026/2027",
@@ -9655,15 +9675,13 @@
           "name": "圣乔治",
           "team_id": "ast_733993a137814f999f3ea3b43d93daa6"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_919d820460224784b691f227ee84440f",
         "date": "2026-12-13",
         "time": "12:30",
-        "status": "Not Started",
+        "status": "12:30",
         "league": "埃塞俄比亚超级联赛",
         "league_id": "asl_05038bb9232f4a74bce7292d364d648a",
         "season": "2026/2027",
@@ -9674,26 +9692,6 @@
         "away": {
           "name": "哈迪亚 霍萨纳",
           "team_id": "ast_b886a447247b442ba3567162e4d6fc92"
-        },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_6507c0a9b9de4019bb84619fb34b2508",
-        "date": "2026-12-12",
-        "time": "15:00",
-        "status": "15:00",
-        "league": "埃塞俄比亚超级联赛",
-        "league_id": "asl_05038bb9232f4a74bce7292d364d648a",
-        "season": "2026/2027",
-        "home": {
-          "name": "西达马布纳",
-          "team_id": "ast_20e54fc279da44adb21fa80aef86ebcf"
-        },
-        "away": {
-          "name": "埃塞俄比亚布纳",
-          "team_id": "ast_02b5b9657556444a857830f241f09724"
         },
         "venue": ""
       }
@@ -11685,5 +11683,5 @@
     "matches_current_season": 380,
     "upcoming_matches": 50
   },
-  "updated_at": "2026/12/05"
+  "updated_at": "2026/12/06"
 }

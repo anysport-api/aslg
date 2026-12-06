@@ -258,15 +258,15 @@
         "position": 7,
         "team_id": "ast_ebdd03dce2c2413e8ea437e5ee3285ea",
         "team": "Aarhus",
-        "played": 16,
+        "played": 17,
         "wins": 5,
-        "draws": 6,
+        "draws": 7,
         "losses": 5,
-        "goals_for": 24,
-        "goals_against": 22,
+        "goals_for": 26,
+        "goals_against": 24,
         "goal_difference": 2,
-        "points": 21,
-        "form": "WWWLW"
+        "points": 22,
+        "form": "DWWWL"
       },
       {
         "position": 8,
@@ -284,6 +284,20 @@
       },
       {
         "position": 9,
+        "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57",
+        "team": "Randers FC",
+        "played": 17,
+        "wins": 4,
+        "draws": 4,
+        "losses": 9,
+        "goals_for": 17,
+        "goals_against": 29,
+        "goal_difference": -12,
+        "points": 16,
+        "form": "DWDLL"
+      },
+      {
+        "position": 10,
         "team_id": "ast_1eaa756eca4c46e4a60dd4f5240acd0d",
         "team": "Silkeborg",
         "played": 16,
@@ -295,20 +309,6 @@
         "goal_difference": -11,
         "points": 15,
         "form": "LLWLD"
-      },
-      {
-        "position": 10,
-        "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57",
-        "team": "Randers FC",
-        "played": 16,
-        "wins": 4,
-        "draws": 3,
-        "losses": 9,
-        "goals_for": 15,
-        "goals_against": 27,
-        "goal_difference": -12,
-        "points": 15,
-        "form": "WDLLL"
       },
       {
         "position": 11,
@@ -434,16 +434,16 @@
         "position": 7,
         "team_id": "ast_ebdd03dce2c2413e8ea437e5ee3285ea",
         "team": "奥胡斯",
-        "played": 16,
+        "played": 17,
         "wins": 5,
-        "draws": 6,
+        "draws": 7,
         "losses": 5,
-        "goals_for": 24,
-        "goals_against": 22,
+        "goals_for": 26,
+        "goals_against": 24,
         "goal_difference": 2,
-        "points": 21,
-        "form": "WWWLW",
-        "form_label": "胜胜胜负胜"
+        "points": 22,
+        "form": "DWWWL",
+        "form_label": "平胜胜胜负"
       },
       {
         "position": 8,
@@ -462,6 +462,21 @@
       },
       {
         "position": 9,
+        "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57",
+        "team": "兰德斯FC",
+        "played": 17,
+        "wins": 4,
+        "draws": 4,
+        "losses": 9,
+        "goals_for": 17,
+        "goals_against": 29,
+        "goal_difference": -12,
+        "points": 16,
+        "form": "DWDLL",
+        "form_label": "平胜平负负"
+      },
+      {
+        "position": 10,
         "team_id": "ast_1eaa756eca4c46e4a60dd4f5240acd0d",
         "team": "西尔克堡",
         "played": 16,
@@ -474,21 +489,6 @@
         "points": 15,
         "form": "LLWLD",
         "form_label": "负负胜负平"
-      },
-      {
-        "position": 10,
-        "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57",
-        "team": "兰德斯FC",
-        "played": 16,
-        "wins": 4,
-        "draws": 3,
-        "losses": 9,
-        "goals_for": 15,
-        "goals_against": 27,
-        "goal_difference": -12,
-        "points": 15,
-        "form": "WDLLL",
-        "form_label": "胜平负负负"
       },
       {
         "position": 11,
@@ -567,6 +567,14 @@
         },
         {
           "rank": 6,
+          "player_id": "asp_bbc40e801086447c85ae64e85b79b171",
+          "player_name": "M. Themsen",
+          "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57",
+          "team_name": "Randers",
+          "value": 6
+        },
+        {
+          "rank": 7,
           "player_id": "asp_8db38ae0960946fe863ad23bc5a742f1",
           "player_name": "Junior Dorian",
           "team_id": "ast_386eb736e6b646ce946186c138330579",
@@ -574,7 +582,7 @@
           "value": 6
         },
         {
-          "rank": 7,
+          "rank": 8,
           "player_id": "asp_9d618469dd024fbaa60c7df98c061bc4",
           "player_name": "M. Cherif",
           "team_id": "ast_efeedf78290d4878b205d63612876822",
@@ -582,7 +590,7 @@
           "value": 6
         },
         {
-          "rank": 8,
+          "rank": 9,
           "player_id": "asp_384647871ad74fc7931c57e4e27da40f",
           "player_name": "Friday Etim",
           "team_id": "ast_51e4180562a94deca15d1a4151a56896",
@@ -590,19 +598,11 @@
           "value": 6
         },
         {
-          "rank": 9,
+          "rank": 10,
           "player_id": "asp_7e55ca5cd51642b9ad7b94a6f5724520",
           "player_name": "Mads Frokjaer-Jensen",
           "team_id": "ast_07e046846a774b7498c44be27cc46b54",
           "team_name": "Brondby",
-          "value": 5
-        },
-        {
-          "rank": 10,
-          "player_id": "asp_bbc40e801086447c85ae64e85b79b171",
-          "player_name": "M. Themsen",
-          "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57",
-          "team_name": "Randers",
           "value": 5
         },
         {
@@ -831,6 +831,14 @@
         },
         {
           "rank": 39,
+          "player_id": "asp_9217186de629400182c5ed2aeb3151dd",
+          "player_name": "Tchamche Stefen",
+          "team_id": "ast_ebdd03dce2c2413e8ea437e5ee3285ea",
+          "team_name": "AGF",
+          "value": 2
+        },
+        {
+          "rank": 40,
           "player_id": "asp_0bbb69e5516c48a88845bbed9b5c2548",
           "player_name": "Denil Castillo",
           "team_id": "ast_51e4180562a94deca15d1a4151a56896",
@@ -838,7 +846,7 @@
           "value": 2
         },
         {
-          "rank": 40,
+          "rank": 41,
           "player_id": "asp_4bf04fbc2cee46b5a8818030b6ade956",
           "player_name": "Keskinen Topi",
           "team_id": "ast_63d0c4d43a6e40bc8c642fe44301eb2a",
@@ -846,7 +854,7 @@
           "value": 2
         },
         {
-          "rank": 41,
+          "rank": 42,
           "player_id": "asp_e811ce7c893f4598b556d4d0fe25f848",
           "player_name": "C. McCowatt",
           "team_id": "ast_1eaa756eca4c46e4a60dd4f5240acd0d",
@@ -854,7 +862,7 @@
           "value": 2
         },
         {
-          "rank": 42,
+          "rank": 43,
           "player_id": "asp_927c1ad1953a41b68808f94b1881b29e",
           "player_name": "Bergholt Anders",
           "team_id": "ast_efeedf78290d4878b205d63612876822",
@@ -862,7 +870,7 @@
           "value": 2
         },
         {
-          "rank": 43,
+          "rank": 44,
           "player_id": "asp_5024e70a4d424e0492ea04c1b2af70ca",
           "player_name": "Walker Markus",
           "team_id": "ast_169cb838c6e04af3a6ba9847cca259ed",
@@ -870,7 +878,7 @@
           "value": 2
         },
         {
-          "rank": 44,
+          "rank": 45,
           "player_id": "asp_44b79c2c868e48f5ac1780e7b73c9c70",
           "player_name": "J. Bonde",
           "team_id": "ast_0e866f6a6abd44c69c1dc2912595cdaf",
@@ -878,7 +886,15 @@
           "value": 2
         },
         {
-          "rank": 45,
+          "rank": 46,
+          "player_id": "asp_700c80152177484d9aab08a728c32557",
+          "player_name": "Bogere James",
+          "team_id": "ast_ebdd03dce2c2413e8ea437e5ee3285ea",
+          "team_name": "AGF",
+          "value": 2
+        },
+        {
+          "rank": 47,
           "player_id": "asp_589af13f391147deab2a742feefa30b9",
           "player_name": "C. Gammelgaard",
           "team_id": "ast_63d0c4d43a6e40bc8c642fe44301eb2a",
@@ -886,7 +902,7 @@
           "value": 2
         },
         {
-          "rank": 46,
+          "rank": 48,
           "player_id": "asp_802d53fe5e414d4b902250752e216960",
           "player_name": "Andreas Cornelius",
           "team_id": "ast_72e86adf61e0402d9d9824523f638c19",
@@ -894,7 +910,7 @@
           "value": 2
         },
         {
-          "rank": 47,
+          "rank": 49,
           "player_id": "asp_26e864c493fc495e9aa0608572f593b5",
           "player_name": "Mads Madsen",
           "team_id": "ast_72e86adf61e0402d9d9824523f638c19",
@@ -902,27 +918,11 @@
           "value": 2
         },
         {
-          "rank": 48,
+          "rank": 50,
           "player_id": "asp_c01120d683d347869114273b48d8ea54",
           "player_name": "J. Andersen",
           "team_id": "ast_ebdd03dce2c2413e8ea437e5ee3285ea",
           "team_name": "AGF",
-          "value": 2
-        },
-        {
-          "rank": 49,
-          "player_id": "asp_850cc8bf9ebd44ac93b8b7ee47fa8315",
-          "player_name": "R. Norheim",
-          "team_id": "ast_169cb838c6e04af3a6ba9847cca259ed",
-          "team_name": "Nordsjaelland",
-          "value": 2
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_ec6162bcc41444c49c6a5a734cc2e81f",
-          "player_name": "T. Maseko",
-          "team_id": "ast_72e86adf61e0402d9d9824523f638c19",
-          "team_name": "FC Copenhagen",
           "value": 2
         }
       ],
@@ -969,6 +969,14 @@
         },
         {
           "rank": 6,
+          "player_id": "asp_bbc40e801086447c85ae64e85b79b171",
+          "player_name": "迈克·特姆森",
+          "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57",
+          "team_name": "兰德斯FC",
+          "value": 6
+        },
+        {
+          "rank": 7,
           "player_id": "asp_8db38ae0960946fe863ad23bc5a742f1",
           "player_name": "多里安·汉扎",
           "team_id": "ast_386eb736e6b646ce946186c138330579",
@@ -976,7 +984,7 @@
           "value": 6
         },
         {
-          "rank": 7,
+          "rank": 8,
           "player_id": "asp_9d618469dd024fbaa60c7df98c061bc4",
           "player_name": "穆罕默德·谢里夫",
           "team_id": "ast_efeedf78290d4878b205d63612876822",
@@ -984,7 +992,7 @@
           "value": 6
         },
         {
-          "rank": 8,
+          "rank": 9,
           "player_id": "asp_384647871ad74fc7931c57e4e27da40f",
           "player_name": "弗莱迪·埃蒂姆",
           "team_id": "ast_51e4180562a94deca15d1a4151a56896",
@@ -992,19 +1000,11 @@
           "value": 6
         },
         {
-          "rank": 9,
+          "rank": 10,
           "player_id": "asp_7e55ca5cd51642b9ad7b94a6f5724520",
           "player_name": "马兹·弗罗基亚尔-延森",
           "team_id": "ast_07e046846a774b7498c44be27cc46b54",
           "team_name": "布隆德比",
-          "value": 5
-        },
-        {
-          "rank": 10,
-          "player_id": "asp_bbc40e801086447c85ae64e85b79b171",
-          "player_name": "迈克·特姆森",
-          "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57",
-          "team_name": "兰德斯FC",
           "value": 5
         },
         {
@@ -1233,6 +1233,14 @@
         },
         {
           "rank": 39,
+          "player_id": "asp_9217186de629400182c5ed2aeb3151dd",
+          "player_name": "斯特芬·查姆切",
+          "team_id": "ast_ebdd03dce2c2413e8ea437e5ee3285ea",
+          "team_name": "奥胡斯",
+          "value": 2
+        },
+        {
+          "rank": 40,
           "player_id": "asp_0bbb69e5516c48a88845bbed9b5c2548",
           "player_name": "德尼尔·卡斯蒂略",
           "team_id": "ast_51e4180562a94deca15d1a4151a56896",
@@ -1240,7 +1248,7 @@
           "value": 2
         },
         {
-          "rank": 40,
+          "rank": 41,
           "player_id": "asp_4bf04fbc2cee46b5a8818030b6ade956",
           "player_name": "Keskinen Topi",
           "team_id": "ast_63d0c4d43a6e40bc8c642fe44301eb2a",
@@ -1248,7 +1256,7 @@
           "value": 2
         },
         {
-          "rank": 41,
+          "rank": 42,
           "player_id": "asp_e811ce7c893f4598b556d4d0fe25f848",
           "player_name": "卡勒姆·麦考瓦特",
           "team_id": "ast_1eaa756eca4c46e4a60dd4f5240acd0d",
@@ -1256,7 +1264,7 @@
           "value": 2
         },
         {
-          "rank": 42,
+          "rank": 43,
           "player_id": "asp_927c1ad1953a41b68808f94b1881b29e",
           "player_name": "安德斯·贝尔霍尔特",
           "team_id": "ast_efeedf78290d4878b205d63612876822",
@@ -1264,7 +1272,7 @@
           "value": 2
         },
         {
-          "rank": 43,
+          "rank": 44,
           "player_id": "asp_5024e70a4d424e0492ea04c1b2af70ca",
           "player_name": "马库斯·沃克",
           "team_id": "ast_169cb838c6e04af3a6ba9847cca259ed",
@@ -1272,7 +1280,7 @@
           "value": 2
         },
         {
-          "rank": 44,
+          "rank": 45,
           "player_id": "asp_44b79c2c868e48f5ac1780e7b73c9c70",
           "player_name": "雅各布·邦德",
           "team_id": "ast_0e866f6a6abd44c69c1dc2912595cdaf",
@@ -1280,7 +1288,15 @@
           "value": 2
         },
         {
-          "rank": 45,
+          "rank": 46,
+          "player_id": "asp_700c80152177484d9aab08a728c32557",
+          "player_name": "詹姆斯·博杰雷",
+          "team_id": "ast_ebdd03dce2c2413e8ea437e5ee3285ea",
+          "team_name": "奥胡斯",
+          "value": 2
+        },
+        {
+          "rank": 47,
           "player_id": "asp_589af13f391147deab2a742feefa30b9",
           "player_name": "克里斯蒂安·甘梅尔高德",
           "team_id": "ast_63d0c4d43a6e40bc8c642fe44301eb2a",
@@ -1288,7 +1304,7 @@
           "value": 2
         },
         {
-          "rank": 46,
+          "rank": 48,
           "player_id": "asp_802d53fe5e414d4b902250752e216960",
           "player_name": "安德烈亚斯·科尔内留斯",
           "team_id": "ast_72e86adf61e0402d9d9824523f638c19",
@@ -1296,7 +1312,7 @@
           "value": 2
         },
         {
-          "rank": 47,
+          "rank": 49,
           "player_id": "asp_26e864c493fc495e9aa0608572f593b5",
           "player_name": "马兹·马德森",
           "team_id": "ast_72e86adf61e0402d9d9824523f638c19",
@@ -1304,27 +1320,11 @@
           "value": 2
         },
         {
-          "rank": 48,
+          "rank": 50,
           "player_id": "asp_c01120d683d347869114273b48d8ea54",
           "player_name": "雅各·安德森",
           "team_id": "ast_ebdd03dce2c2413e8ea437e5ee3285ea",
           "team_name": "奥胡斯",
-          "value": 2
-        },
-        {
-          "rank": 49,
-          "player_id": "asp_850cc8bf9ebd44ac93b8b7ee47fa8315",
-          "player_name": "R. 诺尔海姆",
-          "team_id": "ast_169cb838c6e04af3a6ba9847cca259ed",
-          "team_name": "诺德斯亚兰",
-          "value": 2
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_ec6162bcc41444c49c6a5a734cc2e81f",
-          "player_name": "塔佩洛·马塞科",
-          "team_id": "ast_72e86adf61e0402d9d9824523f638c19",
-          "team_name": "哥本哈根",
           "value": 2
         }
       ]
@@ -3639,7 +3639,7 @@
         "match_id": "as_7685fb923f4d460a9ffe728748d49508",
         "date": "2026-12-05",
         "time": "16:00",
-        "status": "16:00",
+        "status": "FT",
         "league": "丹麦超级联赛",
         "league_id": "asl_f7d37e0e17f144ee9c497adfccdbedd4",
         "season": "2026/2027",
@@ -3651,7 +3651,10 @@
           "name": "兰德斯FC",
           "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "2-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_3960d9fd91ef42029e5927c783906b51",
@@ -5760,24 +5763,6 @@
           "team_id": "ast_63d0c4d43a6e40bc8c642fe44301eb2a"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_7685fb923f4d460a9ffe728748d49508",
-        "date": "2026-12-05",
-        "time": "16:00",
-        "status": "16:00",
-        "league": "丹麦超级联赛",
-        "league_id": "asl_f7d37e0e17f144ee9c497adfccdbedd4",
-        "season": "2026/2027",
-        "home": {
-          "name": "奥胡斯",
-          "team_id": "ast_ebdd03dce2c2413e8ea437e5ee3285ea"
-        },
-        "away": {
-          "name": "兰德斯FC",
-          "team_id": "ast_1fa24b5f10404c2a9e302a7f58f8cf57"
-        },
-        "venue": ""
       }
     ]
   },
@@ -7633,13 +7618,13 @@
     }
   },
   "stats": {
-    "matches_completed": 96,
-    "total_goals": 289,
-    "avg_goals_per_match": 3.01,
+    "matches_completed": 97,
+    "total_goals": 293,
+    "avg_goals_per_match": 3.02,
     "home_wins": 44,
-    "draws": 26,
+    "draws": 27,
     "away_wins": 26,
-    "home_win_pct": 45.8,
+    "home_win_pct": 45.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -8444,7 +8429,7 @@
     "teams_all_time": 19,
     "standings_rows_current": 12,
     "matches_current_season": 132,
-    "upcoming_matches": 6
+    "upcoming_matches": 5
   },
-  "updated_at": "2026/12/05"
+  "updated_at": "2026/12/06"
 }

@@ -6996,7 +6996,7 @@
         "match_id": "as_50334701724f4ee599b9328b05cbedca",
         "date": "2026-12-13",
         "time": "06:00",
-        "status": "Not Started",
+        "status": "06:00",
         "league": "澳大利亚甲级联赛",
         "league_id": "asl_306da156cfed4bca82d286a5407505b2",
         "season": "2026/2027",
@@ -7008,9 +7008,7 @@
           "name": "惠灵顿凤凰",
           "team_id": "ast_777fe8c0fcfb4fd4982e88eee9cef025"
         },
-        "ht_score": "-",
-        "venue": "联邦银行体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_0130e6bfddab47d895f27a24469f5cb1",
@@ -7106,7 +7104,7 @@
         "match_id": "as_1a20c4db8bd64d669293e314c1c2b12c",
         "date": "2026-12-06",
         "time": "06:00",
-        "status": "06:00",
+        "status": "FT",
         "league": "澳大利亚甲级联赛",
         "league_id": "asl_306da156cfed4bca82d286a5407505b2",
         "season": "2026/2027",
@@ -7118,13 +7116,16 @@
           "name": "墨尔本胜利",
           "team_id": "ast_3c59275cee564d91a898e377905db431"
         },
-        "venue": ""
+        "ht_score": "0-2",
+        "reg_score": "2-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_828d8479d6a04c87965a9d50336236a8",
         "date": "2026-12-06",
         "time": "02:00",
-        "status": "02:00",
+        "status": "FT",
         "league": "澳大利亚甲级联赛",
         "league_id": "asl_306da156cfed4bca82d286a5407505b2",
         "season": "2026/2027",
@@ -7136,26 +7137,8 @@
           "name": "阿德莱德联",
           "team_id": "ast_7a21919f88bf460ba9c7582617e2d904"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_e54021242ce64b32bb91b693df1bc458",
-        "date": "2026-12-05",
-        "time": "08:40",
-        "status": "FT",
-        "league": "澳大利亚甲级联赛",
-        "league_id": "asl_306da156cfed4bca82d286a5407505b2",
-        "season": "2026/2027",
-        "home": {
-          "name": "WS流浪者",
-          "team_id": "ast_7826e60ee53d4d988c740780f907c9c1"
-        },
-        "away": {
-          "name": "珀斯光辉",
-          "team_id": "ast_e8c0b12def2e4b5f92598fb0784b8829"
-        },
-        "ht_score": "0-0",
-        "reg_score": "1-0",
+        "ht_score": "1-1",
+        "reg_score": "2-1",
         "venue": "",
         "status_label": "完场"
       }
@@ -11754,7 +11737,7 @@
     "teams_all_time": 16,
     "standings_rows_current": 12,
     "matches_current_season": 163,
-    "upcoming_matches": 41
+    "upcoming_matches": 40
   },
-  "updated_at": "2026/12/05"
+  "updated_at": "2026/12/06"
 }
