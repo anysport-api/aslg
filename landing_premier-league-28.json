@@ -160,6 +160,20 @@
     "en": [
       {
         "position": 1,
+        "team_id": "ast_a9ebc8961e51417190aa0913e250e639",
+        "team": "Dynamo Moscow",
+        "played": 17,
+        "wins": 11,
+        "draws": 3,
+        "losses": 3,
+        "goals_for": 27,
+        "goals_against": 15,
+        "goal_difference": 12,
+        "points": 36,
+        "form": "WDDWW"
+      },
+      {
+        "position": 2,
         "team_id": "ast_52546226be98416e80325b857e1f7547",
         "team": "Zenit",
         "played": 17,
@@ -173,46 +187,32 @@
         "form": "DWLDW"
       },
       {
-        "position": 2,
-        "team_id": "ast_a9ebc8961e51417190aa0913e250e639",
-        "team": "Dynamo Moscow",
-        "played": 16,
-        "wins": 10,
-        "draws": 3,
-        "losses": 3,
-        "goals_for": 24,
-        "goals_against": 14,
-        "goal_difference": 10,
-        "points": 33,
-        "form": "DDWWL"
-      },
-      {
         "position": 3,
-        "team_id": "ast_b038b41d99e143c9aba3f4b40d596fea",
-        "team": "Spartak Moscow",
-        "played": 16,
-        "wins": 9,
-        "draws": 4,
-        "losses": 3,
+        "team_id": "ast_9b50f9d48b8f4375b02d04c58ff1735c",
+        "team": "Krasnodar",
+        "played": 17,
+        "wins": 8,
+        "draws": 7,
+        "losses": 2,
         "goals_for": 28,
-        "goals_against": 12,
-        "goal_difference": 16,
+        "goals_against": 20,
+        "goal_difference": 8,
         "points": 31,
-        "form": "DDWWL"
+        "form": "WDDWL"
       },
       {
         "position": 4,
-        "team_id": "ast_9b50f9d48b8f4375b02d04c58ff1735c",
-        "team": "Krasnodar",
-        "played": 16,
-        "wins": 7,
-        "draws": 7,
-        "losses": 2,
-        "goals_for": 27,
-        "goals_against": 20,
-        "goal_difference": 7,
-        "points": 28,
-        "form": "DDWLD"
+        "team_id": "ast_b038b41d99e143c9aba3f4b40d596fea",
+        "team": "Spartak Moscow",
+        "played": 17,
+        "wins": 9,
+        "draws": 4,
+        "losses": 4,
+        "goals_for": 29,
+        "goals_against": 15,
+        "goal_difference": 14,
+        "points": 31,
+        "form": "LDDWW"
       },
       {
         "position": 5,
@@ -244,31 +244,31 @@
       },
       {
         "position": 7,
-        "team_id": "ast_5045b7cd9fdf40539da75d26ca407019",
-        "team": "Rubin Kazan",
-        "played": 16,
+        "team_id": "ast_06ecd479e20244e88c2046c92a7ee61c",
+        "team": "FK Rostov",
+        "played": 17,
         "wins": 6,
         "draws": 6,
-        "losses": 4,
-        "goals_for": 20,
-        "goals_against": 19,
-        "goal_difference": 1,
+        "losses": 5,
+        "goals_for": 24,
+        "goals_against": 22,
+        "goal_difference": 2,
         "points": 24,
-        "form": "WWWWL"
+        "form": "DDWDW"
       },
       {
         "position": 8,
-        "team_id": "ast_06ecd479e20244e88c2046c92a7ee61c",
-        "team": "FK Rostov",
-        "played": 16,
+        "team_id": "ast_5045b7cd9fdf40539da75d26ca407019",
+        "team": "Rubin Kazan",
+        "played": 17,
         "wins": 6,
-        "draws": 5,
+        "draws": 6,
         "losses": 5,
-        "goals_for": 22,
+        "goals_for": 20,
         "goals_against": 20,
-        "goal_difference": 2,
-        "points": 23,
-        "form": "DWDWW"
+        "goal_difference": 0,
+        "points": 24,
+        "form": "LWWWW"
       },
       {
         "position": 9,
@@ -372,20 +372,35 @@
         "position": 16,
         "team_id": "ast_d86f7e94dc0e4d05b30ee9cc55b081f3",
         "team": "Fakel Voronezh",
-        "played": 16,
+        "played": 17,
         "wins": 2,
-        "draws": 4,
+        "draws": 5,
         "losses": 10,
-        "goals_for": 11,
-        "goals_against": 23,
+        "goals_for": 13,
+        "goals_against": 25,
         "goal_difference": -12,
-        "points": 10,
-        "form": "DWLLL"
+        "points": 11,
+        "form": "DDWLL"
       }
     ],
     "zh": [
       {
         "position": 1,
+        "team_id": "ast_a9ebc8961e51417190aa0913e250e639",
+        "team": "莫斯科迪纳摩",
+        "played": 17,
+        "wins": 11,
+        "draws": 3,
+        "losses": 3,
+        "goals_for": 27,
+        "goals_against": 15,
+        "goal_difference": 12,
+        "points": 36,
+        "form": "WDDWW",
+        "form_label": "胜平平胜胜"
+      },
+      {
+        "position": 2,
         "team_id": "ast_52546226be98416e80325b857e1f7547",
         "team": "泽尼特",
         "played": 17,
@@ -400,49 +415,34 @@
         "form_label": "平胜负平胜"
       },
       {
-        "position": 2,
-        "team_id": "ast_a9ebc8961e51417190aa0913e250e639",
-        "team": "莫斯科迪纳摩",
-        "played": 16,
-        "wins": 10,
-        "draws": 3,
-        "losses": 3,
-        "goals_for": 24,
-        "goals_against": 14,
-        "goal_difference": 10,
-        "points": 33,
-        "form": "DDWWL",
-        "form_label": "平平胜胜负"
-      },
-      {
         "position": 3,
-        "team_id": "ast_b038b41d99e143c9aba3f4b40d596fea",
-        "team": "斯巴达克莫斯科",
-        "played": 16,
-        "wins": 9,
-        "draws": 4,
-        "losses": 3,
+        "team_id": "ast_9b50f9d48b8f4375b02d04c58ff1735c",
+        "team": "克拉斯诺达尔",
+        "played": 17,
+        "wins": 8,
+        "draws": 7,
+        "losses": 2,
         "goals_for": 28,
-        "goals_against": 12,
-        "goal_difference": 16,
+        "goals_against": 20,
+        "goal_difference": 8,
         "points": 31,
-        "form": "DDWWL",
-        "form_label": "平平胜胜负"
+        "form": "WDDWL",
+        "form_label": "胜平平胜负"
       },
       {
         "position": 4,
-        "team_id": "ast_9b50f9d48b8f4375b02d04c58ff1735c",
-        "team": "克拉斯诺达尔",
-        "played": 16,
-        "wins": 7,
-        "draws": 7,
-        "losses": 2,
-        "goals_for": 27,
-        "goals_against": 20,
-        "goal_difference": 7,
-        "points": 28,
-        "form": "DDWLD",
-        "form_label": "平平胜负平"
+        "team_id": "ast_b038b41d99e143c9aba3f4b40d596fea",
+        "team": "斯巴达克莫斯科",
+        "played": 17,
+        "wins": 9,
+        "draws": 4,
+        "losses": 4,
+        "goals_for": 29,
+        "goals_against": 15,
+        "goal_difference": 14,
+        "points": 31,
+        "form": "LDDWW",
+        "form_label": "负平平胜胜"
       },
       {
         "position": 5,
@@ -476,33 +476,33 @@
       },
       {
         "position": 7,
-        "team_id": "ast_5045b7cd9fdf40539da75d26ca407019",
-        "team": "喀山鲁宾",
-        "played": 16,
+        "team_id": "ast_06ecd479e20244e88c2046c92a7ee61c",
+        "team": "罗斯托夫足球俱乐部",
+        "played": 17,
         "wins": 6,
         "draws": 6,
-        "losses": 4,
-        "goals_for": 20,
-        "goals_against": 19,
-        "goal_difference": 1,
+        "losses": 5,
+        "goals_for": 24,
+        "goals_against": 22,
+        "goal_difference": 2,
         "points": 24,
-        "form": "WWWWL",
-        "form_label": "胜胜胜胜负"
+        "form": "DDWDW",
+        "form_label": "平平胜平胜"
       },
       {
         "position": 8,
-        "team_id": "ast_06ecd479e20244e88c2046c92a7ee61c",
-        "team": "罗斯托夫足球俱乐部",
-        "played": 16,
+        "team_id": "ast_5045b7cd9fdf40539da75d26ca407019",
+        "team": "喀山鲁宾",
+        "played": 17,
         "wins": 6,
-        "draws": 5,
+        "draws": 6,
         "losses": 5,
-        "goals_for": 22,
+        "goals_for": 20,
         "goals_against": 20,
-        "goal_difference": 2,
-        "points": 23,
-        "form": "DWDWW",
-        "form_label": "平胜平胜胜"
+        "goal_difference": 0,
+        "points": 24,
+        "form": "LWWWW",
+        "form_label": "负胜胜胜胜"
       },
       {
         "position": 9,
@@ -613,16 +613,16 @@
         "position": 16,
         "team_id": "ast_d86f7e94dc0e4d05b30ee9cc55b081f3",
         "team": "沃罗涅日法凯尔足球俱乐部",
-        "played": 16,
+        "played": 17,
         "wins": 2,
-        "draws": 4,
+        "draws": 5,
         "losses": 10,
-        "goals_for": 11,
-        "goals_against": 23,
+        "goals_for": 13,
+        "goals_against": 25,
         "goal_difference": -12,
-        "points": 10,
-        "form": "DWLLL",
-        "form_label": "平胜负负负"
+        "points": 11,
+        "form": "DDWLL",
+        "form_label": "平平胜负负"
       }
     ]
   },
@@ -5117,7 +5117,7 @@
         "match_id": "as_c302dc32674e4483957cbe1421800bc6",
         "date": "2026-12-06",
         "time": "11:30",
-        "status": "11:30",
+        "status": "FT",
         "league": "俄罗斯超级联赛",
         "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
         "season": "2026/2027",
@@ -5129,13 +5129,16 @@
           "name": "罗斯托夫足球俱乐部",
           "team_id": "ast_06ecd479e20244e88c2046c92a7ee61c"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "2-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_6c310d2f340342d88b805613b17c9d3d",
         "date": "2026-12-06",
         "time": "16:30",
-        "status": "16:30",
+        "status": "FT",
         "league": "俄罗斯超级联赛",
         "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
         "season": "2026/2027",
@@ -5147,13 +5150,16 @@
           "name": "喀山鲁宾",
           "team_id": "ast_5045b7cd9fdf40539da75d26ca407019"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_574f90c28af446d9acbf474061ca4b21",
         "date": "2026-12-06",
         "time": "14:00",
-        "status": "14:00",
+        "status": "FT",
         "league": "俄罗斯超级联赛",
         "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
         "season": "2026/2027",
@@ -5165,7 +5171,10 @@
           "name": "莫斯科迪纳摩",
           "team_id": "ast_a9ebc8961e51417190aa0913e250e639"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_1bd952b463cd4deaaca8fdbbc2099f1f",
@@ -5269,7 +5278,7 @@
         },
         "ht_score": "1-1",
         "reg_score": "1-2",
-        "venue": "",
+        "venue": "安日竞技场",
         "status_label": "完场"
       },
       {
@@ -7961,62 +7970,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_574f90c28af446d9acbf474061ca4b21",
-        "date": "2026-12-06",
-        "time": "14:00",
-        "status": "14:00",
-        "league": "俄罗斯超级联赛",
-        "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
-        "season": "2026/2027",
-        "home": {
-          "name": "斯巴达克莫斯科",
-          "team_id": "ast_b038b41d99e143c9aba3f4b40d596fea"
-        },
-        "away": {
-          "name": "莫斯科迪纳摩",
-          "team_id": "ast_a9ebc8961e51417190aa0913e250e639"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_6c310d2f340342d88b805613b17c9d3d",
-        "date": "2026-12-06",
-        "time": "16:30",
-        "status": "16:30",
-        "league": "俄罗斯超级联赛",
-        "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
-        "season": "2026/2027",
-        "home": {
-          "name": "克拉斯诺达尔",
-          "team_id": "ast_9b50f9d48b8f4375b02d04c58ff1735c"
-        },
-        "away": {
-          "name": "喀山鲁宾",
-          "team_id": "ast_5045b7cd9fdf40539da75d26ca407019"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_c302dc32674e4483957cbe1421800bc6",
-        "date": "2026-12-06",
-        "time": "11:30",
-        "status": "11:30",
-        "league": "俄罗斯超级联赛",
-        "league_id": "asl_d4695c1d6d814895a7b9625b0f00eea0",
-        "season": "2026/2027",
-        "home": {
-          "name": "沃罗涅日法凯尔足球俱乐部",
-          "team_id": "ast_d86f7e94dc0e4d05b30ee9cc55b081f3"
-        },
-        "away": {
-          "name": "罗斯托夫足球俱乐部",
-          "team_id": "ast_06ecd479e20244e88c2046c92a7ee61c"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -13297,13 +13251,13 @@
     }
   },
   "stats": {
-    "matches_completed": 133,
-    "total_goals": 359,
-    "avg_goals_per_match": 2.7,
-    "home_wins": 50,
-    "draws": 41,
-    "away_wins": 42,
-    "home_win_pct": 37.6,
+    "matches_completed": 136,
+    "total_goals": 368,
+    "avg_goals_per_match": 2.71,
+    "home_wins": 51,
+    "draws": 42,
+    "away_wins": 43,
+    "home_win_pct": 37.5,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -13329,8 +13283,8 @@
       }
     },
     "leader": {
-      "team": "Zenit",
-      "points": 35,
+      "team": "Dynamo Moscow",
+      "points": 36,
       "played": 17
     }
   },
@@ -13426,6 +13380,20 @@
         "data": [
           {
             "position": 1,
+            "team_id": "ast_a9ebc8961e51417190aa0913e250e639",
+            "team": "Dynamo Moscow",
+            "played": 17,
+            "wins": 11,
+            "draws": 3,
+            "losses": 3,
+            "goals_for": 27,
+            "goals_against": 15,
+            "goal_difference": 12,
+            "points": 36,
+            "form": "WDDWW"
+          },
+          {
+            "position": 2,
             "team_id": "ast_52546226be98416e80325b857e1f7547",
             "team": "Zenit",
             "played": 17,
@@ -13439,32 +13407,18 @@
             "form": "DWLDW"
           },
           {
-            "position": 2,
-            "team_id": "ast_a9ebc8961e51417190aa0913e250e639",
-            "team": "Dynamo Moscow",
-            "played": 16,
-            "wins": 10,
-            "draws": 3,
-            "losses": 3,
-            "goals_for": 24,
-            "goals_against": 14,
-            "goal_difference": 10,
-            "points": 33,
-            "form": "DDWWL"
-          },
-          {
             "position": 3,
-            "team_id": "ast_b038b41d99e143c9aba3f4b40d596fea",
-            "team": "Spartak Moscow",
-            "played": 16,
-            "wins": 9,
-            "draws": 4,
-            "losses": 3,
+            "team_id": "ast_9b50f9d48b8f4375b02d04c58ff1735c",
+            "team": "Krasnodar",
+            "played": 17,
+            "wins": 8,
+            "draws": 7,
+            "losses": 2,
             "goals_for": 28,
-            "goals_against": 12,
-            "goal_difference": 16,
+            "goals_against": 20,
+            "goal_difference": 8,
             "points": 31,
-            "form": "DDWWL"
+            "form": "WDDWL"
           }
         ],
         "meta": {
@@ -14101,7 +14055,7 @@
     "teams_all_time": 41,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 3
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

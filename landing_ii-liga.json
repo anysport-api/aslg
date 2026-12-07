@@ -184,20 +184,34 @@
       },
       {
         "position": 4,
-        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
-        "team": "Sandecja Nowy S.",
-        "played": 18,
-        "wins": 8,
-        "draws": 5,
-        "losses": 5,
-        "goals_for": 25,
-        "goals_against": 20,
-        "goal_difference": 5,
-        "points": 29,
+        "team_id": "ast_94fc953b100b4c559fb2f0691a5db666",
+        "team": "Chojniczanka",
+        "played": 19,
+        "wins": 9,
+        "draws": 4,
+        "losses": 6,
+        "goals_for": 31,
+        "goals_against": 27,
+        "goal_difference": 4,
+        "points": 31,
         "form": "WWDLW"
       },
       {
         "position": 5,
+        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
+        "team": "Sandecja Nowy S.",
+        "played": 19,
+        "wins": 8,
+        "draws": 5,
+        "losses": 6,
+        "goals_for": 25,
+        "goals_against": 22,
+        "goal_difference": 3,
+        "points": 29,
+        "form": "LWWDL"
+      },
+      {
+        "position": 6,
         "team_id": "ast_20eb646f708c4ac9b453bce57f17c3be",
         "team": "Ol. Grudziadz",
         "played": 18,
@@ -211,7 +225,7 @@
         "form": "WWDLL"
       },
       {
-        "position": 6,
+        "position": 7,
         "team_id": "ast_a438016db7844fadb2d5ca0a925432d8",
         "team": "Zawisza",
         "played": 17,
@@ -223,20 +237,6 @@
         "goal_difference": 7,
         "points": 28,
         "form": "LWWWW"
-      },
-      {
-        "position": 7,
-        "team_id": "ast_94fc953b100b4c559fb2f0691a5db666",
-        "team": "Chojniczanka",
-        "played": 18,
-        "wins": 8,
-        "draws": 4,
-        "losses": 6,
-        "goals_for": 29,
-        "goals_against": 27,
-        "goal_difference": 2,
-        "points": 28,
-        "form": "WDLWW"
       },
       {
         "position": 8,
@@ -441,21 +441,36 @@
       },
       {
         "position": 4,
-        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
-        "team": "桑德恰诺维新",
-        "played": 18,
-        "wins": 8,
-        "draws": 5,
-        "losses": 5,
-        "goals_for": 25,
-        "goals_against": 20,
-        "goal_difference": 5,
-        "points": 29,
+        "team_id": "ast_94fc953b100b4c559fb2f0691a5db666",
+        "team": "霍伊尼茨卡",
+        "played": 19,
+        "wins": 9,
+        "draws": 4,
+        "losses": 6,
+        "goals_for": 31,
+        "goals_against": 27,
+        "goal_difference": 4,
+        "points": 31,
         "form": "WWDLW",
         "form_label": "胜胜平负胜"
       },
       {
         "position": 5,
+        "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd",
+        "team": "桑德恰诺维新",
+        "played": 19,
+        "wins": 8,
+        "draws": 5,
+        "losses": 6,
+        "goals_for": 25,
+        "goals_against": 22,
+        "goal_difference": 3,
+        "points": 29,
+        "form": "LWWDL",
+        "form_label": "负胜胜平负"
+      },
+      {
+        "position": 6,
         "team_id": "ast_20eb646f708c4ac9b453bce57f17c3be",
         "team": "格鲁季亚兹奥林匹克",
         "played": 18,
@@ -470,7 +485,7 @@
         "form_label": "胜胜平负负"
       },
       {
-        "position": 6,
+        "position": 7,
         "team_id": "ast_a438016db7844fadb2d5ca0a925432d8",
         "team": "扎维沙",
         "played": 17,
@@ -483,21 +498,6 @@
         "points": 28,
         "form": "LWWWW",
         "form_label": "负胜胜胜胜"
-      },
-      {
-        "position": 7,
-        "team_id": "ast_94fc953b100b4c559fb2f0691a5db666",
-        "team": "霍伊尼茨卡",
-        "played": 18,
-        "wins": 8,
-        "draws": 4,
-        "losses": 6,
-        "goals_for": 29,
-        "goals_against": 27,
-        "goal_difference": 2,
-        "points": 28,
-        "form": "WDLWW",
-        "form_label": "胜平负胜胜"
       },
       {
         "position": 8,
@@ -3484,7 +3484,7 @@
         "match_id": "as_18bfed31fcdd443aa5495bb46a794303",
         "date": "2026-12-06",
         "time": "16:00",
-        "status": "16:00",
+        "status": "FT",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -3496,7 +3496,10 @@
           "name": "桑德恰诺维新",
           "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_698fcc8732194e9abadae0110128995c",
@@ -6974,62 +6977,6 @@
           "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_698fcc8732194e9abadae0110128995c",
-        "date": "2026-12-06",
-        "time": "18:30",
-        "status": "Postp.",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
-        "season": "2026/2027",
-        "home": {
-          "name": "蒂希",
-          "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2"
-        },
-        "away": {
-          "name": "沃拉",
-          "team_id": "ast_10fe21b099774a4e8fdbc47acfb7e9e1"
-        },
-        "venue": "",
-        "status_label": "延期"
-      },
-      {
-        "match_id": "as_18bfed31fcdd443aa5495bb46a794303",
-        "date": "2026-12-06",
-        "time": "16:00",
-        "status": "16:00",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
-        "season": "2026/2027",
-        "home": {
-          "name": "霍伊尼茨卡",
-          "team_id": "ast_94fc953b100b4c559fb2f0691a5db666"
-        },
-        "away": {
-          "name": "桑德恰诺维新",
-          "team_id": "ast_939c2a41b3f74b35b8bd8c1f72d942dd"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_e5fe5b54e6fd4e67afff8ffd8d0bfbe8",
-        "date": "2026-12-06",
-        "time": "11:00",
-        "status": "Postp.",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
-        "season": "2026/2027",
-        "home": {
-          "name": "阿维亚施维德尼克",
-          "team_id": "ast_33a301e935d84137a3e0265a1adcde92"
-        },
-        "away": {
-          "name": "莱赫兹纳",
-          "team_id": "ast_4d116fa5e8f84a4d9fa1ac90781a9e9f"
-        },
-        "venue": "",
-        "status_label": "延期"
       }
     ]
   },
@@ -10062,13 +10009,13 @@
     }
   },
   "stats": {
-    "matches_completed": 161,
-    "total_goals": 481,
-    "avg_goals_per_match": 2.99,
-    "home_wins": 68,
+    "matches_completed": 162,
+    "total_goals": 483,
+    "avg_goals_per_match": 2.98,
+    "home_wins": 69,
     "draws": 40,
     "away_wins": 53,
-    "home_win_pct": 42.2,
+    "home_win_pct": 42.6,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -10863,7 +10810,7 @@
     "teams_all_time": 72,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 4
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

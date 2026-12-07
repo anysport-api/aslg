@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_8066e8ad4a51404b8c72e33bddd842ae",
@@ -647,7 +647,7 @@
         "match_id": "as_bb416975b7254143acc68402b2115154",
         "date": "2026-12-06",
         "time": "16:00",
-        "status": "16:00",
+        "status": "FT",
         "league": "挪威甲级联赛",
         "league_id": "asl_8066e8ad4a51404b8c72e33bddd842ae",
         "season": "2026",
@@ -659,7 +659,10 @@
           "name": "斯塔巴克",
           "team_id": "ast_ccb9ff736a5b41f799e93d0da61bfbb0"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_4c33ad7c6c184e15bdd1592d0a309d01",
@@ -5828,26 +5831,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_bb416975b7254143acc68402b2115154",
-        "date": "2026-12-06",
-        "time": "16:00",
-        "status": "16:00",
-        "league": "挪威甲级联赛",
-        "league_id": "asl_8066e8ad4a51404b8c72e33bddd842ae",
-        "season": "2026",
-        "home": {
-          "name": "孔斯文格尔",
-          "team_id": "ast_f6f24b311a814eb99fb21fb2d2675b9f"
-        },
-        "away": {
-          "name": "斯塔巴克",
-          "team_id": "ast_ccb9ff736a5b41f799e93d0da61bfbb0"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -7740,13 +7724,13 @@
     }
   },
   "stats": {
-    "matches_completed": 246,
-    "total_goals": 929,
-    "avg_goals_per_match": 3.78,
-    "home_wins": 125,
+    "matches_completed": 247,
+    "total_goals": 932,
+    "avg_goals_per_match": 3.77,
+    "home_wins": 126,
     "draws": 42,
     "away_wins": 79,
-    "home_win_pct": 50.8,
+    "home_win_pct": 51.0,
     "biggest_win": {
       "margin": 8,
       "match": {
@@ -8544,7 +8528,7 @@
     "teams_all_time": 36,
     "standings_rows_current": 16,
     "matches_current_season": 247,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

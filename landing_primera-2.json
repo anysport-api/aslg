@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_1b1e8572c4cd4cf6a84e860dd0012059",
@@ -665,7 +665,7 @@
         "match_id": "as_e2ebbf22ef2b4af3b6227880383c4a1e",
         "date": "2026-12-06",
         "time": "22:00",
-        "status": "22:00",
+        "status": "FT",
         "league": "乌拉圭甲级联赛",
         "league_id": "asl_1b1e8572c4cd4cf6a84e860dd0012059",
         "season": "2026",
@@ -677,7 +677,10 @@
           "name": "利物浦M队",
           "team_id": "ast_abc5ea409b554a69ab8ddd5b9c3b395b"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_85decf5ff2b240979c53f36d7f484920",
@@ -6961,26 +6964,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_e2ebbf22ef2b4af3b6227880383c4a1e",
-        "date": "2026-12-06",
-        "time": "22:00",
-        "status": "22:00",
-        "league": "乌拉圭甲级联赛",
-        "league_id": "asl_1b1e8572c4cd4cf6a84e860dd0012059",
-        "season": "2026",
-        "home": {
-          "name": "佩纳罗尔",
-          "team_id": "ast_9020ced125d94f0eb8d61d459ae32f7b"
-        },
-        "away": {
-          "name": "利物浦M队",
-          "team_id": "ast_abc5ea409b554a69ab8ddd5b9c3b395b"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -12325,13 +12309,13 @@
     }
   },
   "stats": {
-    "matches_completed": 299,
-    "total_goals": 708,
-    "avg_goals_per_match": 2.37,
-    "home_wins": 124,
+    "matches_completed": 300,
+    "total_goals": 709,
+    "avg_goals_per_match": 2.36,
+    "home_wins": 125,
     "draws": 79,
     "away_wins": 96,
-    "home_win_pct": 41.5,
+    "home_win_pct": 41.7,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -13070,7 +13054,7 @@
     "teams_all_time": 34,
     "standings_rows_current": 16,
     "matches_current_season": 300,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

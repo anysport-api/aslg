@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_e5e650d02d534c0fb607bc168472ea99",
@@ -664,7 +664,7 @@
         "match_id": "as_c43ea258d5a44117bd353e50d92db724",
         "date": "2026-12-06",
         "time": "22:00",
-        "status": "22:00",
+        "status": "Pen.",
         "league": "委内瑞拉乙级联赛",
         "league_id": "asl_e5e650d02d534c0fb607bc168472ea99",
         "season": "2026",
@@ -676,7 +676,12 @@
           "name": "拉拉",
           "team_id": "ast_09c51ff0526844f783fa96304f32628d"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "et_score": "0-0",
+        "penalty_score": "6-5",
+        "venue": "",
+        "status_label": "点球决胜"
       },
       {
         "match_id": "as_ce6abdc7084f48939441d55a24226924",
@@ -6353,26 +6358,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_c43ea258d5a44117bd353e50d92db724",
-        "date": "2026-12-06",
-        "time": "22:00",
-        "status": "22:00",
-        "league": "委内瑞拉乙级联赛",
-        "league_id": "asl_e5e650d02d534c0fb607bc168472ea99",
-        "season": "2026",
-        "home": {
-          "name": "巴尔基西梅托",
-          "team_id": "ast_1581060c5f2247988c92fb690d9a2443"
-        },
-        "away": {
-          "name": "拉拉",
-          "team_id": "ast_09c51ff0526844f783fa96304f32628d"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -9824,13 +9810,13 @@
     }
   },
   "stats": {
-    "matches_completed": 270,
-    "total_goals": 727,
+    "matches_completed": 271,
+    "total_goals": 728,
     "avg_goals_per_match": 2.69,
-    "home_wins": 123,
+    "home_wins": 124,
     "draws": 66,
     "away_wins": 81,
-    "home_win_pct": 45.6,
+    "home_win_pct": 45.8,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -10428,7 +10414,7 @@
     "teams_all_time": 59,
     "standings_rows_current": 17,
     "matches_current_season": 271,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

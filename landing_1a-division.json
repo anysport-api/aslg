@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026-2027",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
@@ -467,7 +467,7 @@
         "match_id": "as_f3fe02b73bad45f684cd26cb5c8bca48",
         "date": "2026-12-07",
         "time": "00:00",
-        "status": "00:00",
+        "status": "FT",
         "league": "尼加拉瓜甲级联赛",
         "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
         "season": "2026/2027",
@@ -479,7 +479,10 @@
           "name": "皇家埃斯特利",
           "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_a8ab697d7f004f8883b776b3f0dfb6eb",
@@ -2482,7 +2485,7 @@
         "match_id": "as_f3fe02b73bad45f684cd26cb5c8bca48",
         "date": "2026-12-07",
         "time": "00:00",
-        "status": "00:00",
+        "status": "FT",
         "league": "尼加拉瓜甲级联赛",
         "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
         "season": "2026/2027",
@@ -2494,26 +2497,8 @@
           "name": "皇家埃斯特利",
           "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_a8ab697d7f004f8883b776b3f0dfb6eb",
-        "date": "2026-12-06",
-        "time": "00:00",
-        "status": "FT",
-        "league": "尼加拉瓜甲级联赛",
-        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
-        "season": "2026/2027",
-        "home": {
-          "name": "马那瓜FC",
-          "team_id": "ast_39a118c6f38341a2b820af1bfb4d1d60"
-        },
-        "away": {
-          "name": "马那瓜UNAN",
-          "team_id": "ast_cc7080b99c2342688321977f209ae7a3"
-        },
-        "ht_score": "2-0",
-        "reg_score": "2-0",
+        "ht_score": "0-0",
+        "reg_score": "1-0",
         "venue": "",
         "status_label": "完场"
       }
@@ -4047,13 +4032,13 @@
     }
   },
   "stats": {
-    "matches_completed": 95,
-    "total_goals": 283,
-    "avg_goals_per_match": 2.98,
-    "home_wins": 38,
+    "matches_completed": 96,
+    "total_goals": 284,
+    "avg_goals_per_match": 2.96,
+    "home_wins": 39,
     "draws": 16,
     "away_wins": 41,
-    "home_win_pct": 40.0,
+    "home_win_pct": 40.6,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -4851,7 +4836,7 @@
     "teams_all_time": 17,
     "standings_rows_current": 10,
     "matches_current_season": 96,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

@@ -334,20 +334,34 @@
       },
       {
         "position": 13,
-        "team_id": "ast_02c2906fb3d44ea28647a866d9323ead",
-        "team": "Kolos Kovalivka 2",
+        "team_id": "ast_9b8d511d8c9449eca4f71ee6e5ddf87f",
+        "team": "FC Chernihiv",
         "played": 17,
         "wins": 4,
-        "draws": 3,
-        "losses": 10,
-        "goals_for": 14,
+        "draws": 4,
+        "losses": 9,
+        "goals_for": 19,
         "goals_against": 31,
-        "goal_difference": -17,
-        "points": 15,
-        "form": "LDDLL"
+        "goal_difference": -12,
+        "points": 16,
+        "form": "WWLLL"
       },
       {
         "position": 14,
+        "team_id": "ast_02c2906fb3d44ea28647a866d9323ead",
+        "team": "Kolos Kovalivka 2",
+        "played": 18,
+        "wins": 4,
+        "draws": 3,
+        "losses": 11,
+        "goals_for": 15,
+        "goals_against": 33,
+        "goal_difference": -18,
+        "points": 15,
+        "form": "LLDDL"
+      },
+      {
+        "position": 15,
         "team_id": "ast_b73716c503144997aaa07d0c4abc0cb4",
         "team": "Probiy Horodenka",
         "played": 18,
@@ -361,7 +375,7 @@
         "form": "WLDDD"
       },
       {
-        "position": 15,
+        "position": 16,
         "team_id": "ast_557919d442cc44aeada729042883a610",
         "team": "Zhytomyr 2",
         "played": 18,
@@ -373,20 +387,6 @@
         "goal_difference": -9,
         "points": 14,
         "form": "DWDLD"
-      },
-      {
-        "position": 16,
-        "team_id": "ast_9b8d511d8c9449eca4f71ee6e5ddf87f",
-        "team": "FC Chernihiv",
-        "played": 16,
-        "wins": 3,
-        "draws": 4,
-        "losses": 9,
-        "goals_for": 17,
-        "goals_against": 30,
-        "goal_difference": -13,
-        "points": 13,
-        "form": "WLLLL"
       }
     ],
     "zh": [
@@ -572,21 +572,36 @@
       },
       {
         "position": 13,
-        "team_id": "ast_02c2906fb3d44ea28647a866d9323ead",
-        "team": "科洛斯科瓦利夫卡2",
+        "team_id": "ast_9b8d511d8c9449eca4f71ee6e5ddf87f",
+        "team": "切尔尼戈夫",
         "played": 17,
         "wins": 4,
-        "draws": 3,
-        "losses": 10,
-        "goals_for": 14,
+        "draws": 4,
+        "losses": 9,
+        "goals_for": 19,
         "goals_against": 31,
-        "goal_difference": -17,
-        "points": 15,
-        "form": "LDDLL",
-        "form_label": "负平平负负"
+        "goal_difference": -12,
+        "points": 16,
+        "form": "WWLLL",
+        "form_label": "胜胜负负负"
       },
       {
         "position": 14,
+        "team_id": "ast_02c2906fb3d44ea28647a866d9323ead",
+        "team": "科洛斯科瓦利夫卡2",
+        "played": 18,
+        "wins": 4,
+        "draws": 3,
+        "losses": 11,
+        "goals_for": 15,
+        "goals_against": 33,
+        "goal_difference": -18,
+        "points": 15,
+        "form": "LLDDL",
+        "form_label": "负负平平负"
+      },
+      {
+        "position": 15,
         "team_id": "ast_b73716c503144997aaa07d0c4abc0cb4",
         "team": "霍罗登卡",
         "played": 18,
@@ -601,7 +616,7 @@
         "form_label": "胜负平平平"
       },
       {
-        "position": 15,
+        "position": 16,
         "team_id": "ast_557919d442cc44aeada729042883a610",
         "team": "日托米尔二队",
         "played": 18,
@@ -614,21 +629,6 @@
         "points": 14,
         "form": "DWDLD",
         "form_label": "平胜平负平"
-      },
-      {
-        "position": 16,
-        "team_id": "ast_9b8d511d8c9449eca4f71ee6e5ddf87f",
-        "team": "切尔尼戈夫",
-        "played": 16,
-        "wins": 3,
-        "draws": 4,
-        "losses": 9,
-        "goals_for": 17,
-        "goals_against": 30,
-        "goal_difference": -13,
-        "points": 13,
-        "form": "WLLLL",
-        "form_label": "胜负负负负"
       }
     ]
   },
@@ -2591,7 +2591,7 @@
         "match_id": "as_ff7f767553ca402ea87aa43fb4f86394",
         "date": "2026-12-06",
         "time": "10:00",
-        "status": "45",
+        "status": "FT",
         "league": "乌克兰甲级联赛",
         "league_id": "asl_5ac438ae525a485ab245db30856fb833",
         "season": "2026/2027",
@@ -2604,8 +2604,9 @@
           "team_id": "ast_02c2906fb3d44ea28647a866d9323ead"
         },
         "ht_score": "1-0",
-        "reg_score": "1-0",
-        "venue": ""
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_2334151f24ed4ad1b37e683c61b431af",
@@ -2625,7 +2626,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "1-1",
-        "venue": "",
+        "venue": "OSC Metalist",
         "status_label": "完场"
       },
       {
@@ -5608,26 +5609,6 @@
           "team_id": "ast_027a6d3e34e94621be7cf6e56f525e0c"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_ff7f767553ca402ea87aa43fb4f86394",
-        "date": "2026-12-06",
-        "time": "10:00",
-        "status": "45",
-        "league": "乌克兰甲级联赛",
-        "league_id": "asl_5ac438ae525a485ab245db30856fb833",
-        "season": "2026/2027",
-        "home": {
-          "name": "切尔尼戈夫",
-          "team_id": "ast_9b8d511d8c9449eca4f71ee6e5ddf87f"
-        },
-        "away": {
-          "name": "科洛斯科瓦利夫卡2",
-          "team_id": "ast_02c2906fb3d44ea28647a866d9323ead"
-        },
-        "ht_score": "1-0",
-        "reg_score": "1-0",
-        "venue": ""
       }
     ]
   },
@@ -8172,8 +8153,8 @@
   },
   "stats": {
     "matches_completed": 143,
-    "total_goals": 364,
-    "avg_goals_per_match": 2.55,
+    "total_goals": 366,
+    "avg_goals_per_match": 2.56,
     "home_wins": 65,
     "draws": 44,
     "away_wins": 34,
@@ -8996,7 +8977,7 @@
     "teams_all_time": 54,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

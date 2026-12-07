@@ -983,7 +983,7 @@
         "match_id": "as_c916c061468b4c82bdeddd3328ef7751",
         "date": "2026-12-06",
         "time": "20:00",
-        "status": "20:00",
+        "status": "FT",
         "league": "阿根廷C级联赛",
         "league_id": "asl_5f0534f617bd4ffcafebdef889fa93be",
         "season": "2026",
@@ -995,7 +995,10 @@
           "name": "贝拉萨特吉",
           "team_id": "ast_f96968111647418c9e6b58ea55a01824"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_f8e765590fa346da89b95ed0e82c4323",
@@ -11005,24 +11008,6 @@
           "team_id": "ast_df7c87e880f043a0900f6f8c0afaee50"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_c916c061468b4c82bdeddd3328ef7751",
-        "date": "2026-12-06",
-        "time": "20:00",
-        "status": "20:00",
-        "league": "阿根廷C级联赛",
-        "league_id": "asl_5f0534f617bd4ffcafebdef889fa93be",
-        "season": "2026",
-        "home": {
-          "name": "南星",
-          "team_id": "ast_df7c87e880f043a0900f6f8c0afaee50"
-        },
-        "away": {
-          "name": "贝拉萨特吉",
-          "team_id": "ast_f96968111647418c9e6b58ea55a01824"
-        },
-        "venue": ""
       }
     ]
   },
@@ -13879,13 +13864,13 @@
     }
   },
   "stats": {
-    "matches_completed": 475,
-    "total_goals": 913,
+    "matches_completed": 476,
+    "total_goals": 914,
     "avg_goals_per_match": 1.92,
     "home_wins": 176,
     "draws": 164,
-    "away_wins": 135,
-    "home_win_pct": 37.1,
+    "away_wins": 136,
+    "home_win_pct": 37.0,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -14646,7 +14631,7 @@
     "teams_all_time": 46,
     "standings_rows_current": 28,
     "matches_current_season": 477,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

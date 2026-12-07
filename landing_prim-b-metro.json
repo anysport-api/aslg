@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_1dca488a7fb54b3d9f328b6843d6acdb",
@@ -797,7 +797,7 @@
         "match_id": "as_dd227b5037f64e1d8098ca14f6842b90",
         "date": "2026-12-06",
         "time": "20:00",
-        "status": "20:00",
+        "status": "Pen.",
         "league": "阿根廷B级联赛",
         "league_id": "asl_1dca488a7fb54b3d9f328b6843d6acdb",
         "season": "2026",
@@ -809,7 +809,12 @@
           "name": "阿尔梅尼奥体育",
           "team_id": "ast_09be9f0197a645d7b589767c46229648"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-0",
+        "et_score": "0-0",
+        "penalty_score": "4-3",
+        "venue": "",
+        "status_label": "点球决胜"
       },
       {
         "match_id": "as_7a6c54c5064a4fc4b07749faac45be4e",
@@ -10747,26 +10752,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_dd227b5037f64e1d8098ca14f6842b90",
-        "date": "2026-12-06",
-        "time": "20:00",
-        "status": "20:00",
-        "league": "阿根廷B级联赛",
-        "league_id": "asl_1dca488a7fb54b3d9f328b6843d6acdb",
-        "season": "2026",
-        "home": {
-          "name": "阿森纳",
-          "team_id": "ast_7d6782adfbd44dbab1eb965acfcc2e14"
-        },
-        "away": {
-          "name": "阿尔梅尼奥体育",
-          "team_id": "ast_09be9f0197a645d7b589767c46229648"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -13287,13 +13273,13 @@
     }
   },
   "stats": {
-    "matches_completed": 473,
+    "matches_completed": 474,
     "total_goals": 943,
     "avg_goals_per_match": 1.99,
     "home_wins": 182,
-    "draws": 156,
+    "draws": 157,
     "away_wins": 135,
-    "home_win_pct": 38.5,
+    "home_win_pct": 38.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -14091,7 +14077,7 @@
     "teams_all_time": 40,
     "standings_rows_current": 22,
     "matches_current_season": 474,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

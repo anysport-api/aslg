@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_cdead360d3674c78a3ae77db31577405",
@@ -563,7 +563,7 @@
         "match_id": "as_bce81d746ba84c1fbb69569e1f097f36",
         "date": "2026-12-06",
         "time": "23:30",
-        "status": "23:30",
+        "status": "FT",
         "league": "智利B级联赛",
         "league_id": "asl_cdead360d3674c78a3ae77db31577405",
         "season": "2026",
@@ -575,13 +575,16 @@
           "name": "圣马尔科斯德阿里卡",
           "team_id": "ast_7b26c0410dac45bbaeca5c47b984b939"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_c072cce2d37e4eb9ace4a8f9de74232b",
         "date": "2026-12-06",
         "time": "23:30",
-        "status": "23:30",
+        "status": "FT",
         "league": "智利B级联赛",
         "league_id": "asl_cdead360d3674c78a3ae77db31577405",
         "season": "2026",
@@ -593,7 +596,10 @@
           "name": "雷科莱塔",
           "team_id": "ast_bf575c76fb3047aa9a8516c23b791cbe"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_edf6a12d68844738a74e95ba89aaf942",
@@ -5827,44 +5833,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_c072cce2d37e4eb9ace4a8f9de74232b",
-        "date": "2026-12-06",
-        "time": "23:30",
-        "status": "23:30",
-        "league": "智利B级联赛",
-        "league_id": "asl_cdead360d3674c78a3ae77db31577405",
-        "season": "2026",
-        "home": {
-          "name": "圣路易斯",
-          "team_id": "ast_def3eed8eb6b4522934c849bef7b482b"
-        },
-        "away": {
-          "name": "雷科莱塔",
-          "team_id": "ast_bf575c76fb3047aa9a8516c23b791cbe"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_bce81d746ba84c1fbb69569e1f097f36",
-        "date": "2026-12-06",
-        "time": "23:30",
-        "status": "23:30",
-        "league": "智利B级联赛",
-        "league_id": "asl_cdead360d3674c78a3ae77db31577405",
-        "season": "2026",
-        "home": {
-          "name": "安托法加斯塔",
-          "team_id": "ast_86faf5a093c04da5a07943234315037a"
-        },
-        "away": {
-          "name": "圣马尔科斯德阿里卡",
-          "team_id": "ast_7b26c0410dac45bbaeca5c47b984b939"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -7973,11 +7942,11 @@
     }
   },
   "stats": {
-    "matches_completed": 249,
-    "total_goals": 663,
-    "avg_goals_per_match": 2.66,
-    "home_wins": 108,
-    "draws": 73,
+    "matches_completed": 251,
+    "total_goals": 666,
+    "avg_goals_per_match": 2.65,
+    "home_wins": 109,
+    "draws": 74,
     "away_wins": 68,
     "home_win_pct": 43.4,
     "biggest_win": {
@@ -8777,7 +8746,7 @@
     "teams_all_time": 27,
     "standings_rows_current": 16,
     "matches_current_season": 251,
-    "upcoming_matches": 2
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

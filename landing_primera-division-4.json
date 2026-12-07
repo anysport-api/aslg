@@ -160,17 +160,17 @@
     "en": [
       {
         "position": 1,
-        "team_id": "ast_456335a042874375864b6bbe473786d2",
-        "team": "Atl. Nacional",
-        "played": 4,
-        "wins": 1,
-        "draws": 3,
-        "losses": 0,
-        "goals_for": 5,
-        "goals_against": 3,
-        "goal_difference": 2,
-        "points": 6,
-        "form": "DDWD"
+        "team_id": "ast_e90f52fb079b43f9ac0c32bf7e877f7a",
+        "team": "Ind. Medellin",
+        "played": 5,
+        "wins": 3,
+        "draws": 0,
+        "losses": 2,
+        "goals_for": 6,
+        "goals_against": 5,
+        "goal_difference": 1,
+        "points": 9,
+        "form": "WLWLW"
       },
       {
         "position": 1,
@@ -188,6 +188,20 @@
       },
       {
         "position": 2,
+        "team_id": "ast_456335a042874375864b6bbe473786d2",
+        "team": "Atl. Nacional",
+        "played": 5,
+        "wins": 1,
+        "draws": 3,
+        "losses": 1,
+        "goals_for": 5,
+        "goals_against": 5,
+        "goal_difference": 0,
+        "points": 6,
+        "form": "LDDWD"
+      },
+      {
+        "position": 2,
         "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
         "team": "Bucaramanga",
         "played": 5,
@@ -199,20 +213,6 @@
         "goal_difference": 1,
         "points": 8,
         "form": "WWDLD"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_e90f52fb079b43f9ac0c32bf7e877f7a",
-        "team": "Ind. Medellin",
-        "played": 4,
-        "wins": 2,
-        "draws": 0,
-        "losses": 2,
-        "goals_for": 4,
-        "goals_against": 5,
-        "goal_difference": -1,
-        "points": 6,
-        "form": "LWLW"
       },
       {
         "position": 3,
@@ -442,18 +442,18 @@
     "zh": [
       {
         "position": 1,
-        "team_id": "ast_456335a042874375864b6bbe473786d2",
-        "team": "国民竞技",
-        "played": 4,
-        "wins": 1,
-        "draws": 3,
-        "losses": 0,
-        "goals_for": 5,
-        "goals_against": 3,
-        "goal_difference": 2,
-        "points": 6,
-        "form": "DDWD",
-        "form_label": "平平胜平"
+        "team_id": "ast_e90f52fb079b43f9ac0c32bf7e877f7a",
+        "team": "麦德林独立",
+        "played": 5,
+        "wins": 3,
+        "draws": 0,
+        "losses": 2,
+        "goals_for": 6,
+        "goals_against": 5,
+        "goal_difference": 1,
+        "points": 9,
+        "form": "WLWLW",
+        "form_label": "胜负胜负胜"
       },
       {
         "position": 1,
@@ -472,6 +472,21 @@
       },
       {
         "position": 2,
+        "team_id": "ast_456335a042874375864b6bbe473786d2",
+        "team": "国民竞技",
+        "played": 5,
+        "wins": 1,
+        "draws": 3,
+        "losses": 1,
+        "goals_for": 5,
+        "goals_against": 5,
+        "goal_difference": 0,
+        "points": 6,
+        "form": "LDDWD",
+        "form_label": "负平平胜平"
+      },
+      {
+        "position": 2,
         "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
         "team": "布卡拉曼加",
         "played": 5,
@@ -484,21 +499,6 @@
         "points": 8,
         "form": "WWDLD",
         "form_label": "胜胜平负平"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_e90f52fb079b43f9ac0c32bf7e877f7a",
-        "team": "麦德林独立",
-        "played": 4,
-        "wins": 2,
-        "draws": 0,
-        "losses": 2,
-        "goals_for": 4,
-        "goals_against": 5,
-        "goal_difference": -1,
-        "points": 6,
-        "form": "LWLW",
-        "form_label": "负胜负胜"
       },
       {
         "position": 3,
@@ -3283,7 +3283,7 @@
         "match_id": "as_150ac3ced42a4a9188bdac6a81704f59",
         "date": "2026-12-06",
         "time": "23:30",
-        "status": "23:30",
+        "status": "FT",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3295,13 +3295,16 @@
           "name": "国民竞技",
           "team_id": "ast_456335a042874375864b6bbe473786d2"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_d36f2d72a92a4519a91fa17baee74b10",
         "date": "2026-12-06",
         "time": "23:30",
-        "status": "23:30",
+        "status": "FT",
         "league": "哥伦比亚甲级联赛",
         "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
         "season": "2026",
@@ -3313,7 +3316,10 @@
           "name": "圣菲",
           "team_id": "ast_344e8de6baa8495a803963313b5b7d0c"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_a5547b063d0c497bb0b541cf7d047bbd",
@@ -11998,84 +12004,6 @@
           "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_d36f2d72a92a4519a91fa17baee74b10",
-        "date": "2026-12-06",
-        "time": "23:30",
-        "status": "23:30",
-        "league": "哥伦比亚甲级联赛",
-        "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
-        "season": "2026",
-        "home": {
-          "name": "翁斯卡尔达斯",
-          "team_id": "ast_63a202e1a79c4259aa5f785753fb11b4"
-        },
-        "away": {
-          "name": "圣菲",
-          "team_id": "ast_344e8de6baa8495a803963313b5b7d0c"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_150ac3ced42a4a9188bdac6a81704f59",
-        "date": "2026-12-06",
-        "time": "23:30",
-        "status": "23:30",
-        "league": "哥伦比亚甲级联赛",
-        "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
-        "season": "2026",
-        "home": {
-          "name": "麦德林独立",
-          "team_id": "ast_e90f52fb079b43f9ac0c32bf7e877f7a"
-        },
-        "away": {
-          "name": "国民竞技",
-          "team_id": "ast_456335a042874375864b6bbe473786d2"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_9c8f83a1f25a406092ab02a11cadd736",
-        "date": "2026-12-06",
-        "time": "00:00",
-        "status": "FT",
-        "league": "哥伦比亚甲级联赛",
-        "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
-        "season": "2026",
-        "home": {
-          "name": "卡利体育",
-          "team_id": "ast_f7a9559f489d49a990829229b659d955"
-        },
-        "away": {
-          "name": "美洲队（卡利）",
-          "team_id": "ast_829c97ff50444a71ac8269c744ec46d0"
-        },
-        "ht_score": "2-1",
-        "reg_score": "2-2",
-        "venue": "",
-        "status_label": "完场"
-      },
-      {
-        "match_id": "as_f7e285ec584243ffbb9da94e98cf0045",
-        "date": "2026-12-06",
-        "time": "00:00",
-        "status": "FT",
-        "league": "哥伦比亚甲级联赛",
-        "league_id": "asl_423ed4f5865d4e779a17c1a0d5263b0d",
-        "season": "2026",
-        "home": {
-          "name": "布卡拉曼加",
-          "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c"
-        },
-        "away": {
-          "name": "米隆纳里奥斯",
-          "team_id": "ast_9758a7ff84e342f3a2fee88c2e3e6461"
-        },
-        "ht_score": "0-0",
-        "reg_score": "1-0",
-        "venue": "",
-        "status_label": "完场"
       }
     ]
   },
@@ -14173,13 +14101,13 @@
     }
   },
   "stats": {
-    "matches_completed": 412,
-    "total_goals": 1030,
+    "matches_completed": 414,
+    "total_goals": 1033,
     "avg_goals_per_match": 2.5,
-    "home_wins": 193,
+    "home_wins": 194,
     "draws": 125,
-    "away_wins": 94,
-    "home_win_pct": 46.8,
+    "away_wins": 95,
+    "home_win_pct": 46.9,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -14205,9 +14133,9 @@
       }
     },
     "leader": {
-      "team": "Atl. Nacional",
-      "points": 6,
-      "played": 4
+      "team": "Ind. Medellin",
+      "points": 9,
+      "played": 5
     }
   },
   "coverage": {
@@ -14309,17 +14237,17 @@
         "data": [
           {
             "position": 1,
-            "team_id": "ast_456335a042874375864b6bbe473786d2",
-            "team": "Atl. Nacional",
-            "played": 4,
-            "wins": 1,
-            "draws": 3,
-            "losses": 0,
-            "goals_for": 5,
-            "goals_against": 3,
-            "goal_difference": 2,
-            "points": 6,
-            "form": "DDWD"
+            "team_id": "ast_e90f52fb079b43f9ac0c32bf7e877f7a",
+            "team": "Ind. Medellin",
+            "played": 5,
+            "wins": 3,
+            "draws": 0,
+            "losses": 2,
+            "goals_for": 6,
+            "goals_against": 5,
+            "goal_difference": 1,
+            "points": 9,
+            "form": "WLWLW"
           },
           {
             "position": 1,
@@ -14337,17 +14265,17 @@
           },
           {
             "position": 2,
-            "team_id": "ast_e6d5effd82284f2f9766fdcdbf79510c",
-            "team": "Bucaramanga",
+            "team_id": "ast_456335a042874375864b6bbe473786d2",
+            "team": "Atl. Nacional",
             "played": 5,
-            "wins": 2,
-            "draws": 2,
+            "wins": 1,
+            "draws": 3,
             "losses": 1,
-            "goals_for": 9,
-            "goals_against": 8,
-            "goal_difference": 1,
-            "points": 8,
-            "form": "WWDLD"
+            "goals_for": 5,
+            "goals_against": 5,
+            "goal_difference": 0,
+            "points": 6,
+            "form": "LDDWD"
           }
         ],
         "meta": {
@@ -14981,7 +14909,7 @@
     "teams_all_time": 27,
     "standings_rows_current": 20,
     "matches_current_season": 418,
-    "upcoming_matches": 8
+    "upcoming_matches": 4
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

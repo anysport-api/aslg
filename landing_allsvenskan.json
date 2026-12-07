@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_f29a9d3e0c044e43a71d902c15896260",
@@ -3119,7 +3119,7 @@
         "match_id": "as_411233a8ecac4fa1a2687f5e05a38dbc",
         "date": "2026-12-06",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "瑞典超级联赛",
         "league_id": "asl_f29a9d3e0c044e43a71d902c15896260",
         "season": "2026",
@@ -3131,7 +3131,10 @@
           "name": "瓦尔贝里",
           "team_id": "ast_b9e52935906e4ad1ab975cd529b28ef9"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "3-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_b6acaafc59c24c41837a573c06bfc95f",
@@ -8237,26 +8240,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_411233a8ecac4fa1a2687f5e05a38dbc",
-        "date": "2026-12-06",
-        "time": "13:00",
-        "status": "13:00",
-        "league": "瑞典超级联赛",
-        "league_id": "asl_f29a9d3e0c044e43a71d902c15896260",
-        "season": "2026",
-        "home": {
-          "name": "奥尔格里特",
-          "team_id": "ast_193a5a771dae4f028d46b49eb815a562"
-        },
-        "away": {
-          "name": "瓦尔贝里",
-          "team_id": "ast_b9e52935906e4ad1ab975cd529b28ef9"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -13730,13 +13714,13 @@
     }
   },
   "stats": {
-    "matches_completed": 243,
-    "total_goals": 683,
-    "avg_goals_per_match": 2.81,
-    "home_wins": 101,
+    "matches_completed": 244,
+    "total_goals": 687,
+    "avg_goals_per_match": 2.82,
+    "home_wins": 102,
     "draws": 59,
     "away_wins": 83,
-    "home_win_pct": 41.6,
+    "home_win_pct": 41.8,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -14541,7 +14525,7 @@
     "teams_all_time": 35,
     "standings_rows_current": 16,
     "matches_current_season": 244,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }

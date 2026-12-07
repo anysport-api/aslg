@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
@@ -1209,7 +1209,7 @@
         "match_id": "as_47b3637be525435590169cad4f87c893",
         "date": "2026-12-07",
         "time": "00:00",
-        "status": "00:00",
+        "status": "FT",
         "league": "阿根廷甲级联赛B组",
         "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
         "season": "2026",
@@ -1221,13 +1221,16 @@
           "name": "科隆",
           "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_238ecb113d6e418795e016c78226a852",
         "date": "2026-12-06",
         "time": "22:00",
-        "status": "22:00",
+        "status": "FT",
         "league": "阿根廷甲级联赛B组",
         "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
         "season": "2026",
@@ -1239,7 +1242,10 @@
           "name": "马德林体育",
           "team_id": "ast_714b91db9ed840fdba583d4aeae1ae26"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_02ea6506820145e581f8983f1d1a3b3b",
@@ -15233,7 +15239,7 @@
         "match_id": "as_47b3637be525435590169cad4f87c893",
         "date": "2026-12-07",
         "time": "00:00",
-        "status": "00:00",
+        "status": "FT",
         "league": "阿根廷甲级联赛B组",
         "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
         "season": "2026",
@@ -15245,25 +15251,10 @@
           "name": "科隆",
           "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_238ecb113d6e418795e016c78226a852",
-        "date": "2026-12-06",
-        "time": "22:00",
-        "status": "22:00",
-        "league": "阿根廷甲级联赛B组",
-        "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
-        "season": "2026",
-        "home": {
-          "name": "亚特兰大竞技",
-          "team_id": "ast_c3b484d3316f45e9b206d75e29ffdbbc"
-        },
-        "away": {
-          "name": "马德林体育",
-          "team_id": "ast_714b91db9ed840fdba583d4aeae1ae26"
-        },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -19044,13 +19035,13 @@
     }
   },
   "stats": {
-    "matches_completed": 666,
-    "total_goals": 1298,
+    "matches_completed": 668,
+    "total_goals": 1302,
     "avg_goals_per_match": 1.95,
     "home_wins": 310,
-    "draws": 211,
+    "draws": 213,
     "away_wins": 145,
-    "home_win_pct": 46.5,
+    "home_win_pct": 46.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -19848,7 +19839,7 @@
     "teams_all_time": 59,
     "standings_rows_current": 36,
     "matches_current_season": 668,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/06"
+  "updated_at": "2026/12/07"
 }
