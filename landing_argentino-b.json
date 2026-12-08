@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
@@ -1205,6 +1205,46 @@
   "fixtures": {
     "season": "2026",
     "matches": [
+      {
+        "match_id": "as_b2aa4ecc76544ab580908f77f3e1d1cf",
+        "date": "2026-12-26",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "阿根廷甲级联赛B组",
+        "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
+        "season": "2026",
+        "home": {
+          "name": "科隆",
+          "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
+        },
+        "away": {
+          "name": "马德林体育",
+          "team_id": "ast_714b91db9ed840fdba583d4aeae1ae26"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_16b7253611bf4075acecd26e23823496",
+        "date": "2026-12-19",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "阿根廷甲级联赛B组",
+        "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
+        "season": "2026",
+        "home": {
+          "name": "马德林体育",
+          "team_id": "ast_714b91db9ed840fdba583d4aeae1ae26"
+        },
+        "away": {
+          "name": "科隆",
+          "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
+        },
+        "ht_score": "-",
+        "venue": "阿贝尔·萨斯特雷体育场",
+        "status_label": "未开赛"
+      },
       {
         "match_id": "as_47b3637be525435590169cad4f87c893",
         "date": "2026-12-07",
@@ -15236,25 +15276,44 @@
     ],
     "upcoming": [
       {
-        "match_id": "as_47b3637be525435590169cad4f87c893",
-        "date": "2026-12-07",
-        "time": "00:00",
-        "status": "FT",
+        "match_id": "as_b2aa4ecc76544ab580908f77f3e1d1cf",
+        "date": "2026-12-26",
+        "time": "21:00",
+        "status": "Not Started",
         "league": "阿根廷甲级联赛B组",
         "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
         "season": "2026",
         "home": {
-          "name": "特里斯坦·苏亚雷斯",
-          "team_id": "ast_5d46c26afa85429a8096c7a7b192d012"
+          "name": "科隆",
+          "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
+        },
+        "away": {
+          "name": "马德林体育",
+          "team_id": "ast_714b91db9ed840fdba583d4aeae1ae26"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_16b7253611bf4075acecd26e23823496",
+        "date": "2026-12-19",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "阿根廷甲级联赛B组",
+        "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
+        "season": "2026",
+        "home": {
+          "name": "马德林体育",
+          "team_id": "ast_714b91db9ed840fdba583d4aeae1ae26"
         },
         "away": {
           "name": "科隆",
           "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
         },
-        "ht_score": "1-0",
-        "reg_score": "1-1",
-        "venue": "",
-        "status_label": "完场"
+        "ht_score": "-",
+        "venue": "阿贝尔·萨斯特雷体育场",
+        "status_label": "未开赛"
       }
     ]
   },
@@ -19838,8 +19897,8 @@
     "distinct_title_holders": 6,
     "teams_all_time": 59,
     "standings_rows_current": 36,
-    "matches_current_season": 668,
-    "upcoming_matches": 1
+    "matches_current_season": 670,
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/12/07"
+  "updated_at": "2026/12/08"
 }

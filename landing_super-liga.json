@@ -202,15 +202,15 @@
         "position": 3,
         "team_id": "ast_386eb736e6b646ce946186c138330579",
         "team": "Viborg",
-        "played": 16,
-        "wins": 9,
+        "played": 17,
+        "wins": 10,
         "draws": 3,
         "losses": 4,
-        "goals_for": 26,
+        "goals_for": 28,
         "goals_against": 15,
-        "goal_difference": 11,
-        "points": 30,
-        "form": "WDWWL"
+        "goal_difference": 13,
+        "points": 33,
+        "form": "WWDWW"
       },
       {
         "position": 4,
@@ -328,15 +328,15 @@
         "position": 12,
         "team_id": "ast_efeedf78290d4878b205d63612876822",
         "team": "Sonderjyske",
-        "played": 16,
+        "played": 17,
         "wins": 2,
         "draws": 4,
-        "losses": 10,
+        "losses": 11,
         "goals_for": 21,
-        "goals_against": 36,
-        "goal_difference": -15,
+        "goals_against": 38,
+        "goal_difference": -17,
         "points": 10,
-        "form": "DLDLL"
+        "form": "LDLDL"
       }
     ],
     "zh": [
@@ -374,16 +374,16 @@
         "position": 3,
         "team_id": "ast_386eb736e6b646ce946186c138330579",
         "team": "维堡",
-        "played": 16,
-        "wins": 9,
+        "played": 17,
+        "wins": 10,
         "draws": 3,
         "losses": 4,
-        "goals_for": 26,
+        "goals_for": 28,
         "goals_against": 15,
-        "goal_difference": 11,
-        "points": 30,
-        "form": "WDWWL",
-        "form_label": "胜平胜胜负"
+        "goal_difference": 13,
+        "points": 33,
+        "form": "WWDWW",
+        "form_label": "胜胜平胜胜"
       },
       {
         "position": 4,
@@ -509,16 +509,16 @@
         "position": 12,
         "team_id": "ast_efeedf78290d4878b205d63612876822",
         "team": "桑德捷斯基",
-        "played": 16,
+        "played": 17,
         "wins": 2,
         "draws": 4,
-        "losses": 10,
+        "losses": 11,
         "goals_for": 21,
-        "goals_against": 36,
-        "goal_difference": -15,
+        "goals_against": 38,
+        "goal_difference": -17,
         "points": 10,
-        "form": "DLDLL",
-        "form_label": "平负平负负"
+        "form": "LDLDL",
+        "form_label": "负平负平负"
       }
     ]
   },
@@ -3549,7 +3549,7 @@
         "match_id": "as_323bc931eb664aae977f74a47433b266",
         "date": "2026-12-07",
         "time": "18:00",
-        "status": "18:00",
+        "status": "FT",
         "league": "丹麦超级联赛",
         "league_id": "asl_f7d37e0e17f144ee9c497adfccdbedd4",
         "season": "2026/2027",
@@ -3561,7 +3561,10 @@
           "name": "桑德捷斯基",
           "team_id": "ast_efeedf78290d4878b205d63612876822"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_e77fc940a692416a81f1fb9f11ffd907",
@@ -3602,7 +3605,7 @@
         },
         "ht_score": "1-1",
         "reg_score": "2-2",
-        "venue": "",
+        "venue": "Hybel Arena Horsens",
         "status_label": "完场"
       },
       {
@@ -3623,7 +3626,7 @@
         },
         "ht_score": "3-1",
         "reg_score": "3-1",
-        "venue": "",
+        "venue": "MCH 竞技场",
         "status_label": "完场"
       },
       {
@@ -3644,7 +3647,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "0-0",
-        "venue": "",
+        "venue": "梦幻公园球场",
         "status_label": "完场"
       },
       {
@@ -3665,7 +3668,7 @@
         },
         "ht_score": "0-1",
         "reg_score": "2-2",
-        "venue": "",
+        "venue": "New Vejlby Stadium",
         "status_label": "完场"
       },
       {
@@ -5685,26 +5688,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_323bc931eb664aae977f74a47433b266",
-        "date": "2026-12-07",
-        "time": "18:00",
-        "status": "18:00",
-        "league": "丹麦超级联赛",
-        "league_id": "asl_f7d37e0e17f144ee9c497adfccdbedd4",
-        "season": "2026/2027",
-        "home": {
-          "name": "维堡",
-          "team_id": "ast_386eb736e6b646ce946186c138330579"
-        },
-        "away": {
-          "name": "桑德捷斯基",
-          "team_id": "ast_efeedf78290d4878b205d63612876822"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -7558,13 +7542,13 @@
     }
   },
   "stats": {
-    "matches_completed": 101,
-    "total_goals": 305,
-    "avg_goals_per_match": 3.02,
-    "home_wins": 45,
+    "matches_completed": 102,
+    "total_goals": 307,
+    "avg_goals_per_match": 3.01,
+    "home_wins": 46,
     "draws": 30,
     "away_wins": 26,
-    "home_win_pct": 44.6,
+    "home_win_pct": 45.1,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -7717,15 +7701,15 @@
             "position": 3,
             "team_id": "ast_386eb736e6b646ce946186c138330579",
             "team": "Viborg",
-            "played": 16,
-            "wins": 9,
+            "played": 17,
+            "wins": 10,
             "draws": 3,
             "losses": 4,
-            "goals_for": 26,
+            "goals_for": 28,
             "goals_against": 15,
-            "goal_difference": 11,
-            "points": 30,
-            "form": "WDWWL"
+            "goal_difference": 13,
+            "points": 33,
+            "form": "WWDWW"
           }
         ],
         "meta": {
@@ -8369,7 +8353,7 @@
     "teams_all_time": 19,
     "standings_rows_current": 12,
     "matches_current_season": 132,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/07"
+  "updated_at": "2026/12/08"
 }

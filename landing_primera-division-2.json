@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
@@ -226,20 +226,6 @@
     "en": [
       {
         "position": 1,
-        "team_id": "ast_6758f53a77794af895fc91a41278ee27",
-        "team": "Rosario Central",
-        "played": 16,
-        "wins": 10,
-        "draws": 4,
-        "losses": 2,
-        "goals_for": 26,
-        "goals_against": 12,
-        "goal_difference": 14,
-        "points": 34,
-        "form": "WWWWW"
-      },
-      {
-        "position": 1,
         "team_id": "ast_1213577b09584f7eb40df018c1e7169c",
         "team": "Instituto",
         "played": 16,
@@ -253,18 +239,18 @@
         "form": "DDWWD"
       },
       {
-        "position": 2,
-        "team_id": "ast_7737fd90fbfe41f0a8ddb6a839fa4e1d",
-        "team": "Argentinos Jrs",
+        "position": 1,
+        "team_id": "ast_6758f53a77794af895fc91a41278ee27",
+        "team": "Rosario Central",
         "played": 16,
-        "wins": 9,
+        "wins": 10,
         "draws": 4,
-        "losses": 3,
-        "goals_for": 20,
-        "goals_against": 14,
-        "goal_difference": 6,
-        "points": 31,
-        "form": "LWWWD"
+        "losses": 2,
+        "goals_for": 26,
+        "goals_against": 12,
+        "goal_difference": 14,
+        "points": 34,
+        "form": "WWWWW"
       },
       {
         "position": 2,
@@ -281,18 +267,18 @@
         "form": "WWWWD"
       },
       {
-        "position": 3,
-        "team_id": "ast_fe565b2049184e8cbb988c8bfb6922fb",
-        "team": "Gimnasia L.P.",
+        "position": 2,
+        "team_id": "ast_7737fd90fbfe41f0a8ddb6a839fa4e1d",
+        "team": "Argentinos Jrs",
         "played": 16,
         "wins": 9,
         "draws": 4,
         "losses": 3,
-        "goals_for": 25,
-        "goals_against": 20,
-        "goal_difference": 5,
+        "goals_for": 20,
+        "goals_against": 14,
+        "goal_difference": 6,
         "points": 31,
-        "form": "WWWWD"
+        "form": "LWWWD"
       },
       {
         "position": 3,
@@ -309,18 +295,18 @@
         "form": "LDWWL"
       },
       {
-        "position": 4,
-        "team_id": "ast_a21ae05042084a41849a463746b31db6",
-        "team": "River Plate",
+        "position": 3,
+        "team_id": "ast_fe565b2049184e8cbb988c8bfb6922fb",
+        "team": "Gimnasia L.P.",
         "played": 16,
-        "wins": 8,
-        "draws": 2,
-        "losses": 6,
-        "goals_for": 21,
-        "goals_against": 14,
-        "goal_difference": 7,
-        "points": 26,
-        "form": "WLWWD"
+        "wins": 9,
+        "draws": 4,
+        "losses": 3,
+        "goals_for": 25,
+        "goals_against": 20,
+        "goal_difference": 5,
+        "points": 31,
+        "form": "WWWWD"
       },
       {
         "position": 4,
@@ -337,18 +323,18 @@
         "form": "LDWLW"
       },
       {
-        "position": 5,
-        "team_id": "ast_f135f0a55782452191cf464f44dc37a8",
-        "team": "Barracas Central",
+        "position": 4,
+        "team_id": "ast_a21ae05042084a41849a463746b31db6",
+        "team": "River Plate",
         "played": 16,
-        "wins": 7,
-        "draws": 5,
-        "losses": 4,
-        "goals_for": 17,
-        "goals_against": 13,
-        "goal_difference": 4,
+        "wins": 8,
+        "draws": 2,
+        "losses": 6,
+        "goals_for": 21,
+        "goals_against": 14,
+        "goal_difference": 7,
         "points": 26,
-        "form": "WDWDW"
+        "form": "WLWWD"
       },
       {
         "position": 5,
@@ -365,18 +351,18 @@
         "form": "DDDWW"
       },
       {
-        "position": 6,
-        "team_id": "ast_3456f678b4a649edb660d149112d6e61",
-        "team": "Belgrano",
+        "position": 5,
+        "team_id": "ast_f135f0a55782452191cf464f44dc37a8",
+        "team": "Barracas Central",
         "played": 16,
-        "wins": 6,
+        "wins": 7,
         "draws": 5,
-        "losses": 5,
+        "losses": 4,
         "goals_for": 17,
-        "goals_against": 15,
-        "goal_difference": 2,
-        "points": 23,
-        "form": "LDLLW"
+        "goals_against": 13,
+        "goal_difference": 4,
+        "points": 26,
+        "form": "WDWDW"
       },
       {
         "position": 6,
@@ -391,6 +377,20 @@
         "goal_difference": 3,
         "points": 23,
         "form": "DDDWL"
+      },
+      {
+        "position": 6,
+        "team_id": "ast_3456f678b4a649edb660d149112d6e61",
+        "team": "Belgrano",
+        "played": 16,
+        "wins": 6,
+        "draws": 5,
+        "losses": 5,
+        "goals_for": 17,
+        "goals_against": 15,
+        "goal_difference": 2,
+        "points": 23,
+        "form": "LDLLW"
       },
       {
         "position": 7,
@@ -648,21 +648,6 @@
     "zh": [
       {
         "position": 1,
-        "team_id": "ast_6758f53a77794af895fc91a41278ee27",
-        "team": "罗萨里奥中央",
-        "played": 16,
-        "wins": 10,
-        "draws": 4,
-        "losses": 2,
-        "goals_for": 26,
-        "goals_against": 12,
-        "goal_difference": 14,
-        "points": 34,
-        "form": "WWWWW",
-        "form_label": "胜胜胜胜胜"
-      },
-      {
-        "position": 1,
         "team_id": "ast_1213577b09584f7eb40df018c1e7169c",
         "team": "学院队",
         "played": 16,
@@ -677,19 +662,19 @@
         "form_label": "平平胜胜平"
       },
       {
-        "position": 2,
-        "team_id": "ast_7737fd90fbfe41f0a8ddb6a839fa4e1d",
-        "team": "阿根廷青年队",
+        "position": 1,
+        "team_id": "ast_6758f53a77794af895fc91a41278ee27",
+        "team": "罗萨里奥中央",
         "played": 16,
-        "wins": 9,
+        "wins": 10,
         "draws": 4,
-        "losses": 3,
-        "goals_for": 20,
-        "goals_against": 14,
-        "goal_difference": 6,
-        "points": 31,
-        "form": "LWWWD",
-        "form_label": "负胜胜胜平"
+        "losses": 2,
+        "goals_for": 26,
+        "goals_against": 12,
+        "goal_difference": 14,
+        "points": 34,
+        "form": "WWWWW",
+        "form_label": "胜胜胜胜胜"
       },
       {
         "position": 2,
@@ -707,19 +692,19 @@
         "form_label": "胜胜胜胜平"
       },
       {
-        "position": 3,
-        "team_id": "ast_fe565b2049184e8cbb988c8bfb6922fb",
-        "team": "吉姆纳西亚拉普拉塔",
+        "position": 2,
+        "team_id": "ast_7737fd90fbfe41f0a8ddb6a839fa4e1d",
+        "team": "阿根廷青年队",
         "played": 16,
         "wins": 9,
         "draws": 4,
         "losses": 3,
-        "goals_for": 25,
-        "goals_against": 20,
-        "goal_difference": 5,
+        "goals_for": 20,
+        "goals_against": 14,
+        "goal_difference": 6,
         "points": 31,
-        "form": "WWWWD",
-        "form_label": "胜胜胜胜平"
+        "form": "LWWWD",
+        "form_label": "负胜胜胜平"
       },
       {
         "position": 3,
@@ -737,19 +722,19 @@
         "form_label": "负平胜胜负"
       },
       {
-        "position": 4,
-        "team_id": "ast_a21ae05042084a41849a463746b31db6",
-        "team": "河床",
+        "position": 3,
+        "team_id": "ast_fe565b2049184e8cbb988c8bfb6922fb",
+        "team": "吉姆纳西亚拉普拉塔",
         "played": 16,
-        "wins": 8,
-        "draws": 2,
-        "losses": 6,
-        "goals_for": 21,
-        "goals_against": 14,
-        "goal_difference": 7,
-        "points": 26,
-        "form": "WLWWD",
-        "form_label": "胜负胜胜平"
+        "wins": 9,
+        "draws": 4,
+        "losses": 3,
+        "goals_for": 25,
+        "goals_against": 20,
+        "goal_difference": 5,
+        "points": 31,
+        "form": "WWWWD",
+        "form_label": "胜胜胜胜平"
       },
       {
         "position": 4,
@@ -767,19 +752,19 @@
         "form_label": "负平胜负胜"
       },
       {
-        "position": 5,
-        "team_id": "ast_f135f0a55782452191cf464f44dc37a8",
-        "team": "巴拉卡斯中央",
+        "position": 4,
+        "team_id": "ast_a21ae05042084a41849a463746b31db6",
+        "team": "河床",
         "played": 16,
-        "wins": 7,
-        "draws": 5,
-        "losses": 4,
-        "goals_for": 17,
-        "goals_against": 13,
-        "goal_difference": 4,
+        "wins": 8,
+        "draws": 2,
+        "losses": 6,
+        "goals_for": 21,
+        "goals_against": 14,
+        "goal_difference": 7,
         "points": 26,
-        "form": "WDWDW",
-        "form_label": "胜平胜平胜"
+        "form": "WLWWD",
+        "form_label": "胜负胜胜平"
       },
       {
         "position": 5,
@@ -797,19 +782,19 @@
         "form_label": "平平平胜胜"
       },
       {
-        "position": 6,
-        "team_id": "ast_3456f678b4a649edb660d149112d6e61",
-        "team": "贝尔格拉诺",
+        "position": 5,
+        "team_id": "ast_f135f0a55782452191cf464f44dc37a8",
+        "team": "巴拉卡斯中央",
         "played": 16,
-        "wins": 6,
+        "wins": 7,
         "draws": 5,
-        "losses": 5,
+        "losses": 4,
         "goals_for": 17,
-        "goals_against": 15,
-        "goal_difference": 2,
-        "points": 23,
-        "form": "LDLLW",
-        "form_label": "负平负负胜"
+        "goals_against": 13,
+        "goal_difference": 4,
+        "points": 26,
+        "form": "WDWDW",
+        "form_label": "胜平胜平胜"
       },
       {
         "position": 6,
@@ -825,6 +810,21 @@
         "points": 23,
         "form": "DDDWL",
         "form_label": "平平平胜负"
+      },
+      {
+        "position": 6,
+        "team_id": "ast_3456f678b4a649edb660d149112d6e61",
+        "team": "贝尔格拉诺",
+        "played": 16,
+        "wins": 6,
+        "draws": 5,
+        "losses": 5,
+        "goals_for": 17,
+        "goals_against": 15,
+        "goal_difference": 2,
+        "points": 23,
+        "form": "LDLLW",
+        "form_label": "负平负负胜"
       },
       {
         "position": 7,
@@ -3522,6 +3522,24 @@
     "season": "2026",
     "matches": [
       {
+        "match_id": "as_53fae1e9b26d47da93808fd3281fbf9a",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "status": "21:00",
+        "league": "阿根廷甲级联赛",
+        "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
+        "season": "2026",
+        "home": {
+          "name": "河床",
+          "team_id": "ast_a21ae05042084a41849a463746b31db6"
+        },
+        "away": {
+          "name": "罗萨里奥中央",
+          "team_id": "ast_6758f53a77794af895fc91a41278ee27"
+        },
+        "venue": ""
+      },
+      {
         "match_id": "as_77236f850e104670a46be6a0236fe6bf",
         "date": "2026-12-07",
         "time": "01:00",
@@ -3560,7 +3578,7 @@
         },
         "ht_score": "2-0",
         "reg_score": "6-1",
-        "venue": "",
+        "venue": "纪念体育场",
         "status_label": "完场"
       },
       {
@@ -14221,25 +14239,22 @@
     ],
     "upcoming": [
       {
-        "match_id": "as_77236f850e104670a46be6a0236fe6bf",
-        "date": "2026-12-07",
-        "time": "01:00",
-        "status": "FT",
+        "match_id": "as_53fae1e9b26d47da93808fd3281fbf9a",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "status": "21:00",
         "league": "阿根廷甲级联赛",
         "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
         "season": "2026",
         "home": {
+          "name": "河床",
+          "team_id": "ast_a21ae05042084a41849a463746b31db6"
+        },
+        "away": {
           "name": "罗萨里奥中央",
           "team_id": "ast_6758f53a77794af895fc91a41278ee27"
         },
-        "away": {
-          "name": "博卡青年",
-          "team_id": "ast_09dc9f7c6ffb4813b85967ca02b544e3"
-        },
-        "ht_score": "1-0",
-        "reg_score": "2-0",
-        "venue": "",
-        "status_label": "完场"
+        "venue": ""
       }
     ]
   },
@@ -21888,7 +21903,7 @@
       }
     },
     "leader": {
-      "team": "Rosario Central",
+      "team": "Instituto",
       "points": 34,
       "played": 16
     }
@@ -21992,20 +22007,6 @@
         "data": [
           {
             "position": 1,
-            "team_id": "ast_6758f53a77794af895fc91a41278ee27",
-            "team": "Rosario Central",
-            "played": 16,
-            "wins": 10,
-            "draws": 4,
-            "losses": 2,
-            "goals_for": 26,
-            "goals_against": 12,
-            "goal_difference": 14,
-            "points": 34,
-            "form": "WWWWW"
-          },
-          {
-            "position": 1,
             "team_id": "ast_1213577b09584f7eb40df018c1e7169c",
             "team": "Instituto",
             "played": 16,
@@ -22019,18 +22020,32 @@
             "form": "DDWWD"
           },
           {
+            "position": 1,
+            "team_id": "ast_6758f53a77794af895fc91a41278ee27",
+            "team": "Rosario Central",
+            "played": 16,
+            "wins": 10,
+            "draws": 4,
+            "losses": 2,
+            "goals_for": 26,
+            "goals_against": 12,
+            "goal_difference": 14,
+            "points": 34,
+            "form": "WWWWW"
+          },
+          {
             "position": 2,
-            "team_id": "ast_7737fd90fbfe41f0a8ddb6a839fa4e1d",
-            "team": "Argentinos Jrs",
+            "team_id": "ast_09dc9f7c6ffb4813b85967ca02b544e3",
+            "team": "Boca Juniors",
             "played": 16,
             "wins": 9,
-            "draws": 4,
-            "losses": 3,
-            "goals_for": 20,
+            "draws": 6,
+            "losses": 1,
+            "goals_for": 24,
             "goals_against": 14,
-            "goal_difference": 6,
-            "points": 31,
-            "form": "LWWWD"
+            "goal_difference": 10,
+            "points": 33,
+            "form": "WWWWD"
           }
         ],
         "meta": {
@@ -22684,8 +22699,8 @@
     "distinct_title_holders": 9,
     "teams_all_time": 45,
     "standings_rows_current": 30,
-    "matches_current_season": 509,
+    "matches_current_season": 510,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/12/07"
+  "updated_at": "2026/12/08"
 }

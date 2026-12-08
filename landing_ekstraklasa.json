@@ -402,6 +402,20 @@
       },
       {
         "position": 14,
+        "team_id": "ast_e258b9347f564406b4561d953601e8ed",
+        "team": "Wisla Plock",
+        "played": 16,
+        "wins": 5,
+        "draws": 3,
+        "losses": 8,
+        "goals_for": 17,
+        "goals_against": 25,
+        "goal_difference": -8,
+        "points": 18,
+        "form": "WLLLD"
+      },
+      {
+        "position": 15,
         "team_id": "ast_e5c95276411140149fbccff82c308d6d",
         "team": "Widzew Lodz",
         "played": 17,
@@ -413,20 +427,6 @@
         "goal_difference": -1,
         "points": 17,
         "form": "LWLWL"
-      },
-      {
-        "position": 15,
-        "team_id": "ast_e258b9347f564406b4561d953601e8ed",
-        "team": "Wisla Plock",
-        "played": 15,
-        "wins": 4,
-        "draws": 3,
-        "losses": 8,
-        "goals_for": 16,
-        "goals_against": 25,
-        "goal_difference": -9,
-        "points": 15,
-        "form": "LLLDL"
       },
       {
         "position": 16,
@@ -446,15 +446,15 @@
         "position": 17,
         "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc",
         "team": "Slask Wroclaw",
-        "played": 16,
+        "played": 17,
         "wins": 3,
         "draws": 4,
-        "losses": 9,
+        "losses": 10,
         "goals_for": 19,
-        "goals_against": 29,
-        "goal_difference": -10,
+        "goals_against": 30,
+        "goal_difference": -11,
         "points": 13,
-        "form": "LWDLW"
+        "form": "LLWDL"
       },
       {
         "position": 18,
@@ -669,6 +669,21 @@
       },
       {
         "position": 14,
+        "team_id": "ast_e258b9347f564406b4561d953601e8ed",
+        "team": "维斯瓦普沃",
+        "played": 16,
+        "wins": 5,
+        "draws": 3,
+        "losses": 8,
+        "goals_for": 17,
+        "goals_against": 25,
+        "goal_difference": -8,
+        "points": 18,
+        "form": "WLLLD",
+        "form_label": "胜负负负平"
+      },
+      {
+        "position": 15,
         "team_id": "ast_e5c95276411140149fbccff82c308d6d",
         "team": "维兹德夫洛兹",
         "played": 17,
@@ -681,21 +696,6 @@
         "points": 17,
         "form": "LWLWL",
         "form_label": "负胜负胜负"
-      },
-      {
-        "position": 15,
-        "team_id": "ast_e258b9347f564406b4561d953601e8ed",
-        "team": "维斯瓦普沃",
-        "played": 15,
-        "wins": 4,
-        "draws": 3,
-        "losses": 8,
-        "goals_for": 16,
-        "goals_against": 25,
-        "goal_difference": -9,
-        "points": 15,
-        "form": "LLLDL",
-        "form_label": "负负负平负"
       },
       {
         "position": 16,
@@ -716,16 +716,16 @@
         "position": 17,
         "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc",
         "team": "弗罗茨瓦夫斯拉斯克",
-        "played": 16,
+        "played": 17,
         "wins": 3,
         "draws": 4,
-        "losses": 9,
+        "losses": 10,
         "goals_for": 19,
-        "goals_against": 29,
-        "goal_difference": -10,
+        "goals_against": 30,
+        "goal_difference": -11,
         "points": 13,
-        "form": "LWDLW",
-        "form_label": "负胜平负胜"
+        "form": "LLWDL",
+        "form_label": "负负胜平负"
       },
       {
         "position": 18,
@@ -6237,7 +6237,7 @@
         "match_id": "as_f4a419f2d0c9497fba74b987f62a6e4d",
         "date": "2026-12-07",
         "time": "18:00",
-        "status": "18:00",
+        "status": "FT",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -6249,7 +6249,10 @@
           "name": "弗罗茨瓦夫斯拉斯克",
           "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_061aa0c9d8874b17b659394b43eb29ff",
@@ -6269,7 +6272,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "0-1",
-        "venue": "",
+        "venue": "Stadion Miejski w Gliwicach",
         "status_label": "完场"
       },
       {
@@ -6290,7 +6293,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "0-2",
-        "venue": "",
+        "venue": "弗洛里安·克雷格尔市立体育场",
         "status_label": "完场"
       },
       {
@@ -6332,7 +6335,7 @@
         },
         "ht_score": "1-0",
         "reg_score": "3-1",
-        "venue": "",
+        "venue": "Stadion Cracovii im. Jozefa Pilsudskiego",
         "status_label": "完场"
       },
       {
@@ -6353,7 +6356,7 @@
         },
         "ht_score": "0-1",
         "reg_score": "1-1",
-        "venue": "",
+        "venue": "Stadion miejski w Katowicach",
         "status_label": "完场"
       },
       {
@@ -6374,7 +6377,7 @@
         },
         "ht_score": "1-1",
         "reg_score": "2-2",
-        "venue": "",
+        "venue": "卢布林汽车体育场",
         "status_label": "完场"
       },
       {
@@ -9602,24 +9605,6 @@
         "away": {
           "name": "波贡什切青",
           "team_id": "ast_fd8dbd7427c945e991540fd5d719becc"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_f4a419f2d0c9497fba74b987f62a6e4d",
-        "date": "2026-12-07",
-        "time": "18:00",
-        "status": "18:00",
-        "league": "波兰甲级联赛",
-        "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
-        "season": "2026/2027",
-        "home": {
-          "name": "维斯瓦普沃",
-          "team_id": "ast_e258b9347f564406b4561d953601e8ed"
-        },
-        "away": {
-          "name": "弗罗茨瓦夫斯拉斯克",
-          "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc"
         },
         "venue": ""
       }
@@ -15569,13 +15554,13 @@
     }
   },
   "stats": {
-    "matches_completed": 150,
-    "total_goals": 438,
-    "avg_goals_per_match": 2.92,
-    "home_wins": 72,
+    "matches_completed": 151,
+    "total_goals": 439,
+    "avg_goals_per_match": 2.91,
+    "home_wins": 73,
     "draws": 32,
     "away_wins": 46,
-    "home_win_pct": 48.0,
+    "home_win_pct": 48.3,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -16385,7 +16370,7 @@
     "teams_all_time": 38,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 12
+    "upcoming_matches": 11
   },
-  "updated_at": "2026/12/07"
+  "updated_at": "2026/12/08"
 }

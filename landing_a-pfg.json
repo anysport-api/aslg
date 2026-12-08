@@ -226,6 +226,20 @@
     "en": [
       {
         "position": 1,
+        "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
+        "team": "Ludogorets",
+        "played": 16,
+        "wins": 12,
+        "draws": 3,
+        "losses": 1,
+        "goals_for": 32,
+        "goals_against": 11,
+        "goal_difference": 21,
+        "points": 39,
+        "form": "WWWDW"
+      },
+      {
+        "position": 2,
         "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
         "team": "CSKA Sofia",
         "played": 16,
@@ -237,20 +251,6 @@
         "goal_difference": 24,
         "points": 38,
         "form": "WDWDW"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
-        "team": "Ludogorets",
-        "played": 15,
-        "wins": 11,
-        "draws": 3,
-        "losses": 1,
-        "goals_for": 28,
-        "goals_against": 11,
-        "goal_difference": 17,
-        "points": 36,
-        "form": "WWDWL"
       },
       {
         "position": 3,
@@ -340,15 +340,15 @@
         "position": 9,
         "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
         "team": "Cherno More",
-        "played": 16,
+        "played": 17,
         "wins": 4,
         "draws": 5,
-        "losses": 7,
+        "losses": 8,
         "goals_for": 18,
-        "goals_against": 24,
-        "goal_difference": -6,
+        "goals_against": 28,
+        "goal_difference": -10,
         "points": 17,
-        "form": "WDDWW"
+        "form": "LWDDW"
       },
       {
         "position": 10,
@@ -424,6 +424,21 @@
     "zh": [
       {
         "position": 1,
+        "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
+        "team": "卢多戈雷茨",
+        "played": 16,
+        "wins": 12,
+        "draws": 3,
+        "losses": 1,
+        "goals_for": 32,
+        "goals_against": 11,
+        "goal_difference": 21,
+        "points": 39,
+        "form": "WWWDW",
+        "form_label": "胜胜胜平胜"
+      },
+      {
+        "position": 2,
         "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
         "team": "索非亚中央陆军",
         "played": 16,
@@ -436,21 +451,6 @@
         "points": 38,
         "form": "WDWDW",
         "form_label": "胜平胜平胜"
-      },
-      {
-        "position": 2,
-        "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
-        "team": "卢多戈雷茨",
-        "played": 15,
-        "wins": 11,
-        "draws": 3,
-        "losses": 1,
-        "goals_for": 28,
-        "goals_against": 11,
-        "goal_difference": 17,
-        "points": 36,
-        "form": "WWDWL",
-        "form_label": "胜胜平胜负"
       },
       {
         "position": 3,
@@ -546,16 +546,16 @@
         "position": 9,
         "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906",
         "team": "切尔诺莫雷",
-        "played": 16,
+        "played": 17,
         "wins": 4,
         "draws": 5,
-        "losses": 7,
+        "losses": 8,
         "goals_for": 18,
-        "goals_against": 24,
-        "goal_difference": -6,
+        "goals_against": 28,
+        "goal_difference": -10,
         "points": 17,
-        "form": "WDDWW",
-        "form_label": "胜平平胜胜"
+        "form": "LWDDW",
+        "form_label": "负胜平平胜"
       },
       {
         "position": 10,
@@ -4321,7 +4321,7 @@
         "match_id": "as_fa1782a90188418cb78b90d2b541223e",
         "date": "2026-12-07",
         "time": "16:00",
-        "status": "16:00",
+        "status": "FT",
         "league": "保加利亚甲级联赛",
         "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
         "season": "2026/2027",
@@ -4333,7 +4333,10 @@
           "name": "切尔诺莫雷",
           "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906"
         },
-        "venue": ""
+        "ht_score": "4-0",
+        "reg_score": "4-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_235a7d92d5e74299be48cfa409308afd",
@@ -4353,7 +4356,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "0-1",
-        "venue": "",
+        "venue": "阿尔达竞技场",
         "status_label": "完场"
       },
       {
@@ -4374,7 +4377,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "1-1",
-        "venue": "",
+        "venue": "Hristo Bonev",
         "status_label": "完场"
       },
       {
@@ -4395,7 +4398,7 @@
         },
         "ht_score": "0-1",
         "reg_score": "0-2",
-        "venue": "",
+        "venue": "斯巴达克体育场",
         "status_label": "完场"
       },
       {
@@ -4416,7 +4419,7 @@
         },
         "ht_score": "1-1",
         "reg_score": "2-3",
-        "venue": "",
+        "venue": "Bistritsa Stadium",
         "status_label": "完场"
       },
       {
@@ -4437,7 +4440,7 @@
         },
         "ht_score": "1-0",
         "reg_score": "1-0",
-        "venue": "",
+        "venue": "Stadion Balgarska Armia",
         "status_label": "完场"
       },
       {
@@ -6808,26 +6811,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_fa1782a90188418cb78b90d2b541223e",
-        "date": "2026-12-07",
-        "time": "16:00",
-        "status": "16:00",
-        "league": "保加利亚甲级联赛",
-        "league_id": "asl_aa3f1a09069a45a0bbfc8a29e542f12d",
-        "season": "2026/2027",
-        "home": {
-          "name": "卢多戈雷茨",
-          "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba"
-        },
-        "away": {
-          "name": "切尔诺莫雷",
-          "team_id": "ast_8fd5c3a8059a4ae685c2d2d84f5d2906"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -12241,13 +12225,13 @@
     }
   },
   "stats": {
-    "matches_completed": 115,
-    "total_goals": 298,
-    "avg_goals_per_match": 2.59,
-    "home_wins": 48,
+    "matches_completed": 116,
+    "total_goals": 302,
+    "avg_goals_per_match": 2.6,
+    "home_wins": 49,
     "draws": 32,
     "away_wins": 35,
-    "home_win_pct": 41.7,
+    "home_win_pct": 42.2,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -12273,8 +12257,8 @@
       }
     },
     "leader": {
-      "team": "CSKA Sofia",
-      "points": 38,
+      "team": "Ludogorets",
+      "points": 39,
       "played": 16
     }
   },
@@ -12370,6 +12354,20 @@
         "data": [
           {
             "position": 1,
+            "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
+            "team": "Ludogorets",
+            "played": 16,
+            "wins": 12,
+            "draws": 3,
+            "losses": 1,
+            "goals_for": 32,
+            "goals_against": 11,
+            "goal_difference": 21,
+            "points": 39,
+            "form": "WWWDW"
+          },
+          {
+            "position": 2,
             "team_id": "ast_df3e40b9c91d47bc9e138e020d0964b9",
             "team": "CSKA Sofia",
             "played": 16,
@@ -12381,20 +12379,6 @@
             "goal_difference": 24,
             "points": 38,
             "form": "WDWDW"
-          },
-          {
-            "position": 2,
-            "team_id": "ast_7b25ad97c5de43679bf444196dfd98ba",
-            "team": "Ludogorets",
-            "played": 15,
-            "wins": 11,
-            "draws": 3,
-            "losses": 1,
-            "goals_for": 28,
-            "goals_against": 11,
-            "goal_difference": 17,
-            "points": 36,
-            "form": "WWDWL"
           },
           {
             "position": 3,
@@ -13045,7 +13029,7 @@
     "teams_all_time": 48,
     "standings_rows_current": 14,
     "matches_current_season": 182,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/07"
+  "updated_at": "2026/12/08"
 }

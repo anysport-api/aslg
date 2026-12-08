@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_1dca488a7fb54b3d9f328b6843d6acdb",
@@ -794,6 +794,44 @@
     "season": "2026",
     "matches": [
       {
+        "match_id": "as_9b697f39a3844357aa2c0dbc75607b55",
+        "date": "2026-12-19",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "阿根廷B级联赛",
+        "league_id": "asl_1dca488a7fb54b3d9f328b6843d6acdb",
+        "season": "2026",
+        "home": {
+          "name": "阿森纳",
+          "team_id": "ast_7d6782adfbd44dbab1eb965acfcc2e14"
+        },
+        "away": {
+          "name": "卡米奥内罗斯体育",
+          "team_id": "ast_3cb8199a748b435e8636ae251882e8c2"
+        },
+        "ht_score": "-",
+        "venue": "胡里奥·温贝托·格罗多纳体育场",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_8676bb2e90b84ad2a2ab5ac5238d1a0f",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "status": "21:00",
+        "league": "阿根廷B级联赛",
+        "league_id": "asl_1dca488a7fb54b3d9f328b6843d6acdb",
+        "season": "2026",
+        "home": {
+          "name": "卡米奥内罗斯体育",
+          "team_id": "ast_3cb8199a748b435e8636ae251882e8c2"
+        },
+        "away": {
+          "name": "阿森纳",
+          "team_id": "ast_7d6782adfbd44dbab1eb965acfcc2e14"
+        },
+        "venue": ""
+      },
+      {
         "match_id": "as_dd227b5037f64e1d8098ca14f6842b90",
         "date": "2026-12-06",
         "time": "20:00",
@@ -810,10 +848,10 @@
           "team_id": "ast_09be9f0197a645d7b589767c46229648"
         },
         "ht_score": "0-0",
-        "reg_score": "0-0",
+        "reg_score": "1-0",
         "et_score": "0-0",
         "penalty_score": "4-3",
-        "venue": "",
+        "venue": "胡里奥·温贝托·格罗多纳体育场",
         "status_label": "点球决胜"
       },
       {
@@ -834,7 +872,7 @@
         },
         "ht_score": "1-0",
         "reg_score": "1-1",
-        "venue": "",
+        "venue": "Estadio de Talleres de Remedios de Escalada",
         "status_label": "完场"
       },
       {
@@ -10752,7 +10790,46 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "match_id": "as_9b697f39a3844357aa2c0dbc75607b55",
+        "date": "2026-12-19",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "阿根廷B级联赛",
+        "league_id": "asl_1dca488a7fb54b3d9f328b6843d6acdb",
+        "season": "2026",
+        "home": {
+          "name": "阿森纳",
+          "team_id": "ast_7d6782adfbd44dbab1eb965acfcc2e14"
+        },
+        "away": {
+          "name": "卡米奥内罗斯体育",
+          "team_id": "ast_3cb8199a748b435e8636ae251882e8c2"
+        },
+        "ht_score": "-",
+        "venue": "胡里奥·温贝托·格罗多纳体育场",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_8676bb2e90b84ad2a2ab5ac5238d1a0f",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "status": "21:00",
+        "league": "阿根廷B级联赛",
+        "league_id": "asl_1dca488a7fb54b3d9f328b6843d6acdb",
+        "season": "2026",
+        "home": {
+          "name": "卡米奥内罗斯体育",
+          "team_id": "ast_3cb8199a748b435e8636ae251882e8c2"
+        },
+        "away": {
+          "name": "阿森纳",
+          "team_id": "ast_7d6782adfbd44dbab1eb965acfcc2e14"
+        },
+        "venue": ""
+      }
+    ]
   },
   "champions": [
     {
@@ -13274,12 +13351,12 @@
   },
   "stats": {
     "matches_completed": 474,
-    "total_goals": 943,
+    "total_goals": 944,
     "avg_goals_per_match": 1.99,
-    "home_wins": 182,
-    "draws": 157,
+    "home_wins": 183,
+    "draws": 156,
     "away_wins": 135,
-    "home_win_pct": 38.4,
+    "home_win_pct": 38.6,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -14076,8 +14153,8 @@
     "distinct_title_holders": 7,
     "teams_all_time": 40,
     "standings_rows_current": 22,
-    "matches_current_season": 474,
-    "upcoming_matches": 0
+    "matches_current_season": 476,
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/12/07"
+  "updated_at": "2026/12/08"
 }

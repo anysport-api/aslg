@@ -6512,26 +6512,6 @@
         "status_label": "未开赛"
       },
       {
-        "match_id": "as_e8cc3e85a2c94e149abab8bbe0a24fe7",
-        "date": "2026-12-10",
-        "time": "13:00",
-        "status": "Not Started",
-        "league": "乌干达超级联赛",
-        "league_id": "asl_f00efb76af4c4a1792599255798cba90",
-        "season": "2026/2027",
-        "home": {
-          "name": "姆巴拉拉城",
-          "team_id": "ast_f2034448d72d43b9a3a6b3577898ed23"
-        },
-        "away": {
-          "name": "快递",
-          "team_id": "ast_9461b677d1b549b582fbc088bd932bbc"
-        },
-        "ht_score": "-",
-        "venue": "Rwamwanja stadium",
-        "status_label": "未开赛"
-      },
-      {
         "match_id": "as_788f4a8e2c454e58b6a369a7bbf34a9b",
         "date": "2026-12-10",
         "time": "13:00",
@@ -6592,6 +6572,26 @@
         "status_label": "未开赛"
       },
       {
+        "match_id": "as_e8cc3e85a2c94e149abab8bbe0a24fe7",
+        "date": "2026-12-09",
+        "time": "13:00",
+        "status": "Not Started",
+        "league": "乌干达超级联赛",
+        "league_id": "asl_f00efb76af4c4a1792599255798cba90",
+        "season": "2026/2027",
+        "home": {
+          "name": "姆巴拉拉城",
+          "team_id": "ast_f2034448d72d43b9a3a6b3577898ed23"
+        },
+        "away": {
+          "name": "快递",
+          "team_id": "ast_9461b677d1b549b582fbc088bd932bbc"
+        },
+        "ht_score": "-",
+        "venue": "Rwamwanja stadium",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_2772d698bbd3406b9769cdefebe1a03b",
         "date": "2026-12-09",
         "time": "17:00",
@@ -6635,7 +6635,7 @@
         "match_id": "as_a10ad8a514f64506b9900f6abbef42ca",
         "date": "2026-12-08",
         "time": "13:00",
-        "status": "Not Started",
+        "status": "HT",
         "league": "乌干达超级联赛",
         "league_id": "asl_f00efb76af4c4a1792599255798cba90",
         "season": "2026/2027",
@@ -6647,15 +6647,16 @@
           "name": "NEC足球俱乐部",
           "team_id": "ast_42dbe38e16134ba6939bfe3da429dd31"
         },
-        "ht_score": "-",
-        "venue": "Mutesa II Stadium",
-        "status_label": "未开赛"
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "中场"
       },
       {
         "match_id": "as_45d04112379841e9b56c3715c2570faa",
         "date": "2026-12-08",
         "time": "13:00",
-        "status": "Not Started",
+        "status": "HT",
         "league": "乌干达超级联赛",
         "league_id": "asl_f00efb76af4c4a1792599255798cba90",
         "season": "2026/2027",
@@ -6667,27 +6668,10 @@
           "name": "Ntugasaze",
           "team_id": "ast_6f76356ca8944d29ac5462e0b2cf21b4"
         },
-        "ht_score": "-",
-        "venue": "Rwamwanja stadium",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_3acb26c8126942cbafc9cfa48f3361d3",
-        "date": "2026-12-07",
-        "time": "13:00",
-        "status": "13:00",
-        "league": "乌干达超级联赛",
-        "league_id": "asl_f00efb76af4c4a1792599255798cba90",
-        "season": "2026/2027",
-        "home": {
-          "name": "基塔拉",
-          "team_id": "ast_8f38957ffa804581b31817933a0d1929"
-        },
-        "away": {
-          "name": "姆巴拉拉城",
-          "team_id": "ast_f2034448d72d43b9a3a6b3577898ed23"
-        },
-        "venue": ""
+        "ht_score": "1-2",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "中场"
       }
     ]
   },
@@ -9553,7 +9537,7 @@
     "teams_all_time": 31,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 37
+    "upcoming_matches": 36
   },
-  "updated_at": "2026/12/07"
+  "updated_at": "2026/12/08"
 }
