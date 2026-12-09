@@ -568,8 +568,8 @@
       {
         "match_id": "as_99e6bb6824d5436ebd36f29a55dd2c03",
         "date": "2026-12-16",
-        "time": "08:00",
-        "status": "Not Started",
+        "time": "14:00",
+        "status": "14:00",
         "league": "格鲁吉亚Umaglesi Liga",
         "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
         "season": "2026",
@@ -581,15 +581,13 @@
           "name": "加格拉",
           "team_id": "ast_5925a1faa533405b82ad3cbd23fe06db"
         },
-        "ht_score": "-",
-        "venue": "Sartichala Central Stadium",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_24e8d35fcfaa446cb3c5225d58680dbc",
         "date": "2026-12-13",
-        "time": "08:00",
-        "status": "08:00",
+        "time": "14:00",
+        "status": "14:00",
         "league": "格鲁吉亚Umaglesi Liga",
         "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
         "season": "2026",
@@ -607,7 +605,7 @@
         "match_id": "as_43417b488d6f48c68d08960e6e3c03e0",
         "date": "2026-12-08",
         "time": "14:00",
-        "status": "14:00",
+        "status": "FT",
         "league": "格鲁吉亚Umaglesi Liga",
         "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
         "season": "2026",
@@ -619,13 +617,16 @@
           "name": "斯帕埃里",
           "team_id": "ast_548bc041bb4d4ca2a5c8e898af9108f0"
         },
-        "venue": ""
+        "ht_score": "1-2",
+        "reg_score": "2-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_5790b46f200542a5af40665cc11f2b24",
         "date": "2026-12-08",
         "time": "15:00",
-        "status": "15:00",
+        "status": "FT",
         "league": "格鲁吉亚Umaglesi Liga",
         "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
         "season": "2026",
@@ -637,7 +638,10 @@
           "name": "什图尔米",
           "team_id": "ast_9d65846d745f4b45bfcf6b1fe5405aa8"
         },
-        "venue": ""
+        "ht_score": "3-0",
+        "reg_score": "3-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_d28002d0a3ec45fab8ebd1486586cded",
@@ -4424,74 +4428,36 @@
       {
         "match_id": "as_99e6bb6824d5436ebd36f29a55dd2c03",
         "date": "2026-12-16",
-        "time": "08:00",
-        "status": "Not Started",
-        "league": "格鲁吉亚Umaglesi Liga",
-        "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
-        "season": "2026",
-        "home": {
-          "name": "什图尔米",
-          "team_id": "ast_9d65846d745f4b45bfcf6b1fe5405aa8"
-        },
-        "away": {
-          "name": "加格拉",
-          "team_id": "ast_5925a1faa533405b82ad3cbd23fe06db"
-        },
-        "ht_score": "-",
-        "venue": "Sartichala Central Stadium",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_24e8d35fcfaa446cb3c5225d58680dbc",
-        "date": "2026-12-13",
-        "time": "08:00",
-        "status": "08:00",
-        "league": "格鲁吉亚Umaglesi Liga",
-        "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
-        "season": "2026",
-        "home": {
-          "name": "斯帕埃里",
-          "team_id": "ast_548bc041bb4d4ca2a5c8e898af9108f0"
-        },
-        "away": {
-          "name": "萨姆特雷迪亚",
-          "team_id": "ast_634f99dd4f51422e99c132fda49b4410"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_5790b46f200542a5af40665cc11f2b24",
-        "date": "2026-12-08",
-        "time": "15:00",
-        "status": "15:00",
-        "league": "格鲁吉亚Umaglesi Liga",
-        "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
-        "season": "2026",
-        "home": {
-          "name": "加格拉",
-          "team_id": "ast_5925a1faa533405b82ad3cbd23fe06db"
-        },
-        "away": {
-          "name": "什图尔米",
-          "team_id": "ast_9d65846d745f4b45bfcf6b1fe5405aa8"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_43417b488d6f48c68d08960e6e3c03e0",
-        "date": "2026-12-08",
         "time": "14:00",
         "status": "14:00",
         "league": "格鲁吉亚Umaglesi Liga",
         "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
         "season": "2026",
         "home": {
-          "name": "萨姆特雷迪亚",
-          "team_id": "ast_634f99dd4f51422e99c132fda49b4410"
+          "name": "什图尔米",
+          "team_id": "ast_9d65846d745f4b45bfcf6b1fe5405aa8"
         },
         "away": {
+          "name": "加格拉",
+          "team_id": "ast_5925a1faa533405b82ad3cbd23fe06db"
+        },
+        "venue": ""
+      },
+      {
+        "match_id": "as_24e8d35fcfaa446cb3c5225d58680dbc",
+        "date": "2026-12-13",
+        "time": "14:00",
+        "status": "14:00",
+        "league": "格鲁吉亚Umaglesi Liga",
+        "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
+        "season": "2026",
+        "home": {
           "name": "斯帕埃里",
           "team_id": "ast_548bc041bb4d4ca2a5c8e898af9108f0"
+        },
+        "away": {
+          "name": "萨姆特雷迪亚",
+          "team_id": "ast_634f99dd4f51422e99c132fda49b4410"
         },
         "venue": ""
       }
@@ -7066,13 +7032,13 @@
     }
   },
   "stats": {
-    "matches_completed": 180,
-    "total_goals": 485,
-    "avg_goals_per_match": 2.69,
-    "home_wins": 75,
+    "matches_completed": 182,
+    "total_goals": 493,
+    "avg_goals_per_match": 2.71,
+    "home_wins": 76,
     "draws": 49,
-    "away_wins": 56,
-    "home_win_pct": 41.7,
+    "away_wins": 57,
+    "home_win_pct": 41.8,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -7870,7 +7836,7 @@
     "teams_all_time": 26,
     "standings_rows_current": 10,
     "matches_current_season": 184,
-    "upcoming_matches": 4
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/09"
 }

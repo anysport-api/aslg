@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
@@ -635,7 +635,7 @@
         "match_id": "as_72fb2b100495482ba8d330493fdf01ab",
         "date": "2026-12-09",
         "time": "10:00",
-        "status": "10:00",
+        "status": "FT",
         "league": "乌兹别克斯坦Oliy Liga",
         "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
         "season": "2026",
@@ -647,7 +647,10 @@
           "name": "布纽德科尔",
           "team_id": "ast_8dd53582da4549eab8b50427784dda97"
         },
-        "venue": ""
+        "ht_score": "0-2",
+        "reg_score": "0-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_a9bd54ad9c844958a210255fc1cd1128",
@@ -5737,7 +5740,7 @@
         "match_id": "as_72fb2b100495482ba8d330493fdf01ab",
         "date": "2026-12-09",
         "time": "10:00",
-        "status": "10:00",
+        "status": "FT",
         "league": "乌兹别克斯坦Oliy Liga",
         "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
         "season": "2026",
@@ -5749,7 +5752,10 @@
           "name": "布纽德科尔",
           "team_id": "ast_8dd53582da4549eab8b50427784dda97"
         },
-        "venue": ""
+        "ht_score": "0-2",
+        "reg_score": "0-2",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -7633,13 +7639,13 @@
     }
   },
   "stats": {
-    "matches_completed": 242,
-    "total_goals": 636,
+    "matches_completed": 243,
+    "total_goals": 638,
     "avg_goals_per_match": 2.63,
     "home_wins": 102,
     "draws": 55,
-    "away_wins": 85,
-    "home_win_pct": 42.1,
+    "away_wins": 86,
+    "home_win_pct": 42.0,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -8439,5 +8445,5 @@
     "matches_current_season": 243,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/09"
 }

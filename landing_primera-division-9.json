@@ -3119,7 +3119,7 @@
         "match_id": "as_1c95e18b34ba4584971a720cdcc496b2",
         "date": "2026-12-08",
         "time": "23:00",
-        "status": "23:00",
+        "status": "FT",
         "league": "秘鲁甲级联赛",
         "league_id": "asl_4b04d7a821fd40dfaaa9053c24929f9b",
         "season": "2026",
@@ -3131,7 +3131,10 @@
           "name": "阿利安萨利马",
           "team_id": "ast_f26de23628014607a355311be3e4723a"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_349688c9f4e644099fdc4f6ee299a9c4",
@@ -9620,24 +9623,6 @@
           "team_id": "ast_edb7d3d8538946b68c5810c45c96b0f1"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_1c95e18b34ba4584971a720cdcc496b2",
-        "date": "2026-12-08",
-        "time": "23:00",
-        "status": "23:00",
-        "league": "秘鲁甲级联赛",
-        "league_id": "asl_4b04d7a821fd40dfaaa9053c24929f9b",
-        "season": "2026",
-        "home": {
-          "name": "大学生队",
-          "team_id": "ast_edb7d3d8538946b68c5810c45c96b0f1"
-        },
-        "away": {
-          "name": "阿利安萨利马",
-          "team_id": "ast_f26de23628014607a355311be3e4723a"
-        },
-        "venue": ""
       }
     ]
   },
@@ -15102,13 +15087,13 @@
     }
   },
   "stats": {
-    "matches_completed": 308,
-    "total_goals": 873,
+    "matches_completed": 309,
+    "total_goals": 874,
     "avg_goals_per_match": 2.83,
     "home_wins": 159,
     "draws": 77,
-    "away_wins": 72,
-    "home_win_pct": 51.6,
+    "away_wins": 73,
+    "home_win_pct": 51.5,
     "biggest_win": {
       "margin": 8,
       "match": {
@@ -15913,7 +15898,7 @@
     "teams_all_time": 48,
     "standings_rows_current": 18,
     "matches_current_season": 310,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/09"
 }

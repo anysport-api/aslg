@@ -2127,7 +2127,7 @@
         "match_id": "as_4743e542e82841edab6b012d909d703d",
         "date": "2026-12-09",
         "time": "10:00",
-        "status": "10:00",
+        "status": "FT",
         "league": "中华台北足球超级联赛",
         "league_id": "asl_cb27dcdb1745422e87d148fcf145affc",
         "season": "2026/2027",
@@ -2139,13 +2139,16 @@
           "name": "台湾钢铁",
           "team_id": "ast_8f41573a2ad24edfa07e0fe20f027724"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "4-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_8d5395af07bd486fb21af50296a9b588",
         "date": "2026-12-09",
         "time": "07:00",
-        "status": "07:00",
+        "status": "FT",
         "league": "中华台北足球超级联赛",
         "league_id": "asl_cb27dcdb1745422e87d148fcf145affc",
         "season": "2026/2027",
@@ -2157,7 +2160,10 @@
           "name": "Taipower",
           "team_id": "ast_d84a285c5b2340cc8b4ddf7fd704332d"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -3793,5 +3799,5 @@
     "matches_current_season": 84,
     "upcoming_matches": 6
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/09"
 }

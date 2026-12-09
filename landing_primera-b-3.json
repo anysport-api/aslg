@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_c610176969bf4912bab3d9f4874fb30f",
@@ -633,7 +633,7 @@
         "match_id": "as_e1bb7c61688a40c5bfdfa7dc106ff0ba",
         "date": "2026-12-08",
         "time": "22:45",
-        "status": "22:45",
+        "status": "FT",
         "league": "哥伦比亚B级联赛",
         "league_id": "asl_c610176969bf4912bab3d9f4874fb30f",
         "season": "2026",
@@ -645,7 +645,10 @@
           "name": "恩维加多",
           "team_id": "ast_0124bee95a3e42de9c45188b58cb0a12"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_425c11cabbcc4a6fbe81c862f4ae7634",
@@ -6801,26 +6804,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_e1bb7c61688a40c5bfdfa7dc106ff0ba",
-        "date": "2026-12-08",
-        "time": "22:45",
-        "status": "22:45",
-        "league": "哥伦比亚B级联赛",
-        "league_id": "asl_c610176969bf4912bab3d9f4874fb30f",
-        "season": "2026",
-        "home": {
-          "name": "卡塔赫纳",
-          "team_id": "ast_3560427e4dc34e6c9278a287e0074a54"
-        },
-        "away": {
-          "name": "恩维加多",
-          "team_id": "ast_0124bee95a3e42de9c45188b58cb0a12"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -11383,13 +11367,13 @@
     }
   },
   "stats": {
-    "matches_completed": 293,
-    "total_goals": 641,
+    "matches_completed": 294,
+    "total_goals": 643,
     "avg_goals_per_match": 2.19,
-    "home_wins": 106,
+    "home_wins": 107,
     "draws": 95,
     "away_wins": 92,
-    "home_win_pct": 36.2,
+    "home_win_pct": 36.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -12187,7 +12171,7 @@
     "teams_all_time": 34,
     "standings_rows_current": 16,
     "matches_current_season": 294,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/09"
 }

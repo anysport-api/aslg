@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026-2027",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
@@ -238,6 +238,7 @@
       },
       {
         "position": 7,
+        "team_id": "ast_657001f610c14f49b5af5e28679a27cc",
         "team": "San Marcos",
         "played": 18,
         "wins": 5,
@@ -385,7 +386,8 @@
       },
       {
         "position": 7,
-        "team": "阿帕雷西达",
+        "team_id": "ast_657001f610c14f49b5af5e28679a27cc",
+        "team": "圣马尔科斯",
         "played": 18,
         "wins": 5,
         "draws": 3,
@@ -461,6 +463,24 @@
   "fixtures": {
     "season": "2026-2027",
     "matches": [
+      {
+        "match_id": "as_c1bafe9ef0544bfbb5e711829f81c2af",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "status": "21:00",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "皇家埃斯特利",
+          "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
+        },
+        "away": {
+          "name": "马那瓜FC",
+          "team_id": "ast_39a118c6f38341a2b820af1bfb4d1d60"
+        },
+        "venue": ""
+      },
       {
         "match_id": "as_f3fe02b73bad45f684cd26cb5c8bca48",
         "date": "2026-12-07",
@@ -2478,7 +2498,26 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "match_id": "as_c1bafe9ef0544bfbb5e711829f81c2af",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "status": "21:00",
+        "league": "尼加拉瓜甲级联赛",
+        "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
+        "season": "2026/2027",
+        "home": {
+          "name": "皇家埃斯特利",
+          "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
+        },
+        "away": {
+          "name": "马那瓜FC",
+          "team_id": "ast_39a118c6f38341a2b820af1bfb4d1d60"
+        },
+        "venue": ""
+      }
+    ]
   },
   "champions": [
     {
@@ -4811,8 +4850,8 @@
     "distinct_title_holders": 4,
     "teams_all_time": 17,
     "standings_rows_current": 10,
-    "matches_current_season": 96,
-    "upcoming_matches": 0
+    "matches_current_season": 97,
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/09"
 }

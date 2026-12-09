@@ -8256,8 +8256,8 @@
       {
         "match_id": "as_a78edf275a7443feabd3f50986a7af02",
         "date": "2026-12-13",
-        "time": "11:00",
-        "status": "11:00",
+        "time": "16:00",
+        "status": "Postp.",
         "league": "乌克兰超级联赛",
         "league_id": "asl_7e961caa8b8848eebbf7bce61f4650cc",
         "season": "2026/2027",
@@ -8269,7 +8269,8 @@
           "name": "基辅迪纳摩",
           "team_id": "ast_28df9a19287540d7a292511d5507637b"
         },
-        "venue": ""
+        "venue": "",
+        "status_label": "延期"
       },
       {
         "match_id": "as_44fc33fe5cfc406499e29bcf9d9823f4",
@@ -8326,10 +8327,31 @@
         "venue": ""
       },
       {
+        "match_id": "as_3fcfb8c7a9a54c198c30f0574c084cd8",
+        "date": "2026-12-09",
+        "time": "11:00",
+        "status": "FT",
+        "league": "乌克兰超级联赛",
+        "league_id": "asl_7e961caa8b8848eebbf7bce61f4650cc",
+        "season": "2026/2027",
+        "home": {
+          "name": "梅塔利斯特1925",
+          "team_id": "ast_b8852efbe00942fbb03e767980c34b5b"
+        },
+        "away": {
+          "name": "卡尔帕提利维夫",
+          "team_id": "ast_e779e6a26e8b4d3d8f5a0c962accebd8"
+        },
+        "ht_score": "1-2",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
+      },
+      {
         "match_id": "as_cda735efc1304ce99661b836c98bfec8",
         "date": "2026-12-09",
         "time": "11:00",
-        "status": "11:00",
+        "status": "FT",
         "league": "乌克兰超级联赛",
         "league_id": "asl_7e961caa8b8848eebbf7bce61f4650cc",
         "season": "2026/2027",
@@ -8341,7 +8363,31 @@
           "name": "波利西亚·日托米尔",
           "team_id": "ast_410e7ed9a4ce45e793ba8f1c00cc879c"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
+      },
+      {
+        "match_id": "as_af2e73719fa44c3093e998b6a208dce4",
+        "date": "2026-12-09",
+        "time": "11:00",
+        "status": "FT",
+        "league": "乌克兰超级联赛",
+        "league_id": "asl_7e961caa8b8848eebbf7bce61f4650cc",
+        "season": "2026/2027",
+        "home": {
+          "name": "奥博隆",
+          "team_id": "ast_48d9ab5ad0ba4a5091a72198f51c892b"
+        },
+        "away": {
+          "name": "克里维巴斯",
+          "team_id": "ast_f8db996d0ba4480a9535b25b131a3473"
+        },
+        "ht_score": "1-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -14604,7 +14650,7 @@
     "teams_all_time": 45,
     "standings_rows_current": 16,
     "matches_current_season": 244,
-    "upcoming_matches": 9
+    "upcoming_matches": 11
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/09"
 }

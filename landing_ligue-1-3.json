@@ -657,6 +657,14 @@
         },
         {
           "rank": 3,
+          "player_id": "asp_f22b3ef16d51417e8966562f55be98dd",
+          "player_name": "M. Rahmani",
+          "team_id": "ast_2d5dd503af114b8baf45cd64235e5206",
+          "team_name": "Zarzis",
+          "value": 6
+        },
+        {
+          "rank": 3,
           "player_id": "asp_54beaaaf5c144602be0dc5588fd5c44e",
           "player_name": "H. Baccar",
           "team_id": "ast_a001c0a61a81450092785cd8434de7b6",
@@ -677,14 +685,6 @@
           "player_name": "A. Ouled Behi",
           "team_id": "ast_c2bb8d6aeddd48d2a48d4eca072e63f7",
           "team_name": "Metlaoui",
-          "value": 6
-        },
-        {
-          "rank": 3,
-          "player_id": "asp_f22b3ef16d51417e8966562f55be98dd",
-          "player_name": "M. Rahmani",
-          "team_id": "ast_2d5dd503af114b8baf45cd64235e5206",
-          "team_name": "Zarzis",
           "value": 6
         },
         {
@@ -819,6 +819,14 @@
         },
         {
           "rank": 3,
+          "player_id": "asp_f22b3ef16d51417e8966562f55be98dd",
+          "player_name": "莫门·拉赫曼尼",
+          "team_id": "ast_2d5dd503af114b8baf45cd64235e5206",
+          "team_name": "扎尔齐斯",
+          "value": 6
+        },
+        {
+          "rank": 3,
           "player_id": "asp_54beaaaf5c144602be0dc5588fd5c44e",
           "player_name": "希切姆·巴卡尔",
           "team_id": "ast_a001c0a61a81450092785cd8434de7b6",
@@ -839,14 +847,6 @@
           "player_name": "艾哈迈德·乌莱德·贝希",
           "team_id": "ast_c2bb8d6aeddd48d2a48d4eca072e63f7",
           "team_name": "梅特拉乌伊",
-          "value": 6
-        },
-        {
-          "rank": 3,
-          "player_id": "asp_f22b3ef16d51417e8966562f55be98dd",
-          "player_name": "莫门·拉赫曼尼",
-          "team_id": "ast_2d5dd503af114b8baf45cd64235e5206",
-          "team_name": "扎尔齐斯",
           "value": 6
         },
         {
@@ -6877,7 +6877,7 @@
         "match_id": "as_34a1e2e3f7be4d05acf4474d8ffcca8a",
         "date": "2026-12-09",
         "time": "13:00",
-        "status": "13:00",
+        "status": "90",
         "league": "突尼斯甲级联赛",
         "league_id": "asl_fc1b7ecd8ef04964ac640b817134add0",
         "season": "2026/2027",
@@ -6889,13 +6889,15 @@
           "name": "非洲俱乐部",
           "team_id": "ast_9e5749288153412491152dec99fe429d"
         },
+        "ht_score": "1-1",
+        "reg_score": "1-1",
         "venue": ""
       },
       {
         "match_id": "as_845a5d1ebd8b4b0f86ba00091b62a32f",
         "date": "2026-12-09",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "突尼斯甲级联赛",
         "league_id": "asl_fc1b7ecd8ef04964ac640b817134add0",
         "season": "2026/2027",
@@ -6907,7 +6909,10 @@
           "name": "哈马姆-苏斯",
           "team_id": "ast_5fc71acf845a42e0a5d12fbca015e822"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -9246,10 +9251,10 @@
           },
           {
             "rank": 3,
-            "player_id": "asp_54beaaaf5c144602be0dc5588fd5c44e",
-            "player_name": "H. Baccar",
-            "team_id": "ast_a001c0a61a81450092785cd8434de7b6",
-            "team_name": "CS Sfaxien",
+            "player_id": "asp_f22b3ef16d51417e8966562f55be98dd",
+            "player_name": "M. Rahmani",
+            "team_id": "ast_2d5dd503af114b8baf45cd64235e5206",
+            "team_name": "Zarzis",
             "value": 6
           }
         ],
@@ -9677,5 +9682,5 @@
     "matches_current_season": 240,
     "upcoming_matches": 46
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/09"
 }

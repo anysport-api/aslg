@@ -2433,6 +2433,46 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_00f366747db74002ad6bdcde1a3f9993",
+        "date": "2027-01-23",
+        "time": "14:00",
+        "status": "Not Started",
+        "league": "印度超级联赛",
+        "league_id": "asl_c9b548cce5dd48f78679d9ed8e8cdd7b",
+        "season": "2026/2027",
+        "home": {
+          "name": "喀拉拉蓝队",
+          "team_id": "ast_26dd361272824e7886f9f608c09745cc"
+        },
+        "away": {
+          "name": "莫亨巴根",
+          "team_id": "ast_31133e25b1c9459d829c2e77773dcbf2"
+        },
+        "ht_score": "-",
+        "venue": "贾瓦哈拉尔·尼赫鲁体育场",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_3f736ee57bbd4fde950ca502ba4980d9",
+        "date": "2027-01-23",
+        "time": "11:30",
+        "status": "Not Started",
+        "league": "印度超级联赛",
+        "league_id": "asl_c9b548cce5dd48f78679d9ed8e8cdd7b",
+        "season": "2026/2027",
+        "home": {
+          "name": "国际卡希",
+          "team_id": "ast_834094e3d4cd420cb5a9051293b7d547"
+        },
+        "away": {
+          "name": "班加罗尔FC",
+          "team_id": "ast_89d2138df0a4436ebcf61b64799a75a6"
+        },
+        "ht_score": "-",
+        "venue": "卡利亚尼体育场",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_40c116b46d524f4aa600639b8c49a1c6",
         "date": "2027-01-22",
         "time": "14:00",
@@ -2916,7 +2956,7 @@
         "match_id": "as_a007230334954f6f820132be73b62423",
         "date": "2026-12-16",
         "time": "14:00",
-        "status": "Not Started",
+        "status": "14:00",
         "league": "印度超级联赛",
         "league_id": "asl_c9b548cce5dd48f78679d9ed8e8cdd7b",
         "season": "2026/2027",
@@ -2928,15 +2968,13 @@
           "name": "德里",
           "team_id": "ast_0b85360416ba4ac2ac6e8f29a7b0d585"
         },
-        "ht_score": "-",
-        "venue": "卡灵加体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_0338d246b09e4b9ea5ecec255dee44d3",
         "date": "2026-12-16",
         "time": "11:30",
-        "status": "Not Started",
+        "status": "11:30",
         "league": "印度超级联赛",
         "league_id": "asl_c9b548cce5dd48f78679d9ed8e8cdd7b",
         "season": "2026/2027",
@@ -2948,9 +2986,7 @@
           "name": "国际卡希",
           "team_id": "ast_834094e3d4cd420cb5a9051293b7d547"
         },
-        "ht_score": "-",
-        "venue": "贾瓦哈拉尔·尼赫鲁体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_fe93db835c3445209e49d4cb06e52a3d",
@@ -3064,7 +3100,7 @@
         "match_id": "as_4747d70dde834aa89b117d512ff6c3ac",
         "date": "2026-12-09",
         "time": "14:00",
-        "status": "14:00",
+        "status": "57",
         "league": "印度超级联赛",
         "league_id": "asl_c9b548cce5dd48f78679d9ed8e8cdd7b",
         "season": "2026/2027",
@@ -3076,13 +3112,15 @@
           "name": "班加罗尔FC",
           "team_id": "ast_89d2138df0a4436ebcf61b64799a75a6"
         },
+        "ht_score": "0-1",
+        "reg_score": "0-1",
         "venue": ""
       },
       {
         "match_id": "as_9f2100515b884889a53ff42980acdbd4",
         "date": "2026-12-09",
         "time": "11:30",
-        "status": "11:30",
+        "status": "FT",
         "league": "印度超级联赛",
         "league_id": "asl_c9b548cce5dd48f78679d9ed8e8cdd7b",
         "season": "2026/2027",
@@ -3094,7 +3132,10 @@
           "name": "果阿FT",
           "team_id": "ast_5f245caef1ae473b81be5dec4651591a"
         },
-        "venue": ""
+        "ht_score": "1-3",
+        "reg_score": "3-5",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -5482,7 +5523,7 @@
     "teams_all_time": 18,
     "standings_rows_current": 14,
     "matches_current_season": 91,
-    "upcoming_matches": 34
+    "upcoming_matches": 36
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/09"
 }
