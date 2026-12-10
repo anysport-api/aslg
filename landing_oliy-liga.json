@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
@@ -631,6 +631,24 @@
   "fixtures": {
     "season": "2026",
     "matches": [
+      {
+        "match_id": "as_c3c341c469d04686b06d1d8220320e14",
+        "date": "2026-12-12",
+        "time": "10:00",
+        "status": "10:00",
+        "league": "乌兹别克斯坦Oliy Liga",
+        "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
+        "season": "2026",
+        "home": {
+          "name": "特尔梅兹苏尔洪",
+          "team_id": "ast_455f1d8b06e5453e8121baf47d8afc7c"
+        },
+        "away": {
+          "name": "奥林匹克-莫比乌斯",
+          "team_id": "ast_9617ff3314734d51a7cb89c45c2ccddd"
+        },
+        "venue": ""
+      },
       {
         "match_id": "as_72fb2b100495482ba8d330493fdf01ab",
         "date": "2026-12-09",
@@ -5737,10 +5755,10 @@
     ],
     "upcoming": [
       {
-        "match_id": "as_72fb2b100495482ba8d330493fdf01ab",
-        "date": "2026-12-09",
+        "match_id": "as_c3c341c469d04686b06d1d8220320e14",
+        "date": "2026-12-12",
         "time": "10:00",
-        "status": "FT",
+        "status": "10:00",
         "league": "乌兹别克斯坦Oliy Liga",
         "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
         "season": "2026",
@@ -5749,13 +5767,10 @@
           "team_id": "ast_455f1d8b06e5453e8121baf47d8afc7c"
         },
         "away": {
-          "name": "布纽德科尔",
-          "team_id": "ast_8dd53582da4549eab8b50427784dda97"
+          "name": "奥林匹克-莫比乌斯",
+          "team_id": "ast_9617ff3314734d51a7cb89c45c2ccddd"
         },
-        "ht_score": "0-2",
-        "reg_score": "0-2",
-        "venue": "",
-        "status_label": "完场"
+        "venue": ""
       }
     ]
   },
@@ -7636,6 +7651,9 @@
     },
     "ast_902c3f48e0974cdfa4f6bbf2c1959daa": {
       "en": "Turan"
+    },
+    "ast_9617ff3314734d51a7cb89c45c2ccddd": {
+      "en": "奥林匹克-莫比乌斯"
     }
   },
   "stats": {
@@ -8442,8 +8460,8 @@
     "distinct_title_holders": 3,
     "teams_all_time": 22,
     "standings_rows_current": 16,
-    "matches_current_season": 243,
+    "matches_current_season": 244,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/12/09"
+  "updated_at": "2026/12/10"
 }
