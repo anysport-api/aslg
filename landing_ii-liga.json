@@ -156,6 +156,20 @@
       },
       {
         "position": 2,
+        "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2",
+        "team": "Tychy",
+        "played": 18,
+        "wins": 10,
+        "draws": 6,
+        "losses": 2,
+        "goals_for": 26,
+        "goals_against": 12,
+        "goal_difference": 14,
+        "points": 36,
+        "form": "WLWWL"
+      },
+      {
+        "position": 3,
         "team_id": "ast_4d116fa5e8f84a4d9fa1ac90781a9e9f",
         "team": "Leczna",
         "played": 18,
@@ -167,20 +181,6 @@
         "goal_difference": 19,
         "points": 35,
         "form": "WLWWW"
-      },
-      {
-        "position": 3,
-        "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2",
-        "team": "Tychy",
-        "played": 17,
-        "wins": 9,
-        "draws": 6,
-        "losses": 2,
-        "goals_for": 24,
-        "goals_against": 12,
-        "goal_difference": 12,
-        "points": 33,
-        "form": "LWWLD"
       },
       {
         "position": 4,
@@ -228,15 +228,15 @@
         "position": 7,
         "team_id": "ast_a438016db7844fadb2d5ca0a925432d8",
         "team": "Zawisza",
-        "played": 17,
+        "played": 18,
         "wins": 8,
         "draws": 4,
-        "losses": 5,
+        "losses": 6,
         "goals_for": 32,
-        "goals_against": 25,
-        "goal_difference": 7,
+        "goals_against": 27,
+        "goal_difference": 5,
         "points": 28,
-        "form": "LWWWW"
+        "form": "LLWWW"
       },
       {
         "position": 8,
@@ -411,6 +411,21 @@
       },
       {
         "position": 2,
+        "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2",
+        "team": "蒂希",
+        "played": 18,
+        "wins": 10,
+        "draws": 6,
+        "losses": 2,
+        "goals_for": 26,
+        "goals_against": 12,
+        "goal_difference": 14,
+        "points": 36,
+        "form": "WLWWL",
+        "form_label": "胜负胜胜负"
+      },
+      {
+        "position": 3,
         "team_id": "ast_4d116fa5e8f84a4d9fa1ac90781a9e9f",
         "team": "莱赫兹纳",
         "played": 18,
@@ -423,21 +438,6 @@
         "points": 35,
         "form": "WLWWW",
         "form_label": "胜负胜胜胜"
-      },
-      {
-        "position": 3,
-        "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2",
-        "team": "蒂希",
-        "played": 17,
-        "wins": 9,
-        "draws": 6,
-        "losses": 2,
-        "goals_for": 24,
-        "goals_against": 12,
-        "goal_difference": 12,
-        "points": 33,
-        "form": "LWWLD",
-        "form_label": "负胜胜负平"
       },
       {
         "position": 4,
@@ -488,16 +488,16 @@
         "position": 7,
         "team_id": "ast_a438016db7844fadb2d5ca0a925432d8",
         "team": "扎维沙",
-        "played": 17,
+        "played": 18,
         "wins": 8,
         "draws": 4,
-        "losses": 5,
+        "losses": 6,
         "goals_for": 32,
-        "goals_against": 25,
-        "goal_difference": 7,
+        "goals_against": 27,
+        "goal_difference": 5,
         "points": 28,
-        "form": "LWWWW",
-        "form_label": "负胜胜胜胜"
+        "form": "LLWWW",
+        "form_label": "负负胜胜胜"
       },
       {
         "position": 8,
@@ -3447,7 +3447,7 @@
         "match_id": "as_2bad54327a8d4147bd98c6ddc43df19f",
         "date": "2026-12-10",
         "time": "17:00",
-        "status": "2",
+        "status": "FT",
         "league": "波兰乙级联赛",
         "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
         "season": "2026/2027",
@@ -3460,8 +3460,9 @@
           "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2"
         },
         "ht_score": "0-0",
-        "reg_score": "0-0",
-        "venue": ""
+        "reg_score": "0-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_e5fe5b54e6fd4e67afff8ffd8d0bfbe8",
@@ -6961,28 +6962,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_2bad54327a8d4147bd98c6ddc43df19f",
-        "date": "2026-12-10",
-        "time": "17:00",
-        "status": "2",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_883d37ac528b47a88b7842ecffaf0a67",
-        "season": "2026/2027",
-        "home": {
-          "name": "扎维沙",
-          "team_id": "ast_a438016db7844fadb2d5ca0a925432d8"
-        },
-        "away": {
-          "name": "蒂希",
-          "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2"
-        },
-        "ht_score": "0-0",
-        "reg_score": "0-0",
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -10014,11 +9994,11 @@
   },
   "stats": {
     "matches_completed": 163,
-    "total_goals": 483,
-    "avg_goals_per_match": 2.96,
+    "total_goals": 485,
+    "avg_goals_per_match": 2.98,
     "home_wins": 69,
-    "draws": 41,
-    "away_wins": 53,
+    "draws": 40,
+    "away_wins": 54,
     "home_win_pct": 42.3,
     "biggest_win": {
       "margin": 6,
@@ -10156,6 +10136,20 @@
           },
           {
             "position": 2,
+            "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2",
+            "team": "Tychy",
+            "played": 18,
+            "wins": 10,
+            "draws": 6,
+            "losses": 2,
+            "goals_for": 26,
+            "goals_against": 12,
+            "goal_difference": 14,
+            "points": 36,
+            "form": "WLWWL"
+          },
+          {
+            "position": 3,
             "team_id": "ast_4d116fa5e8f84a4d9fa1ac90781a9e9f",
             "team": "Leczna",
             "played": 18,
@@ -10167,20 +10161,6 @@
             "goal_difference": 19,
             "points": 35,
             "form": "WLWWW"
-          },
-          {
-            "position": 3,
-            "team_id": "ast_c6397805e7dd4d3490b3854edc1ec9c2",
-            "team": "Tychy",
-            "played": 17,
-            "wins": 9,
-            "draws": 6,
-            "losses": 2,
-            "goals_for": 24,
-            "goals_against": 12,
-            "goal_difference": 12,
-            "points": 33,
-            "form": "LWWLD"
           }
         ],
         "meta": {
@@ -10814,7 +10794,7 @@
     "teams_all_time": 72,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/10"
+  "updated_at": "2026/12/11"
 }

@@ -2339,7 +2339,7 @@
         "match_id": "as_66a8fcbeda334452b7518fa6ccd3dcd2",
         "date": "2026-12-11",
         "time": "02:00",
-        "status": "02:00",
+        "status": "FT",
         "league": "哥斯达黎加甲级联赛",
         "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
         "season": "2026/2027",
@@ -2351,7 +2351,10 @@
           "name": "卡塔吉内斯",
           "team_id": "ast_5747353634c4413e9a37ba92e6cd40d4"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_ab782072a9a24fe8b03b9eac35547cf6",
@@ -4644,7 +4647,7 @@
         "match_id": "as_66a8fcbeda334452b7518fa6ccd3dcd2",
         "date": "2026-12-11",
         "time": "02:00",
-        "status": "02:00",
+        "status": "FT",
         "league": "哥斯达黎加甲级联赛",
         "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
         "season": "2026/2027",
@@ -4656,26 +4659,8 @@
           "name": "卡塔吉内斯",
           "team_id": "ast_5747353634c4413e9a37ba92e6cd40d4"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_ab782072a9a24fe8b03b9eac35547cf6",
-        "date": "2026-12-10",
-        "time": "02:00",
-        "status": "FT",
-        "league": "哥斯达黎加甲级联赛",
-        "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
-        "season": "2026/2027",
-        "home": {
-          "name": "阿拉胡埃伦斯",
-          "team_id": "ast_362ecce906604e098df706316bc6ac47"
-        },
-        "away": {
-          "name": "萨普里萨",
-          "team_id": "ast_656ce94db2ed466f92549fb37713fdc2"
-        },
         "ht_score": "0-0",
-        "reg_score": "1-0",
+        "reg_score": "0-0",
         "venue": "",
         "status_label": "完场"
       }
@@ -9126,13 +9111,13 @@
     }
   },
   "stats": {
-    "matches_completed": 91,
+    "matches_completed": 92,
     "total_goals": 255,
-    "avg_goals_per_match": 2.8,
+    "avg_goals_per_match": 2.77,
     "home_wins": 44,
-    "draws": 18,
+    "draws": 19,
     "away_wins": 29,
-    "home_win_pct": 48.4,
+    "home_win_pct": 47.8,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -9930,7 +9915,7 @@
     "teams_all_time": 48,
     "standings_rows_current": 11,
     "matches_current_season": 191,
-    "upcoming_matches": 14
+    "upcoming_matches": 13
   },
-  "updated_at": "2026/12/10"
+  "updated_at": "2026/12/11"
 }

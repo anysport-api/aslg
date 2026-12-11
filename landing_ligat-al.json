@@ -6710,7 +6710,7 @@
         "match_id": "as_9f1ca9f697254891aba26347ea5f1afb",
         "date": "2026-12-18",
         "time": "12:00",
-        "status": "Not Started",
+        "status": "12:00",
         "league": "以色列超级联赛",
         "league_id": "asl_e0b9b9fc2fe34227a67b0c91b5fa7c92",
         "season": "2026/2027",
@@ -6722,9 +6722,7 @@
           "name": "哈普尔·佩塔赫提克瓦",
           "team_id": "ast_30b861c3977a444380a026e62e3d2f4d"
         },
-        "ht_score": "-",
-        "venue": "Teddy Stadium",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_79e34ad67e0749ef8f13a1286c93f350",
@@ -6838,7 +6836,7 @@
         "match_id": "as_157e26df06a741f09120bb2da5a806e0",
         "date": "2026-12-11",
         "time": "12:00",
-        "status": "12:00",
+        "status": "FT",
         "league": "以色列超级联赛",
         "league_id": "asl_e0b9b9fc2fe34227a67b0c91b5fa7c92",
         "season": "2026/2027",
@@ -6850,7 +6848,10 @@
           "name": "伊罗尼·提比里亚斯",
           "team_id": "ast_89d1da0efd8445d98d6f42fc03db3839"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "3-3",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -9707,5 +9708,5 @@
     "matches_current_season": 240,
     "upcoming_matches": 49
   },
-  "updated_at": "2026/12/09"
+  "updated_at": "2026/12/11"
 }

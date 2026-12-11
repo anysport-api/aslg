@@ -4709,6 +4709,46 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_3299bcce264945529d08087ada2ef8f5",
+        "date": "2027-01-24",
+        "time": "13:30",
+        "status": "Not Started",
+        "league": "阿塞拜疆超级联赛",
+        "league_id": "asl_4dccda6fe08f4d10b56adb277576a747",
+        "season": "2026/2027",
+        "home": {
+          "name": "图兰托夫兹",
+          "team_id": "ast_902c3f48e0974cdfa4f6bbf2c1959daa"
+        },
+        "away": {
+          "name": "萨法巴库",
+          "team_id": "ast_07852a34d7344ac3b9d32c5854680f18"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_0f5eab3b17324e0f8db7487e855f6da3",
+        "date": "2027-01-24",
+        "time": "11:00",
+        "status": "Not Started",
+        "league": "阿塞拜疆超级联赛",
+        "league_id": "asl_4dccda6fe08f4d10b56adb277576a747",
+        "season": "2026/2027",
+        "home": {
+          "name": "卡拉巴赫",
+          "team_id": "ast_650e01c50e3945b7aae3d218136daa9a"
+        },
+        "away": {
+          "name": "伊米斯利FK",
+          "team_id": "ast_f46e65c39b784f679624adb6d0eb66ee"
+        },
+        "ht_score": "-",
+        "venue": "Tofiq Bahramov Stadium",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_e5547b8eccc84a7fbc5dd64db58c4abf",
         "date": "2027-01-23",
         "time": "10:00",
@@ -4912,7 +4952,7 @@
         "match_id": "as_8e0dc2108b524cf5936897538679f6c0",
         "date": "2026-12-17",
         "time": "11:00",
-        "status": "Not Started",
+        "status": "11:00",
         "league": "阿塞拜疆超级联赛",
         "league_id": "asl_4dccda6fe08f4d10b56adb277576a747",
         "season": "2026/2027",
@@ -4924,15 +4964,13 @@
           "name": "苏姆盖特",
           "team_id": "ast_de790829d5e049578121718c00d615ab"
         },
-        "ht_score": "-",
-        "venue": "雷普布利卡银行竞技场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_de183693796a41a88717826c65cc54b1",
         "date": "2026-12-17",
         "time": "14:30",
-        "status": "Not Started",
+        "status": "14:30",
         "league": "阿塞拜疆超级联赛",
         "league_id": "asl_4dccda6fe08f4d10b56adb277576a747",
         "season": "2026/2027",
@@ -4944,9 +4982,7 @@
           "name": "卡帕兹",
           "team_id": "ast_d51999de946448ebb644c503216bcfa7"
         },
-        "ht_score": "-",
-        "venue": "Tofiq Bahramov Stadium",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_b8a0c4ebb73b4aa480810761f9895ecf",
@@ -5024,7 +5060,7 @@
         "match_id": "as_69a2b160d8ca48d0be733fa0bfb9ce5e",
         "date": "2026-12-11",
         "time": "10:00",
-        "status": "10:00",
+        "status": "FT",
         "league": "阿塞拜疆超级联赛",
         "league_id": "asl_4dccda6fe08f4d10b56adb277576a747",
         "season": "2026/2027",
@@ -5036,13 +5072,16 @@
           "name": "苏姆盖特",
           "team_id": "ast_de790829d5e049578121718c00d615ab"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_27b01ecaaf1044749b881992a6f9d000",
         "date": "2026-12-11",
         "time": "12:30",
-        "status": "12:30",
+        "status": "FT",
         "league": "阿塞拜疆超级联赛",
         "league_id": "asl_4dccda6fe08f4d10b56adb277576a747",
         "season": "2026/2027",
@@ -5054,7 +5093,10 @@
           "name": "卡帕兹",
           "team_id": "ast_d51999de946448ebb644c503216bcfa7"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -8715,7 +8757,7 @@
     "teams_all_time": 29,
     "standings_rows_current": 12,
     "matches_current_season": 199,
-    "upcoming_matches": 18
+    "upcoming_matches": 20
   },
-  "updated_at": "2026/12/09"
+  "updated_at": "2026/12/11"
 }

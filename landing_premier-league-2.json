@@ -3645,7 +3645,7 @@
         "match_id": "as_dfa29cf0c5874377bc791ded4280a6e1",
         "date": "2026-12-11",
         "time": "15:00",
-        "status": "15:00",
+        "status": "FT",
         "league": "巴林超级联赛",
         "league_id": "asl_c313e9eceb404b209b42f348a9916496",
         "season": "2026/2027",
@@ -3657,13 +3657,16 @@
           "name": "伊蒂哈德",
           "team_id": "ast_46bc296acad641a59c964a8edaa32868"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_3e879bd8e05049f687c542cc9d69afe0",
         "date": "2026-12-11",
         "time": "15:00",
-        "status": "15:00",
+        "status": "FT",
         "league": "巴林超级联赛",
         "league_id": "asl_c313e9eceb404b209b42f348a9916496",
         "season": "2026/2027",
@@ -3675,7 +3678,10 @@
           "name": "阿尔阿赫利马纳马",
           "team_id": "ast_5bffdbe311f44814ab6e921657044c0a"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -6005,5 +6011,5 @@
     "matches_current_season": 138,
     "upcoming_matches": 12
   },
-  "updated_at": "2026/12/07"
+  "updated_at": "2026/12/11"
 }

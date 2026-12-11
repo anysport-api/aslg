@@ -250,6 +250,20 @@
       },
       {
         "position": 7,
+        "team_id": "ast_027a6d3e34e94621be7cf6e56f525e0c",
+        "team": "Lokomotyv Kyiv",
+        "played": 18,
+        "wins": 7,
+        "draws": 6,
+        "losses": 5,
+        "goals_for": 24,
+        "goals_against": 22,
+        "goal_difference": 2,
+        "points": 27,
+        "form": "WDWLW"
+      },
+      {
+        "position": 8,
         "team_id": "ast_850ad0b585934038bb65b9a8a9136660",
         "team": "Nyva Ternopil",
         "played": 18,
@@ -263,7 +277,7 @@
         "form": "WLDWD"
       },
       {
-        "position": 8,
+        "position": 9,
         "team_id": "ast_2b62e8fb423a46f6bfe5f7bbc01298f5",
         "team": "Metalist Kharkiv",
         "played": 18,
@@ -275,20 +289,6 @@
         "goal_difference": 4,
         "points": 26,
         "form": "DDWWW"
-      },
-      {
-        "position": 9,
-        "team_id": "ast_027a6d3e34e94621be7cf6e56f525e0c",
-        "team": "Lokomotyv Kyiv",
-        "played": 17,
-        "wins": 6,
-        "draws": 6,
-        "losses": 5,
-        "goals_for": 22,
-        "goals_against": 21,
-        "goal_difference": 1,
-        "points": 24,
-        "form": "DWLW"
       },
       {
         "position": 10,
@@ -336,15 +336,15 @@
         "position": 13,
         "team_id": "ast_9b8d511d8c9449eca4f71ee6e5ddf87f",
         "team": "FC Chernihiv",
-        "played": 17,
+        "played": 18,
         "wins": 4,
         "draws": 4,
-        "losses": 9,
-        "goals_for": 19,
-        "goals_against": 31,
-        "goal_difference": -12,
+        "losses": 10,
+        "goals_for": 20,
+        "goals_against": 33,
+        "goal_difference": -13,
         "points": 16,
-        "form": "WWLL"
+        "form": "LWWLL"
       },
       {
         "position": 14,
@@ -482,6 +482,21 @@
       },
       {
         "position": 7,
+        "team_id": "ast_027a6d3e34e94621be7cf6e56f525e0c",
+        "team": "基辅火车头",
+        "played": 18,
+        "wins": 7,
+        "draws": 6,
+        "losses": 5,
+        "goals_for": 24,
+        "goals_against": 22,
+        "goal_difference": 2,
+        "points": 27,
+        "form": "WDWLW",
+        "form_label": "胜平胜负胜"
+      },
+      {
+        "position": 8,
         "team_id": "ast_850ad0b585934038bb65b9a8a9136660",
         "team": "尼瓦特尔诺皮尔",
         "played": 18,
@@ -496,7 +511,7 @@
         "form_label": "胜负平胜平"
       },
       {
-        "position": 8,
+        "position": 9,
         "team_id": "ast_2b62e8fb423a46f6bfe5f7bbc01298f5",
         "team": "梅塔利斯特哈尔科夫",
         "played": 18,
@@ -509,21 +524,6 @@
         "points": 26,
         "form": "DDWWW",
         "form_label": "平平胜胜胜"
-      },
-      {
-        "position": 9,
-        "team_id": "ast_027a6d3e34e94621be7cf6e56f525e0c",
-        "team": "基辅火车头",
-        "played": 17,
-        "wins": 6,
-        "draws": 6,
-        "losses": 5,
-        "goals_for": 22,
-        "goals_against": 21,
-        "goal_difference": 1,
-        "points": 24,
-        "form": "DWLW",
-        "form_label": "平胜负胜"
       },
       {
         "position": 10,
@@ -574,16 +574,16 @@
         "position": 13,
         "team_id": "ast_9b8d511d8c9449eca4f71ee6e5ddf87f",
         "team": "切尔尼戈夫",
-        "played": 17,
+        "played": 18,
         "wins": 4,
         "draws": 4,
-        "losses": 9,
-        "goals_for": 19,
-        "goals_against": 31,
-        "goal_difference": -12,
+        "losses": 10,
+        "goals_for": 20,
+        "goals_against": 33,
+        "goal_difference": -13,
         "points": 16,
-        "form": "WWLL",
-        "form_label": "胜胜负负"
+        "form": "LWWLL",
+        "form_label": "负胜胜负负"
       },
       {
         "position": 14,
@@ -2571,9 +2571,9 @@
       },
       {
         "match_id": "as_59b5cdd8a983453db1896ec2d2e9a24c",
-        "date": "2026-12-09",
+        "date": "2026-12-11",
         "time": "10:00",
-        "status": "Aban.",
+        "status": "FT",
         "league": "乌克兰甲级联赛",
         "league_id": "asl_5ac438ae525a485ab245db30856fb833",
         "season": "2026/2027",
@@ -2585,8 +2585,10 @@
           "name": "基辅火车头",
           "team_id": "ast_027a6d3e34e94621be7cf6e56f525e0c"
         },
+        "ht_score": "1-0",
+        "reg_score": "1-2",
         "venue": "",
-        "status_label": "中断废弃"
+        "status_label": "完场"
       },
       {
         "match_id": "as_ff7f767553ca402ea87aa43fb4f86394",
@@ -5592,7 +5594,29 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "match_id": "as_59b5cdd8a983453db1896ec2d2e9a24c",
+        "date": "2026-12-11",
+        "time": "10:00",
+        "status": "FT",
+        "league": "乌克兰甲级联赛",
+        "league_id": "asl_5ac438ae525a485ab245db30856fb833",
+        "season": "2026/2027",
+        "home": {
+          "name": "切尔尼戈夫",
+          "team_id": "ast_9b8d511d8c9449eca4f71ee6e5ddf87f"
+        },
+        "away": {
+          "name": "基辅火车头",
+          "team_id": "ast_027a6d3e34e94621be7cf6e56f525e0c"
+        },
+        "ht_score": "1-0",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
+      }
+    ]
   },
   "champions": [
     {
@@ -8134,13 +8158,13 @@
     }
   },
   "stats": {
-    "matches_completed": 143,
-    "total_goals": 366,
+    "matches_completed": 144,
+    "total_goals": 369,
     "avg_goals_per_match": 2.56,
     "home_wins": 65,
     "draws": 44,
-    "away_wins": 34,
-    "home_win_pct": 45.5,
+    "away_wins": 35,
+    "home_win_pct": 45.1,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -8959,7 +8983,7 @@
     "teams_all_time": 54,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 0
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/10"
+  "updated_at": "2026/12/11"
 }

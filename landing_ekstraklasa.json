@@ -388,20 +388,6 @@
       },
       {
         "position": 13,
-        "team_id": "ast_f941d165bdac43c89d122929837beddc",
-        "team": "Rakow",
-        "played": 17,
-        "wins": 6,
-        "draws": 0,
-        "losses": 11,
-        "goals_for": 32,
-        "goals_against": 34,
-        "goal_difference": -2,
-        "points": 18,
-        "form": "WLWWW"
-      },
-      {
-        "position": 14,
         "team_id": "ast_e258b9347f564406b4561d953601e8ed",
         "team": "Wisla Plock",
         "played": 16,
@@ -413,6 +399,20 @@
         "goal_difference": -8,
         "points": 18,
         "form": "WLLLD"
+      },
+      {
+        "position": 14,
+        "team_id": "ast_f941d165bdac43c89d122929837beddc",
+        "team": "Rakow",
+        "played": 17,
+        "wins": 6,
+        "draws": 0,
+        "losses": 11,
+        "goals_for": 32,
+        "goals_against": 34,
+        "goal_difference": -2,
+        "points": 18,
+        "form": "WLWWW"
       },
       {
         "position": 15,
@@ -654,21 +654,6 @@
       },
       {
         "position": 13,
-        "team_id": "ast_f941d165bdac43c89d122929837beddc",
-        "team": "拉科夫",
-        "played": 17,
-        "wins": 6,
-        "draws": 0,
-        "losses": 11,
-        "goals_for": 32,
-        "goals_against": 34,
-        "goal_difference": -2,
-        "points": 18,
-        "form": "WLWWW",
-        "form_label": "胜负胜胜胜"
-      },
-      {
-        "position": 14,
         "team_id": "ast_e258b9347f564406b4561d953601e8ed",
         "team": "维斯瓦普沃",
         "played": 16,
@@ -681,6 +666,21 @@
         "points": 18,
         "form": "WLLLD",
         "form_label": "胜负负负平"
+      },
+      {
+        "position": 14,
+        "team_id": "ast_f941d165bdac43c89d122929837beddc",
+        "team": "拉科夫",
+        "played": 17,
+        "wins": 6,
+        "draws": 0,
+        "losses": 11,
+        "goals_for": 32,
+        "goals_against": 34,
+        "goal_difference": -2,
+        "points": 18,
+        "form": "WLWWW",
+        "form_label": "胜负胜胜胜"
       },
       {
         "position": 15,
@@ -6035,7 +6035,7 @@
         "match_id": "as_2c0296c4c0d941729c8ef1049a126f51",
         "date": "2026-12-17",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -6047,9 +6047,7 @@
           "name": "勒赫波兹南",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5"
         },
-        "ht_score": "-",
-        "venue": "奥伦体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_4637fec8b6e54be68ab2c0c3f2833df9",
@@ -6217,7 +6215,7 @@
         "match_id": "as_8c1762658f90428db9520bb530eddd54",
         "date": "2026-12-11",
         "time": "17:00",
-        "status": "17:00",
+        "status": "FT",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -6229,7 +6227,10 @@
           "name": "拉科夫",
           "team_id": "ast_f941d165bdac43c89d122929837beddc"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_f4a419f2d0c9497fba74b987f62a6e4d",
@@ -9408,7 +9409,7 @@
         "match_id": "as_2c0296c4c0d941729c8ef1049a126f51",
         "date": "2026-12-17",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -9420,9 +9421,7 @@
           "name": "勒赫波兹南",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5"
         },
-        "ht_score": "-",
-        "venue": "奥伦体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_4637fec8b6e54be68ab2c0c3f2833df9",
@@ -9572,7 +9571,7 @@
         "match_id": "as_8c1762658f90428db9520bb530eddd54",
         "date": "2026-12-11",
         "time": "17:00",
-        "status": "17:00",
+        "status": "FT",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -9584,7 +9583,10 @@
           "name": "拉科夫",
           "team_id": "ast_f941d165bdac43c89d122929837beddc"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_fe9698d2cfff4936bd3d3d58592a3605",
@@ -15550,13 +15552,13 @@
     }
   },
   "stats": {
-    "matches_completed": 151,
-    "total_goals": 439,
+    "matches_completed": 152,
+    "total_goals": 442,
     "avg_goals_per_match": 2.91,
     "home_wins": 73,
     "draws": 32,
-    "away_wins": 46,
-    "home_win_pct": 48.3,
+    "away_wins": 47,
+    "home_win_pct": 48.0,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -16368,5 +16370,5 @@
     "matches_current_season": 306,
     "upcoming_matches": 11
   },
-  "updated_at": "2026/12/09"
+  "updated_at": "2026/12/11"
 }
