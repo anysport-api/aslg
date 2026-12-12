@@ -5263,7 +5263,7 @@
         "match_id": "as_19dbea962c46443bbe96a1b13f921232",
         "date": "2026-12-18",
         "time": "19:30",
-        "status": "19:30",
+        "status": "Not Started",
         "league": "苏格兰甲级联赛",
         "league_id": "asl_abf7454e69064fd69252ef43ebd53d02",
         "season": "2026/2027",
@@ -5275,13 +5275,15 @@
           "name": "雷斯",
           "team_id": "ast_3b96a5a281724d0283d0c6b2952f86a7"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "城市球场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_c5c6dff8c7b64c2d935ce2854d4341ba",
         "date": "2026-12-15",
         "time": "19:45",
-        "status": "19:45",
+        "status": "Not Started",
         "league": "苏格兰甲级联赛",
         "league_id": "asl_abf7454e69064fd69252ef43ebd53d02",
         "season": "2026/2027",
@@ -5293,13 +5295,15 @@
           "name": "莫顿",
           "team_id": "ast_2a9b486e253b49ebaa2cbc2be8f2a6b0"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "East End Park",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_4d461a162cba4ee494040841ef8bddee",
         "date": "2026-12-12",
         "time": "15:00",
-        "status": "15:00",
+        "status": "FT",
         "league": "苏格兰甲级联赛",
         "league_id": "asl_abf7454e69064fd69252ef43ebd53d02",
         "season": "2026/2027",
@@ -5311,13 +5315,16 @@
           "name": "莫顿",
           "team_id": "ast_2a9b486e253b49ebaa2cbc2be8f2a6b0"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "2-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_b9dbf43abbdc4264b441156f226212d4",
         "date": "2026-12-12",
         "time": "15:00",
-        "status": "15:00",
+        "status": "FT",
         "league": "苏格兰甲级联赛",
         "league_id": "asl_abf7454e69064fd69252ef43ebd53d02",
         "season": "2026/2027",
@@ -5329,13 +5336,16 @@
           "name": "女王公园",
           "team_id": "ast_406a8481433b44718ffae2ec14ff1d7c"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "3-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_add401f8ee914a0fbaee924c098c7416",
         "date": "2026-12-12",
         "time": "15:00",
-        "status": "15:00",
+        "status": "FT",
         "league": "苏格兰甲级联赛",
         "league_id": "asl_abf7454e69064fd69252ef43ebd53d02",
         "season": "2026/2027",
@@ -5347,13 +5357,16 @@
           "name": "斯滕豪斯穆尔",
           "team_id": "ast_8e7e06aa07a6493c9489b6a362122ece"
         },
-        "venue": ""
+        "ht_score": "4-0",
+        "reg_score": "6-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_208aa3c078a14c989a086e899489f760",
         "date": "2026-12-12",
         "time": "15:00",
-        "status": "15:00",
+        "status": "FT",
         "league": "苏格兰甲级联赛",
         "league_id": "asl_abf7454e69064fd69252ef43ebd53d02",
         "season": "2026/2027",
@@ -5365,25 +5378,10 @@
           "name": "利文斯顿",
           "team_id": "ast_76885133e83b4387950f9fad4257f86d"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_f327187a772243d68ab53abd17d6fbb3",
-        "date": "2026-12-11",
-        "time": "19:30",
-        "status": "19:30",
-        "league": "苏格兰甲级联赛",
-        "league_id": "asl_abf7454e69064fd69252ef43ebd53d02",
-        "season": "2026/2027",
-        "home": {
-          "name": "阿尔布罗斯",
-          "team_id": "ast_9a08852b750d432a87adfddfc5eb9e46"
-        },
-        "away": {
-          "name": "帕尔蒂克·西斯尔",
-          "team_id": "ast_9a3e01e8222549a294709e80073b3b0c"
-        },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -9956,7 +9954,7 @@
     "teams_all_time": 32,
     "standings_rows_current": 10,
     "matches_current_season": 186,
-    "upcoming_matches": 32
+    "upcoming_matches": 31
   },
-  "updated_at": "2026/12/11"
+  "updated_at": "2026/12/12"
 }

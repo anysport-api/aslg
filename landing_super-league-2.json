@@ -8601,7 +8601,7 @@
         "match_id": "as_e961c54915bf4b1c91666775fb79b034",
         "date": "2026-12-16",
         "time": "17:00",
-        "status": "17:00",
+        "status": "Not Started",
         "league": "希腊超级联赛",
         "league_id": "asl_2793c2d73f844b9b953e8b155e5e9486",
         "season": "2026/2027",
@@ -8613,13 +8613,15 @@
           "name": "雅典AEK",
           "team_id": "ast_69433bd028da476db53f6f9fd24b5068"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "Peristeri Stadium",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_7806b937a39847479430e24690c2f588",
         "date": "2026-12-14",
         "time": "17:00",
-        "status": "17:00",
+        "status": "Not Started",
         "league": "希腊超级联赛",
         "league_id": "asl_2793c2d73f844b9b953e8b155e5e9486",
         "season": "2026/2027",
@@ -8631,7 +8633,9 @@
           "name": "克里特岛OFI",
           "team_id": "ast_1d314a014b75409e9bad0ca79a119fa9"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "Apostolos Nikolaidis Stadium",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_8dfe0e784f63480895d75a64a6dc1dba",
@@ -8691,7 +8695,7 @@
         "match_id": "as_6e980ee60a904e74be2932c33ee412b5",
         "date": "2026-12-12",
         "time": "16:30",
-        "status": "16:30",
+        "status": "62",
         "league": "希腊超级联赛",
         "league_id": "asl_2793c2d73f844b9b953e8b155e5e9486",
         "season": "2026/2027",
@@ -8703,13 +8707,15 @@
           "name": "阿斯特拉斯特里波利斯",
           "team_id": "ast_1809b94e9c6247b9bf034cb0eac58995"
         },
+        "ht_score": "0-1",
+        "reg_score": "0-1",
         "venue": ""
       },
       {
         "match_id": "as_4aa97bc76d4344049f4aa2a064d28905",
         "date": "2026-12-12",
         "time": "15:00",
-        "status": "15:00",
+        "status": "FT",
         "league": "希腊超级联赛",
         "league_id": "asl_2793c2d73f844b9b953e8b155e5e9486",
         "season": "2026/2027",
@@ -8721,13 +8727,16 @@
           "name": "帕内托利科斯",
           "team_id": "ast_d98a558fbaab437891371268d0af112b"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_64b872a2be1940a1ac4f23c60d7e9780",
         "date": "2026-12-12",
         "time": "15:30",
-        "status": "15:30",
+        "status": "FT",
         "league": "希腊超级联赛",
         "league_id": "asl_2793c2d73f844b9b953e8b155e5e9486",
         "season": "2026/2027",
@@ -8739,7 +8748,10 @@
           "name": "阿里斯",
           "team_id": "ast_71ebc772dcb24fd0a647a4aeb81bdca0"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -15160,5 +15172,5 @@
     "matches_current_season": 236,
     "upcoming_matches": 37
   },
-  "updated_at": "2026/12/09"
+  "updated_at": "2026/12/12"
 }

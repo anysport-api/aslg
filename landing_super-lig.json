@@ -10297,7 +10297,7 @@
         "match_id": "as_5582e184247b470cad4a548557ecfe56",
         "date": "2026-12-18",
         "time": "17:00",
-        "status": "17:00",
+        "status": "Not Started",
         "league": "土耳其超级联赛",
         "league_id": "asl_98af425cbda64b1db567a70d0e2ad7c1",
         "season": "2026/2027",
@@ -10309,13 +10309,15 @@
           "name": "费内巴切",
           "team_id": "ast_702755f0e5a5468e8c42ffc58d9e7a09"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_0ec6b992947d4ee2bb3637bd8a1834ec",
         "date": "2026-12-18",
         "time": "17:00",
-        "status": "17:00",
+        "status": "Not Started",
         "league": "土耳其超级联赛",
         "league_id": "asl_98af425cbda64b1db567a70d0e2ad7c1",
         "season": "2026/2027",
@@ -10327,13 +10329,15 @@
           "name": "戈兹特佩",
           "team_id": "ast_94fd1d8a9a19460c8a1c56a843e4593f"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "Diyarbakir Stadium",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_4ee0d128d02043f4b3e9640a376f8dd7",
         "date": "2026-12-14",
         "time": "17:00",
-        "status": "17:00",
+        "status": "Not Started",
         "league": "土耳其超级联赛",
         "league_id": "asl_98af425cbda64b1db567a70d0e2ad7c1",
         "season": "2026/2027",
@@ -10345,7 +10349,9 @@
           "name": "贝西克塔斯",
           "team_id": "ast_1bc443a7e5f6402a985f5a363a720052"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "加济安泰普体育场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_602fc518985d4441a7522618211d6e10",
@@ -10423,7 +10429,7 @@
         "match_id": "as_0791e38d9d2b4bea8b1ea85e5c9585f7",
         "date": "2026-12-12",
         "time": "16:00",
-        "status": "16:00",
+        "status": "47",
         "league": "土耳其超级联赛",
         "league_id": "asl_98af425cbda64b1db567a70d0e2ad7c1",
         "season": "2026/2027",
@@ -10435,13 +10441,15 @@
           "name": "加拉塔萨雷",
           "team_id": "ast_01e4a0b2eead480092efc433f9ad5273"
         },
+        "ht_score": "0-3",
+        "reg_score": "0-3",
         "venue": ""
       },
       {
         "match_id": "as_c951508c31324e0f8224957a139c9901",
         "date": "2026-12-12",
         "time": "10:30",
-        "status": "10:30",
+        "status": "FT",
         "league": "土耳其超级联赛",
         "league_id": "asl_98af425cbda64b1db567a70d0e2ad7c1",
         "season": "2026/2027",
@@ -10453,13 +10461,16 @@
           "name": "卡辛帕萨",
           "team_id": "ast_07cbec84e2fb4a71b5181a3b48e8870f"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_8e8be3618bf1477dacf92cbaf61db778",
         "date": "2026-12-12",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "土耳其超级联赛",
         "league_id": "asl_98af425cbda64b1db567a70d0e2ad7c1",
         "season": "2026/2027",
@@ -10471,27 +10482,10 @@
           "name": "萨姆松体育",
           "team_id": "ast_e0484921724f4c1baf8dd2a95bafc5e9"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_3a713a5dda674bd8a8707a30ddc4e62d",
-        "date": "2026-12-11",
-        "time": "17:00",
-        "status": "80",
-        "league": "土耳其超级联赛",
-        "league_id": "asl_98af425cbda64b1db567a70d0e2ad7c1",
-        "season": "2026/2027",
-        "home": {
-          "name": "乔鲁姆FK",
-          "team_id": "ast_91a3d27017ef4b3387d4348e21e77f0a"
-        },
-        "away": {
-          "name": "阿梅德斯波尔",
-          "team_id": "ast_c3d878644e954fca8c6572c552ca1add"
-        },
         "ht_score": "0-2",
-        "reg_score": "0-4",
-        "venue": ""
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -17118,7 +17112,7 @@
     "teams_all_time": 45,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 36
+    "upcoming_matches": 35
   },
-  "updated_at": "2026/12/11"
+  "updated_at": "2026/12/12"
 }

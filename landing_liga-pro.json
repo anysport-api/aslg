@@ -307,29 +307,29 @@
         "position": 11,
         "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
         "team": "Dep. Cuenca",
-        "played": 39,
+        "played": 40,
         "wins": 15,
-        "draws": 8,
+        "draws": 9,
         "losses": 16,
-        "goals_for": 37,
-        "goals_against": 44,
+        "goals_for": 38,
+        "goals_against": 45,
         "goal_difference": -7,
-        "points": 53,
-        "form": "WWLWL"
+        "points": 54,
+        "form": "DWWLW"
       },
       {
         "position": 12,
         "team_id": "ast_976261ebd4974debba981ed009e436f5",
         "team": "Mushuc Runa",
-        "played": 39,
+        "played": 40,
         "wins": 12,
-        "draws": 13,
+        "draws": 14,
         "losses": 14,
-        "goals_for": 51,
-        "goals_against": 58,
+        "goals_for": 52,
+        "goals_against": 59,
         "goal_difference": -7,
-        "points": 49,
-        "form": "WLWWL"
+        "points": 50,
+        "form": "DWLWW"
       },
       {
         "position": 13,
@@ -542,31 +542,31 @@
         "position": 11,
         "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d",
         "team": "昆卡体育",
-        "played": 39,
+        "played": 40,
         "wins": 15,
-        "draws": 8,
+        "draws": 9,
         "losses": 16,
-        "goals_for": 37,
-        "goals_against": 44,
+        "goals_for": 38,
+        "goals_against": 45,
         "goal_difference": -7,
-        "points": 53,
-        "form": "WWLWL",
-        "form_label": "胜胜负胜负"
+        "points": 54,
+        "form": "DWWLW",
+        "form_label": "平胜胜负胜"
       },
       {
         "position": 12,
         "team_id": "ast_976261ebd4974debba981ed009e436f5",
         "team": "穆舒克鲁纳",
-        "played": 39,
+        "played": 40,
         "wins": 12,
-        "draws": 13,
+        "draws": 14,
         "losses": 14,
-        "goals_for": 51,
-        "goals_against": 58,
+        "goals_for": 52,
+        "goals_against": 59,
         "goal_difference": -7,
-        "points": 49,
-        "form": "WLWWL",
-        "form_label": "胜负胜胜负"
+        "points": 50,
+        "form": "DWLWW",
+        "form_label": "平胜负胜胜"
       },
       {
         "position": 13,
@@ -3147,7 +3147,7 @@
         "match_id": "as_cdb65d895e184c0ca5f840415e3b66fb",
         "date": "2026-12-11",
         "time": "20:30",
-        "status": "20:30",
+        "status": "FT",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3159,7 +3159,10 @@
           "name": "昆卡体育",
           "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_ac71c770a03a44ee990db36735ca0a6e",
@@ -9678,24 +9681,6 @@
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_cdb65d895e184c0ca5f840415e3b66fb",
-        "date": "2026-12-11",
-        "time": "20:30",
-        "status": "20:30",
-        "league": "厄瓜多尔职业联赛",
-        "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
-        "season": "2026",
-        "home": {
-          "name": "穆舒克鲁纳",
-          "team_id": "ast_976261ebd4974debba981ed009e436f5"
-        },
-        "away": {
-          "name": "昆卡体育",
-          "team_id": "ast_86fc9bae2a07488d9228f0cf0dfb975d"
-        },
-        "venue": ""
       }
     ]
   },
@@ -14373,13 +14358,13 @@
     }
   },
   "stats": {
-    "matches_completed": 306,
-    "total_goals": 721,
+    "matches_completed": 307,
+    "total_goals": 723,
     "avg_goals_per_match": 2.36,
     "home_wins": 139,
-    "draws": 75,
+    "draws": 76,
     "away_wins": 92,
-    "home_win_pct": 45.4,
+    "home_win_pct": 45.3,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -15195,7 +15180,7 @@
     "teams_all_time": 32,
     "standings_rows_current": 16,
     "matches_current_season": 312,
-    "upcoming_matches": 6
+    "upcoming_matches": 5
   },
-  "updated_at": "2026/12/11"
+  "updated_at": "2026/12/12"
 }

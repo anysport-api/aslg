@@ -192,15 +192,15 @@
         "position": 1,
         "team_id": "ast_24e827df9bce47bf83e8dba007db0d4f",
         "team": "Lausanne Ouchy",
-        "played": 16,
-        "wins": 11,
+        "played": 17,
+        "wins": 12,
         "draws": 4,
         "losses": 1,
-        "goals_for": 33,
+        "goals_for": 36,
         "goals_against": 9,
-        "goal_difference": 24,
-        "points": 37,
-        "form": "LWWWW"
+        "goal_difference": 27,
+        "points": 40,
+        "form": "WLWWW"
       },
       {
         "position": 2,
@@ -276,18 +276,32 @@
         "position": 7,
         "team_id": "ast_1b581060a59f4b23a243bf8bc7a60c56",
         "team": "Aarau",
-        "played": 16,
+        "played": 17,
         "wins": 5,
         "draws": 3,
-        "losses": 8,
+        "losses": 9,
         "goals_for": 22,
-        "goals_against": 27,
-        "goal_difference": -5,
+        "goals_against": 30,
+        "goal_difference": -8,
         "points": 18,
-        "form": "LWLLW"
+        "form": "LLWLL"
       },
       {
         "position": 8,
+        "team_id": "ast_0f35821bd22940cc93bd9ffd9fec449e",
+        "team": "Etoile-Carouge",
+        "played": 17,
+        "wins": 4,
+        "draws": 5,
+        "losses": 8,
+        "goals_for": 17,
+        "goals_against": 24,
+        "goal_difference": -7,
+        "points": 17,
+        "form": "WLLLD"
+      },
+      {
+        "position": 9,
         "team_id": "ast_a262ed5c74de47218a0c19296770a244",
         "team": "Rapperswil-Jona",
         "played": 16,
@@ -301,32 +315,18 @@
         "form": "DLWLL"
       },
       {
-        "position": 9,
-        "team_id": "ast_0f35821bd22940cc93bd9ffd9fec449e",
-        "team": "Etoile-Carouge",
-        "played": 16,
-        "wins": 3,
-        "draws": 5,
-        "losses": 8,
-        "goals_for": 14,
-        "goals_against": 24,
-        "goal_difference": -10,
-        "points": 14,
-        "form": "LLLDD"
-      },
-      {
         "position": 10,
         "team_id": "ast_e20d413e689b4715b4311ffe1f2e475e",
         "team": "Stade Nyonnais",
-        "played": 16,
+        "played": 17,
         "wins": 2,
         "draws": 3,
-        "losses": 11,
+        "losses": 12,
         "goals_for": 16,
-        "goals_against": 39,
-        "goal_difference": -23,
+        "goals_against": 42,
+        "goal_difference": -26,
         "points": 9,
-        "form": "DLLLW"
+        "form": "LDLLL"
       }
     ],
     "zh": [
@@ -334,16 +334,16 @@
         "position": 1,
         "team_id": "ast_24e827df9bce47bf83e8dba007db0d4f",
         "team": "洛桑乌希",
-        "played": 16,
-        "wins": 11,
+        "played": 17,
+        "wins": 12,
         "draws": 4,
         "losses": 1,
-        "goals_for": 33,
+        "goals_for": 36,
         "goals_against": 9,
-        "goal_difference": 24,
-        "points": 37,
-        "form": "LWWWW",
-        "form_label": "负胜胜胜胜"
+        "goal_difference": 27,
+        "points": 40,
+        "form": "WLWWW",
+        "form_label": "胜负胜胜胜"
       },
       {
         "position": 2,
@@ -424,19 +424,34 @@
         "position": 7,
         "team_id": "ast_1b581060a59f4b23a243bf8bc7a60c56",
         "team": "阿劳",
-        "played": 16,
+        "played": 17,
         "wins": 5,
         "draws": 3,
-        "losses": 8,
+        "losses": 9,
         "goals_for": 22,
-        "goals_against": 27,
-        "goal_difference": -5,
+        "goals_against": 30,
+        "goal_difference": -8,
         "points": 18,
-        "form": "LWLLW",
-        "form_label": "负胜负负胜"
+        "form": "LLWLL",
+        "form_label": "负负胜负负"
       },
       {
         "position": 8,
+        "team_id": "ast_0f35821bd22940cc93bd9ffd9fec449e",
+        "team": "卡鲁日星星",
+        "played": 17,
+        "wins": 4,
+        "draws": 5,
+        "losses": 8,
+        "goals_for": 17,
+        "goals_against": 24,
+        "goal_difference": -7,
+        "points": 17,
+        "form": "WLLLD",
+        "form_label": "胜负负负平"
+      },
+      {
+        "position": 9,
         "team_id": "ast_a262ed5c74de47218a0c19296770a244",
         "team": "拉佩斯维尔-约纳",
         "played": 16,
@@ -451,34 +466,19 @@
         "form_label": "平负胜负负"
       },
       {
-        "position": 9,
-        "team_id": "ast_0f35821bd22940cc93bd9ffd9fec449e",
-        "team": "卡鲁日星星",
-        "played": 16,
-        "wins": 3,
-        "draws": 5,
-        "losses": 8,
-        "goals_for": 14,
-        "goals_against": 24,
-        "goal_difference": -10,
-        "points": 14,
-        "form": "LLLDD",
-        "form_label": "负负负平平"
-      },
-      {
         "position": 10,
         "team_id": "ast_e20d413e689b4715b4311ffe1f2e475e",
         "team": "尼永体育场",
-        "played": 16,
+        "played": 17,
         "wins": 2,
         "draws": 3,
-        "losses": 11,
+        "losses": 12,
         "goals_for": 16,
-        "goals_against": 39,
-        "goal_difference": -23,
+        "goals_against": 42,
+        "goal_difference": -26,
         "points": 9,
-        "form": "DLLLW",
-        "form_label": "平负负负胜"
+        "form": "LDLLL",
+        "form_label": "负平负负负"
       }
     ]
   },
@@ -523,7 +523,7 @@
         "match_id": "as_d3292321d190434794bafc06521d2e1e",
         "date": "2026-12-18",
         "time": "19:15",
-        "status": "19:15",
+        "status": "Not Started",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -535,13 +535,15 @@
           "name": "温特图尔",
           "team_id": "ast_bb605e0721ea42a8aa31201a7d37222d"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_46b362af47a84547856adcf314296d66",
         "date": "2026-12-18",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Not Started",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -553,13 +555,15 @@
           "name": "卡鲁日星星",
           "team_id": "ast_0f35821bd22940cc93bd9ffd9fec449e"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_88678f05f791492cb11c3a89a3dc3739",
         "date": "2026-12-18",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Not Started",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -571,13 +575,15 @@
           "name": "伊夫尔登",
           "team_id": "ast_9d70bed1241f4e37852bb2ff465c65ea"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "Colovray Sports Centre",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_bf9b21da674a46da96da5fb3d3c57ceb",
         "date": "2026-12-18",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Not Started",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -589,7 +595,9 @@
           "name": "洛桑乌希",
           "team_id": "ast_24e827df9bce47bf83e8dba007db0d4f"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "利多尔竞技场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_4664434ed7914170b56d001bd8c568f3",
@@ -631,7 +639,7 @@
         "match_id": "as_90b821abadfa458dbfb628266be7356a",
         "date": "2026-12-12",
         "time": "17:00",
-        "status": "17:00",
+        "status": "10",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -643,13 +651,15 @@
           "name": "克里恩斯",
           "team_id": "ast_4b41e604443646059bca14daa382d07b"
         },
+        "ht_score": "0-0",
+        "reg_score": "0-0",
         "venue": ""
       },
       {
         "match_id": "as_a4254720419b421eb73734be774ec910",
         "date": "2026-12-11",
         "time": "19:15",
-        "status": "19:15",
+        "status": "FT",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -661,13 +671,16 @@
           "name": "尼永体育场",
           "team_id": "ast_e20d413e689b4715b4311ffe1f2e475e"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "3-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_c359b01623ef448786a3b3f979870856",
         "date": "2026-12-11",
         "time": "19:15",
-        "status": "19:15",
+        "status": "FT",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -679,7 +692,10 @@
           "name": "阿劳",
           "team_id": "ast_1b581060a59f4b23a243bf8bc7a60c56"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "3-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_be9ec9e5709a4a5d913451687f64f10a",
@@ -2387,7 +2403,7 @@
         "match_id": "as_bf9b21da674a46da96da5fb3d3c57ceb",
         "date": "2026-12-18",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Not Started",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -2399,13 +2415,15 @@
           "name": "洛桑乌希",
           "team_id": "ast_24e827df9bce47bf83e8dba007db0d4f"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "利多尔竞技场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_88678f05f791492cb11c3a89a3dc3739",
         "date": "2026-12-18",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Not Started",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -2417,13 +2435,15 @@
           "name": "伊夫尔登",
           "team_id": "ast_9d70bed1241f4e37852bb2ff465c65ea"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "Colovray Sports Centre",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_46b362af47a84547856adcf314296d66",
         "date": "2026-12-18",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Not Started",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -2435,13 +2455,15 @@
           "name": "卡鲁日星星",
           "team_id": "ast_0f35821bd22940cc93bd9ffd9fec449e"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_d3292321d190434794bafc06521d2e1e",
         "date": "2026-12-18",
         "time": "19:15",
-        "status": "19:15",
+        "status": "Not Started",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -2453,7 +2475,9 @@
           "name": "温特图尔",
           "team_id": "ast_bb605e0721ea42a8aa31201a7d37222d"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_46c1b19fa7a34792aa9f298f7f0cd9c1",
@@ -2495,7 +2519,7 @@
         "match_id": "as_90b821abadfa458dbfb628266be7356a",
         "date": "2026-12-12",
         "time": "17:00",
-        "status": "17:00",
+        "status": "10",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -2507,42 +2531,8 @@
           "name": "克里恩斯",
           "team_id": "ast_4b41e604443646059bca14daa382d07b"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_c359b01623ef448786a3b3f979870856",
-        "date": "2026-12-11",
-        "time": "19:15",
-        "status": "19:15",
-        "league": "瑞士挑战联赛",
-        "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
-        "season": "2026/2027",
-        "home": {
-          "name": "洛桑乌希",
-          "team_id": "ast_24e827df9bce47bf83e8dba007db0d4f"
-        },
-        "away": {
-          "name": "阿劳",
-          "team_id": "ast_1b581060a59f4b23a243bf8bc7a60c56"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_a4254720419b421eb73734be774ec910",
-        "date": "2026-12-11",
-        "time": "19:15",
-        "status": "19:15",
-        "league": "瑞士挑战联赛",
-        "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
-        "season": "2026/2027",
-        "home": {
-          "name": "卡鲁日星星",
-          "team_id": "ast_0f35821bd22940cc93bd9ffd9fec449e"
-        },
-        "away": {
-          "name": "尼永体育场",
-          "team_id": "ast_e20d413e689b4715b4311ffe1f2e475e"
-        },
+        "ht_score": "0-0",
+        "reg_score": "0-0",
         "venue": ""
       }
     ]
@@ -5902,13 +5892,13 @@
     }
   },
   "stats": {
-    "matches_completed": 80,
-    "total_goals": 244,
-    "avg_goals_per_match": 3.05,
-    "home_wins": 34,
-    "draws": 20,
+    "matches_completed": 83,
+    "total_goals": 250,
+    "avg_goals_per_match": 3.01,
+    "home_wins": 36,
+    "draws": 21,
     "away_wins": 26,
-    "home_win_pct": 42.5,
+    "home_win_pct": 43.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -5935,8 +5925,8 @@
     },
     "leader": {
       "team": "Lausanne Ouchy",
-      "points": 37,
-      "played": 16
+      "points": 40,
+      "played": 17
     }
   },
   "coverage": {
@@ -6033,15 +6023,15 @@
             "position": 1,
             "team_id": "ast_24e827df9bce47bf83e8dba007db0d4f",
             "team": "Lausanne Ouchy",
-            "played": 16,
-            "wins": 11,
+            "played": 17,
+            "wins": 12,
             "draws": 4,
             "losses": 1,
-            "goals_for": 33,
+            "goals_for": 36,
             "goals_against": 9,
-            "goal_difference": 24,
-            "points": 37,
-            "form": "LWWWW"
+            "goal_difference": 27,
+            "points": 40,
+            "form": "WLWWW"
           },
           {
             "position": 2,
@@ -6706,7 +6696,7 @@
     "teams_all_time": 30,
     "standings_rows_current": 10,
     "matches_current_season": 90,
-    "upcoming_matches": 10
+    "upcoming_matches": 8
   },
-  "updated_at": "2026/12/11"
+  "updated_at": "2026/12/12"
 }

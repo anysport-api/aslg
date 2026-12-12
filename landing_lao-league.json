@@ -2417,7 +2417,7 @@
         "match_id": "as_b2bc1b916b9848ae83789bc401f13dac",
         "date": "2026-12-12",
         "time": "08:00",
-        "status": "08:00",
+        "status": "FT",
         "league": "老挝联赛",
         "league_id": "asl_90c34fd21f1a4370b0327575625f73f6",
         "season": "2026/2027",
@@ -2429,13 +2429,16 @@
           "name": "大师7号",
           "team_id": "ast_2173ac6314ed4f00814b285d28f0dbce"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_efe2d4c276ab478f9315a0870e288c04",
         "date": "2026-12-12",
-        "time": "08:00",
-        "status": "08:00",
+        "time": "10:00",
+        "status": "FT",
         "league": "老挝联赛",
         "league_id": "asl_90c34fd21f1a4370b0327575625f73f6",
         "season": "2026/2027",
@@ -2447,7 +2450,10 @@
           "name": "萨拉万联",
           "team_id": "ast_fe5f1c240ed445ebbe125ccbb1c204d5"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -3441,5 +3447,5 @@
     "matches_current_season": 90,
     "upcoming_matches": 10
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/12"
 }

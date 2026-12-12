@@ -4965,7 +4965,7 @@
         "match_id": "as_176c8eb9566e42f588f9fd18fb8cef32",
         "date": "2026-12-18",
         "time": "17:30",
-        "status": "17:30",
+        "status": "Not Started",
         "league": "德女甲",
         "league_id": "asl_29fc1e74da1f4266b859f1bf17feea09",
         "season": "2026/2027",
@@ -4977,13 +4977,15 @@
           "name": "弗赖堡",
           "team_id": "ast_f0f5b05eb0aa4a3cb40ec67f0a675ca1"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "布伦塔诺浴场体育场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_71a173d573044922bf1eb36b42386166",
         "date": "2026-12-14",
         "time": "17:00",
-        "status": "17:00",
+        "status": "Not Started",
         "league": "德女甲",
         "league_id": "asl_29fc1e74da1f4266b859f1bf17feea09",
         "season": "2026/2027",
@@ -4995,7 +4997,9 @@
           "name": "科隆",
           "team_id": "ast_8c654513f8444606a0e7829ef4113b0c"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "乌尔里希哈伯兰体育场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_ec4f08dcaaea43ee867dcc148b48a714",
@@ -5055,7 +5059,7 @@
         "match_id": "as_a7eaeeaecf91425098f4cecbfb432dc7",
         "date": "2026-12-12",
         "time": "11:00",
-        "status": "11:00",
+        "status": "FT",
         "league": "德女甲",
         "league_id": "asl_29fc1e74da1f4266b859f1bf17feea09",
         "season": "2026/2027",
@@ -5067,13 +5071,16 @@
           "name": "法兰克福 Eintracht",
           "team_id": "ast_403bcfa7186d48128f76d1c5e2e59f23"
         },
-        "venue": ""
+        "ht_score": "0-2",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_cce4c605d4e246b18b98ae6432c6534b",
         "date": "2026-12-12",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "德女甲",
         "league_id": "asl_29fc1e74da1f4266b859f1bf17feea09",
         "season": "2026/2027",
@@ -5085,27 +5092,10 @@
           "name": "汉堡SV",
           "team_id": "ast_c31705406543462ca4f1b21c5abcce16"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_ee4bbbf517c84065a6e71a778ed0e62a",
-        "date": "2026-12-11",
-        "time": "17:30",
-        "status": "45",
-        "league": "德女甲",
-        "league_id": "asl_29fc1e74da1f4266b859f1bf17feea09",
-        "season": "2026/2027",
-        "home": {
-          "name": "拜仁慕尼黑",
-          "team_id": "ast_83b6480d05e246c597b6607d5287cbb3"
-        },
-        "away": {
-          "name": "纽伦堡",
-          "team_id": "ast_3e3dd16836c744189ea1d67bfeb79508"
-        },
         "ht_score": "2-0",
-        "reg_score": "2-0",
-        "venue": ""
+        "reg_score": "5-0",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -6427,7 +6417,7 @@
     "teams_all_time": 16,
     "standings_rows_current": 14,
     "matches_current_season": 182,
-    "upcoming_matches": 28
+    "upcoming_matches": 27
   },
-  "updated_at": "2026/12/11"
+  "updated_at": "2026/12/12"
 }

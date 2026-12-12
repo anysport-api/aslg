@@ -284,6 +284,20 @@
       },
       {
         "position": 6,
+        "team_id": "ast_4d32b15f3d4a408b9e3afbd4b975d533",
+        "team": "Paks",
+        "played": 17,
+        "wins": 7,
+        "draws": 3,
+        "losses": 7,
+        "goals_for": 31,
+        "goals_against": 30,
+        "goal_difference": 1,
+        "points": 24,
+        "form": "WLDLW"
+      },
+      {
+        "position": 7,
         "team_id": "ast_26649f0f41334847bfb2d4559458cc0a",
         "team": "Vasas",
         "played": 16,
@@ -295,20 +309,6 @@
         "goal_difference": 4,
         "points": 23,
         "form": "WWDLD"
-      },
-      {
-        "position": 7,
-        "team_id": "ast_4d32b15f3d4a408b9e3afbd4b975d533",
-        "team": "Paks",
-        "played": 16,
-        "wins": 6,
-        "draws": 3,
-        "losses": 7,
-        "goals_for": 29,
-        "goals_against": 29,
-        "goal_difference": 0,
-        "points": 21,
-        "form": "LDLWL"
       },
       {
         "position": 8,
@@ -370,15 +370,15 @@
         "position": 12,
         "team_id": "ast_c827bcbb7412479290c82d52024063fd",
         "team": "Nyiregyhaza",
-        "played": 16,
+        "played": 17,
         "wins": 4,
         "draws": 3,
-        "losses": 9,
-        "goals_for": 22,
-        "goals_against": 33,
-        "goal_difference": -11,
+        "losses": 10,
+        "goals_for": 23,
+        "goals_against": 35,
+        "goal_difference": -12,
         "points": 15,
-        "form": "WLLDL"
+        "form": "LWLLD"
       }
     ],
     "zh": [
@@ -459,6 +459,21 @@
       },
       {
         "position": 6,
+        "team_id": "ast_4d32b15f3d4a408b9e3afbd4b975d533",
+        "team": "帕克什",
+        "played": 17,
+        "wins": 7,
+        "draws": 3,
+        "losses": 7,
+        "goals_for": 31,
+        "goals_against": 30,
+        "goal_difference": 1,
+        "points": 24,
+        "form": "WLDLW",
+        "form_label": "胜负平负胜"
+      },
+      {
+        "position": 7,
         "team_id": "ast_26649f0f41334847bfb2d4559458cc0a",
         "team": "瓦萨什",
         "played": 16,
@@ -471,21 +486,6 @@
         "points": 23,
         "form": "WWDLD",
         "form_label": "胜胜平负平"
-      },
-      {
-        "position": 7,
-        "team_id": "ast_4d32b15f3d4a408b9e3afbd4b975d533",
-        "team": "帕克什",
-        "played": 16,
-        "wins": 6,
-        "draws": 3,
-        "losses": 7,
-        "goals_for": 29,
-        "goals_against": 29,
-        "goal_difference": 0,
-        "points": 21,
-        "form": "LDLWL",
-        "form_label": "负平负胜负"
       },
       {
         "position": 8,
@@ -551,16 +551,16 @@
         "position": 12,
         "team_id": "ast_c827bcbb7412479290c82d52024063fd",
         "team": "尼雷吉哈佐",
-        "played": 16,
+        "played": 17,
         "wins": 4,
         "draws": 3,
-        "losses": 9,
-        "goals_for": 22,
-        "goals_against": 33,
-        "goal_difference": -11,
+        "losses": 10,
+        "goals_for": 23,
+        "goals_against": 35,
+        "goal_difference": -12,
         "points": 15,
-        "form": "WLLDL",
-        "form_label": "胜负负平负"
+        "form": "LWLLD",
+        "form_label": "负胜负负平"
       }
     ]
   },
@@ -2505,7 +2505,7 @@
         "match_id": "as_8eb1931dfc7a4e60846d293a251c2b44",
         "date": "2026-12-14",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Not Started",
         "league": "匈牙利甲级联赛",
         "league_id": "asl_658d8e45c3ac485db250b9ca1214b3dd",
         "season": "2026/2027",
@@ -2517,7 +2517,9 @@
           "name": "普斯卡什学院",
           "team_id": "ast_beb2b09557624dd092d1e5a5a8702216"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "Groupama Arena",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_93e57563b35a42fc8a608ad7e7b81754",
@@ -2559,7 +2561,7 @@
         "match_id": "as_702bafefc7f043adaee8fcee5f4c4c89",
         "date": "2026-12-12",
         "time": "16:00",
-        "status": "16:00",
+        "status": "75",
         "league": "匈牙利甲级联赛",
         "league_id": "asl_658d8e45c3ac485db250b9ca1214b3dd",
         "season": "2026/2027",
@@ -2571,13 +2573,15 @@
           "name": "基什瓦尔达",
           "team_id": "ast_78838a5ca4054e8c97beb360dd3d160a"
         },
+        "ht_score": "1-0",
+        "reg_score": "2-0",
         "venue": ""
       },
       {
         "match_id": "as_76f338cc295d4c1fbf64525f8ac04745",
         "date": "2026-12-12",
         "time": "13:30",
-        "status": "13:30",
+        "status": "FT",
         "league": "匈牙利甲级联赛",
         "league_id": "asl_658d8e45c3ac485db250b9ca1214b3dd",
         "season": "2026/2027",
@@ -2589,7 +2593,10 @@
           "name": "尼雷吉哈佐",
           "team_id": "ast_c827bcbb7412479290c82d52024063fd"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_903d174af1524c98bab678a91328d02e",
@@ -4751,7 +4758,7 @@
         "match_id": "as_8eb1931dfc7a4e60846d293a251c2b44",
         "date": "2026-12-14",
         "time": "18:30",
-        "status": "18:30",
+        "status": "Not Started",
         "league": "匈牙利甲级联赛",
         "league_id": "asl_658d8e45c3ac485db250b9ca1214b3dd",
         "season": "2026/2027",
@@ -4763,7 +4770,9 @@
           "name": "普斯卡什学院",
           "team_id": "ast_beb2b09557624dd092d1e5a5a8702216"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "Groupama Arena",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_355c7658fe2342d3b0593ee3085ba18e",
@@ -4823,7 +4832,7 @@
         "match_id": "as_76f338cc295d4c1fbf64525f8ac04745",
         "date": "2026-12-12",
         "time": "13:30",
-        "status": "13:30",
+        "status": "FT",
         "league": "匈牙利甲级联赛",
         "league_id": "asl_658d8e45c3ac485db250b9ca1214b3dd",
         "season": "2026/2027",
@@ -4835,13 +4844,16 @@
           "name": "尼雷吉哈佐",
           "team_id": "ast_c827bcbb7412479290c82d52024063fd"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_702bafefc7f043adaee8fcee5f4c4c89",
         "date": "2026-12-12",
         "time": "16:00",
-        "status": "16:00",
+        "status": "75",
         "league": "匈牙利甲级联赛",
         "league_id": "asl_658d8e45c3ac485db250b9ca1214b3dd",
         "season": "2026/2027",
@@ -4853,6 +4865,8 @@
           "name": "基什瓦尔达",
           "team_id": "ast_78838a5ca4054e8c97beb360dd3d160a"
         },
+        "ht_score": "1-0",
+        "reg_score": "2-0",
         "venue": ""
       }
     ]
@@ -9947,13 +9961,13 @@
     }
   },
   "stats": {
-    "matches_completed": 96,
-    "total_goals": 293,
-    "avg_goals_per_match": 3.05,
-    "home_wins": 40,
+    "matches_completed": 98,
+    "total_goals": 298,
+    "avg_goals_per_match": 3.04,
+    "home_wins": 42,
     "draws": 26,
     "away_wins": 30,
-    "home_win_pct": 41.7,
+    "home_win_pct": 42.9,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -10753,5 +10767,5 @@
     "matches_current_season": 198,
     "upcoming_matches": 12
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/12"
 }

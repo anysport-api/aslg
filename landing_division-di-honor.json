@@ -3608,7 +3608,7 @@
         "match_id": "as_75c42f2824f241f6956d26f16627962a",
         "date": "2026-12-15",
         "time": "00:30",
-        "status": "00:30",
+        "status": "Not Started",
         "league": "阿鲁巴荣誉联赛",
         "league_id": "asl_c9bc1d47fb814f3f99ae91656ccb818a",
         "season": "2026/2027",
@@ -3620,7 +3620,9 @@
           "name": "布巴利",
           "team_id": "ast_34aea01e7a294f958b3d35a75a8b7d2b"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_d050a9ab016b42bda5e6276e7e9feb3d",
@@ -3680,7 +3682,7 @@
         "match_id": "as_f8ea846d757c4180a4dd83221d6a8d51",
         "date": "2026-12-12",
         "time": "00:30",
-        "status": "00:30",
+        "status": "FT",
         "league": "阿鲁巴荣誉联赛",
         "league_id": "asl_c9bc1d47fb814f3f99ae91656ccb818a",
         "season": "2026/2027",
@@ -3692,7 +3694,10 @@
           "name": "凯基提奥",
           "team_id": "ast_69f7142fdcc94832b7e791a7337a8a5f"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -7101,5 +7106,5 @@
     "matches_current_season": 145,
     "upcoming_matches": 10
   },
-  "updated_at": "2026/12/10"
+  "updated_at": "2026/12/12"
 }

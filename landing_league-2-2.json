@@ -1554,6 +1554,46 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_8d95a5c90ace4b439cb1f398dff140bd",
+        "date": "2027-01-26",
+        "time": "16:45",
+        "status": "Not Started",
+        "league": "卡塔尔联赛2",
+        "league_id": "asl_2cea02389d5f4c40ad905f851743d350",
+        "season": "2026/2027",
+        "home": {
+          "name": "卡塔尔U23",
+          "team_id": "ast_f560d730329a41b38dfa50146478ec1f"
+        },
+        "away": {
+          "name": "乌姆萨拉尔",
+          "team_id": "ast_0d49c659401c4826859dcf3e0fdb12c2"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_3d3db005b3a24298b2f8642178096abb",
+        "date": "2027-01-26",
+        "time": "14:45",
+        "status": "Not Started",
+        "league": "卡塔尔联赛2",
+        "league_id": "asl_2cea02389d5f4c40ad905f851743d350",
+        "season": "2026/2027",
+        "home": {
+          "name": "穆艾特尔SC",
+          "team_id": "ast_31e85bd6ee784f379e1048ae2cea9752"
+        },
+        "away": {
+          "name": "阿尔梅赛梅尔",
+          "team_id": "ast_624d93e48a4a4b64befa6a7f44350f58"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_25dfea36c6594761b32503188f92c840",
         "date": "2027-01-25",
         "time": "16:45",
@@ -1997,7 +2037,7 @@
         "match_id": "as_da1632702bce40c6bb4a4e19fba5c735",
         "date": "2026-12-12",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "卡塔尔联赛2",
         "league_id": "asl_2cea02389d5f4c40ad905f851743d350",
         "season": "2026/2027",
@@ -2009,13 +2049,16 @@
           "name": "阿尔哈里提亚特",
           "team_id": "ast_471c1a57195c4efa9882c40e424687dc"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_f76d17cad12a4a929ec9768d6bd42a59",
         "date": "2026-12-12",
         "time": "15:30",
-        "status": "15:30",
+        "status": "FT",
         "league": "卡塔尔联赛2",
         "league_id": "asl_2cea02389d5f4c40ad905f851743d350",
         "season": "2026/2027",
@@ -2027,47 +2070,8 @@
           "name": "阿尔马尔基亚",
           "team_id": "ast_ceb1a11a34fa42afb7de9b2eaad6c783"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_60475dfcb81343108a6df0e13bcc51e8",
-        "date": "2026-12-11",
-        "time": "15:30",
-        "status": "FT",
-        "league": "卡塔尔联赛2",
-        "league_id": "asl_2cea02389d5f4c40ad905f851743d350",
-        "season": "2026/2027",
-        "home": {
-          "name": "阿尔梅赛梅尔",
-          "team_id": "ast_624d93e48a4a4b64befa6a7f44350f58"
-        },
-        "away": {
-          "name": "阿尔霍尔",
-          "team_id": "ast_17092766659342e0b03e2f3b1e66a0a9"
-        },
         "ht_score": "0-0",
-        "reg_score": "0-1",
-        "venue": "",
-        "status_label": "完场"
-      },
-      {
-        "match_id": "as_083e2efacd5b4c17a93d2031302d8450",
-        "date": "2026-12-11",
-        "time": "13:00",
-        "status": "FT",
-        "league": "卡塔尔联赛2",
-        "league_id": "asl_2cea02389d5f4c40ad905f851743d350",
-        "season": "2026/2027",
-        "home": {
-          "name": "阿尔比达",
-          "team_id": "ast_b566eef99f7240e28850540fc3521456"
-        },
-        "away": {
-          "name": "阿尔瓦阿布",
-          "team_id": "ast_48de0fd53cf440c987fe7514de96e36a"
-        },
-        "ht_score": "1-0",
-        "reg_score": "2-2",
+        "reg_score": "0-2",
         "venue": "",
         "status_label": "完场"
       }
@@ -5603,5 +5607,5 @@
     "matches_current_season": 56,
     "upcoming_matches": 26
   },
-  "updated_at": "2026/12/11"
+  "updated_at": "2026/12/12"
 }

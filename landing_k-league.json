@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_18a01994129d41ae880a00c3633edd2b",
@@ -501,7 +501,7 @@
         "match_id": "as_36ea7970660f4985a1717eb879dc7ef8",
         "date": "2026-12-12",
         "time": "05:00",
-        "status": "05:00",
+        "status": "AET",
         "league": "韩国职业联赛",
         "league_id": "asl_18a01994129d41ae880a00c3633edd2b",
         "season": "2026",
@@ -513,7 +513,11 @@
           "name": "首尔E-Land",
           "team_id": "ast_311e5366590741a1acd19a3be2022863"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-1",
+        "et_score": "1-0",
+        "venue": "",
+        "status_label": "加时赛后结束"
       },
       {
         "match_id": "as_51ebd049e218409782fa12382d358ff7",
@@ -5330,7 +5334,7 @@
         "match_id": "as_36ea7970660f4985a1717eb879dc7ef8",
         "date": "2026-12-12",
         "time": "05:00",
-        "status": "05:00",
+        "status": "AET",
         "league": "韩国职业联赛",
         "league_id": "asl_18a01994129d41ae880a00c3633edd2b",
         "season": "2026",
@@ -5342,7 +5346,11 @@
           "name": "首尔E-Land",
           "team_id": "ast_311e5366590741a1acd19a3be2022863"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-1",
+        "et_score": "1-0",
+        "venue": "",
+        "status_label": "加时赛后结束"
       }
     ]
   },
@@ -7993,13 +8001,13 @@
     }
   },
   "stats": {
-    "matches_completed": 229,
-    "total_goals": 584,
+    "matches_completed": 230,
+    "total_goals": 586,
     "avg_goals_per_match": 2.55,
     "home_wins": 77,
-    "draws": 75,
+    "draws": 76,
     "away_wins": 77,
-    "home_win_pct": 33.6,
+    "home_win_pct": 33.5,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -8811,5 +8819,5 @@
     "matches_current_season": 230,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/12/11"
+  "updated_at": "2026/12/12"
 }

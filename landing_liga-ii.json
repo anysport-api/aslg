@@ -7456,7 +7456,7 @@
         "match_id": "as_cd6571f4e4cd40c2998fb4ee90c04610",
         "date": "2026-12-15",
         "time": "17:00",
-        "status": "17:00",
+        "status": "Not Started",
         "league": "罗马尼亚乙级联赛",
         "league_id": "asl_966dd3f0f24c4cf28705afdfbb287c4a",
         "season": "2026/2027",
@@ -7468,7 +7468,9 @@
           "name": "布加勒斯特星",
           "team_id": "ast_4e8904c12e734e01927f656089ddde29"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "康科迪亚体育场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_837ee3f9469540498bf8f8585ee99c02",
@@ -7546,7 +7548,7 @@
         "match_id": "as_94bb2bbc497e48989af0bc3647f9229e",
         "date": "2026-12-12",
         "time": "09:00",
-        "status": "09:00",
+        "status": "FT",
         "league": "罗马尼亚乙级联赛",
         "league_id": "asl_966dd3f0f24c4cf28705afdfbb287c4a",
         "season": "2026/2027",
@@ -7558,13 +7560,16 @@
           "name": "FC巴卡乌",
           "team_id": "ast_b325a3d7498b4d02bbcc2b68152efdb1"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_cc9848c8b8bb4a13920d26b60c750b16",
         "date": "2026-12-12",
         "time": "10:00",
-        "status": "10:00",
+        "status": "FT",
         "league": "罗马尼亚乙级联赛",
         "league_id": "asl_966dd3f0f24c4cf28705afdfbb287c4a",
         "season": "2026/2027",
@@ -7576,13 +7581,16 @@
           "name": "雷希塔体育俱乐部",
           "team_id": "ast_a39e13092fa74e798c07921071fb5284"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "5-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_2a0d4ecf77d14ce380e7c371d01b50e5",
         "date": "2026-12-12",
         "time": "09:00",
-        "status": "09:00",
+        "status": "FT",
         "league": "罗马尼亚乙级联赛",
         "league_id": "asl_966dd3f0f24c4cf28705afdfbb287c4a",
         "season": "2026/2027",
@@ -7594,13 +7602,16 @@
           "name": "格洛里亚比斯特里察",
           "team_id": "ast_b2cb7ab80af44c4b9d533f371aa56e1c"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_f704b458ec234e518e74bd872246e795",
         "date": "2026-12-12",
         "time": "09:00",
-        "status": "09:00",
+        "status": "FT",
         "league": "罗马尼亚乙级联赛",
         "league_id": "asl_966dd3f0f24c4cf28705afdfbb287c4a",
         "season": "2026/2027",
@@ -7612,13 +7623,16 @@
           "name": "波佩什蒂-莱奥尔登",
           "team_id": "ast_98ff0f383d2e41c3bfc21e38b5615d55"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_a432570ff6cf45e789fe4982c4d47caf",
         "date": "2026-12-12",
         "time": "09:00",
-        "status": "09:00",
+        "status": "FT",
         "league": "罗马尼亚乙级联赛",
         "league_id": "asl_966dd3f0f24c4cf28705afdfbb287c4a",
         "season": "2026/2027",
@@ -7630,26 +7644,8 @@
           "name": "杜姆布拉维塔CSC",
           "team_id": "ast_9c02a5368b44493c9449c2ebafda6a5c"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_339abca6996c43ea9092c9744ce4e7aa",
-        "date": "2026-12-11",
-        "time": "15:00",
-        "status": "FT",
-        "league": "罗马尼亚乙级联赛",
-        "league_id": "asl_966dd3f0f24c4cf28705afdfbb287c4a",
-        "season": "2026/2027",
-        "home": {
-          "name": "布加勒斯特迪纳摩CS",
-          "team_id": "ast_6ab32a5ba70a49499db8a6da2da8ccee"
-        },
-        "away": {
-          "name": "切塔提亚苏恰瓦",
-          "team_id": "ast_7f8e9226dd5947c3842ea880cbdd10f6"
-        },
-        "ht_score": "0-0",
-        "reg_score": "2-2",
+        "ht_score": "2-1",
+        "reg_score": "4-1",
         "venue": "",
         "status_label": "完场"
       }
@@ -11215,7 +11211,7 @@
     "teams_all_time": 61,
     "standings_rows_current": 22,
     "matches_current_season": 319,
-    "upcoming_matches": 11
+    "upcoming_matches": 10
   },
-  "updated_at": "2026/12/11"
+  "updated_at": "2026/12/12"
 }

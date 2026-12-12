@@ -5083,7 +5083,7 @@
         "match_id": "as_7ad453d677d142cbb8e8a92ace7a4b48",
         "date": "2026-12-12",
         "time": "12:30",
-        "status": "12:30",
+        "status": "FT",
         "league": "阿尔巴尼亚超级联赛",
         "league_id": "asl_8e10d4f1fad747e8869aa1fcebd23ccf",
         "season": "2026/2027",
@@ -5095,13 +5095,16 @@
           "name": "KF 提拉纳",
           "team_id": "ast_fa284fc1bf3b474f9ac32147076f8153"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_70f953e613584cd2a7e6ce51131df873",
         "date": "2026-12-12",
         "time": "15:00",
-        "status": "15:00",
+        "status": "FT",
         "league": "阿尔巴尼亚超级联赛",
         "league_id": "asl_8e10d4f1fad747e8869aa1fcebd23ccf",
         "season": "2026/2027",
@@ -5113,7 +5116,10 @@
           "name": "斯肯德尔贝乌",
           "team_id": "ast_62ce2bd0d4ea46aeb6e74cc9e5b7e956"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-1",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -9875,5 +9881,5 @@
     "matches_current_season": 190,
     "upcoming_matches": 15
   },
-  "updated_at": "2026/12/09"
+  "updated_at": "2026/12/12"
 }

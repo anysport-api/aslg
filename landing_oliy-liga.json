@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
@@ -635,7 +635,7 @@
         "match_id": "as_c3c341c469d04686b06d1d8220320e14",
         "date": "2026-12-12",
         "time": "10:00",
-        "status": "10:00",
+        "status": "AET",
         "league": "乌兹别克斯坦Oliy Liga",
         "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
         "season": "2026",
@@ -647,7 +647,11 @@
           "name": "奥林匹克-莫比乌斯",
           "team_id": "ast_9617ff3314734d51a7cb89c45c2ccddd"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-0",
+        "et_score": "1-0",
+        "venue": "",
+        "status_label": "加时赛后结束"
       },
       {
         "match_id": "as_72fb2b100495482ba8d330493fdf01ab",
@@ -5758,7 +5762,7 @@
         "match_id": "as_c3c341c469d04686b06d1d8220320e14",
         "date": "2026-12-12",
         "time": "10:00",
-        "status": "10:00",
+        "status": "AET",
         "league": "乌兹别克斯坦Oliy Liga",
         "league_id": "asl_e08c5d7125d2469290a30cab4af5a162",
         "season": "2026",
@@ -5770,7 +5774,11 @@
           "name": "奥林匹克-莫比乌斯",
           "team_id": "ast_9617ff3314734d51a7cb89c45c2ccddd"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-0",
+        "et_score": "1-0",
+        "venue": "",
+        "status_label": "加时赛后结束"
       }
     ]
   },
@@ -7657,13 +7665,13 @@
     }
   },
   "stats": {
-    "matches_completed": 243,
+    "matches_completed": 244,
     "total_goals": 638,
-    "avg_goals_per_match": 2.63,
+    "avg_goals_per_match": 2.61,
     "home_wins": 102,
-    "draws": 55,
+    "draws": 56,
     "away_wins": 86,
-    "home_win_pct": 42.0,
+    "home_win_pct": 41.8,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -8463,5 +8471,5 @@
     "matches_current_season": 244,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/12/11"
+  "updated_at": "2026/12/12"
 }
