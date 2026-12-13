@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026-2027",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_acaed9447d6243ef8e01f892857edab2",
@@ -260,15 +260,15 @@
         "position": 5,
         "team_id": "ast_2ccb80939ca744f899eab89afe738e64",
         "team": "Sileks",
-        "played": 17,
+        "played": 18,
         "wins": 7,
         "draws": 6,
-        "losses": 4,
+        "losses": 5,
         "goals_for": 24,
-        "goals_against": 13,
-        "goal_difference": 11,
+        "goals_against": 16,
+        "goal_difference": 8,
         "points": 27,
-        "form": "WWWDL"
+        "form": "LWWWD"
       },
       {
         "position": 6,
@@ -330,15 +330,15 @@
         "position": 10,
         "team_id": "ast_f7e95c1763ed412baf7e53dcdeb51d7a",
         "team": "Arsimi",
-        "played": 17,
-        "wins": 2,
+        "played": 18,
+        "wins": 3,
         "draws": 5,
         "losses": 10,
-        "goals_for": 14,
+        "goals_for": 17,
         "goals_against": 35,
-        "goal_difference": -21,
-        "points": 11,
-        "form": "LDLLL"
+        "goal_difference": -18,
+        "points": 14,
+        "form": "WLDLL"
       }
     ],
     "zh": [
@@ -406,16 +406,16 @@
         "position": 5,
         "team_id": "ast_2ccb80939ca744f899eab89afe738e64",
         "team": "西莱克斯",
-        "played": 17,
+        "played": 18,
         "wins": 7,
         "draws": 6,
-        "losses": 4,
+        "losses": 5,
         "goals_for": 24,
-        "goals_against": 13,
-        "goal_difference": 11,
+        "goals_against": 16,
+        "goal_difference": 8,
         "points": 27,
-        "form": "WWWDL",
-        "form_label": "胜胜胜平负"
+        "form": "LWWWD",
+        "form_label": "负胜胜胜平"
       },
       {
         "position": 6,
@@ -481,16 +481,16 @@
         "position": 10,
         "team_id": "ast_f7e95c1763ed412baf7e53dcdeb51d7a",
         "team": "阿尔西米",
-        "played": 17,
-        "wins": 2,
+        "played": 18,
+        "wins": 3,
         "draws": 5,
         "losses": 10,
-        "goals_for": 14,
+        "goals_for": 17,
         "goals_against": 35,
-        "goal_difference": -21,
-        "points": 11,
-        "form": "LDLLL",
-        "form_label": "负平负负负"
+        "goal_difference": -18,
+        "points": 14,
+        "form": "WLDLL",
+        "form_label": "胜负平负负"
       }
     ]
   },
@@ -515,7 +515,7 @@
         "match_id": "as_1bbd9d57d3594c0598b60156a9e17fc9",
         "date": "2026-12-13",
         "time": "12:00",
-        "status": "12:00",
+        "status": "FT",
         "league": "北马其顿甲级联赛",
         "league_id": "asl_acaed9447d6243ef8e01f892857edab2",
         "season": "2026/2027",
@@ -527,13 +527,16 @@
           "name": "蒂克维斯",
           "team_id": "ast_8beca98a12ac459db65a07bceeea89cf"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_c8d3e26c0a3d42edb1fcac462e39b177",
         "date": "2026-12-13",
         "time": "11:00",
-        "status": "11:00",
+        "status": "FT",
         "league": "北马其顿甲级联赛",
         "league_id": "asl_acaed9447d6243ef8e01f892857edab2",
         "season": "2026/2027",
@@ -545,7 +548,10 @@
           "name": "阿尔西米",
           "team_id": "ast_f7e95c1763ed412baf7e53dcdeb51d7a"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_27f832bbf1be4ed8bd0b0521f5b04503",
@@ -2401,7 +2407,7 @@
         "match_id": "as_c8d3e26c0a3d42edb1fcac462e39b177",
         "date": "2026-12-13",
         "time": "11:00",
-        "status": "11:00",
+        "status": "FT",
         "league": "北马其顿甲级联赛",
         "league_id": "asl_acaed9447d6243ef8e01f892857edab2",
         "season": "2026/2027",
@@ -2413,13 +2419,16 @@
           "name": "阿尔西米",
           "team_id": "ast_f7e95c1763ed412baf7e53dcdeb51d7a"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_1bbd9d57d3594c0598b60156a9e17fc9",
         "date": "2026-12-13",
         "time": "12:00",
-        "status": "12:00",
+        "status": "FT",
         "league": "北马其顿甲级联赛",
         "league_id": "asl_acaed9447d6243ef8e01f892857edab2",
         "season": "2026/2027",
@@ -2431,47 +2440,8 @@
           "name": "蒂克维斯",
           "team_id": "ast_8beca98a12ac459db65a07bceeea89cf"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_ce7cc610494c4658857bef56ea27278c",
-        "date": "2026-12-12",
-        "time": "11:00",
-        "status": "FT",
-        "league": "北马其顿甲级联赛",
-        "league_id": "asl_acaed9447d6243ef8e01f892857edab2",
-        "season": "2026/2027",
-        "home": {
-          "name": "瓦尔达尔",
-          "team_id": "ast_8b6077284f384712b80402b56942c716"
-        },
-        "away": {
-          "name": "斯科普耶足球俱乐部",
-          "team_id": "ast_8dfd99953954409084e10ee0a940e6f3"
-        },
-        "ht_score": "2-0",
-        "reg_score": "4-0",
-        "venue": "",
-        "status_label": "完场"
-      },
-      {
-        "match_id": "as_27f832bbf1be4ed8bd0b0521f5b04503",
-        "date": "2026-12-12",
-        "time": "12:00",
-        "status": "FT",
-        "league": "北马其顿甲级联赛",
-        "league_id": "asl_acaed9447d6243ef8e01f892857edab2",
-        "season": "2026/2027",
-        "home": {
-          "name": "斯特鲁加",
-          "team_id": "ast_965619c16f2b4b74afad18c4ed693e7a"
-        },
-        "away": {
-          "name": "巴什基米",
-          "team_id": "ast_3956e9917d7d47f1b7340de4964b936e"
-        },
-        "ht_score": "1-1",
-        "reg_score": "4-1",
+        "ht_score": "1-0",
+        "reg_score": "1-0",
         "venue": "",
         "status_label": "完场"
       }
@@ -6552,13 +6522,13 @@
     }
   },
   "stats": {
-    "matches_completed": 88,
-    "total_goals": 229,
-    "avg_goals_per_match": 2.6,
-    "home_wins": 38,
+    "matches_completed": 90,
+    "total_goals": 233,
+    "avg_goals_per_match": 2.59,
+    "home_wins": 39,
     "draws": 21,
-    "away_wins": 29,
-    "home_win_pct": 43.2,
+    "away_wins": 30,
+    "home_win_pct": 43.3,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -7356,7 +7326,7 @@
     "teams_all_time": 37,
     "standings_rows_current": 10,
     "matches_current_season": 90,
-    "upcoming_matches": 4
+    "upcoming_matches": 2
   },
-  "updated_at": "2026/12/12"
+  "updated_at": "2026/12/13"
 }

@@ -335,57 +335,57 @@
         "position": 13,
         "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
         "team": "Tecnico U.",
-        "played": 39,
+        "played": 40,
         "wins": 14,
         "draws": 4,
-        "losses": 21,
+        "losses": 22,
         "goals_for": 41,
-        "goals_against": 50,
-        "goal_difference": -9,
+        "goals_against": 51,
+        "goal_difference": -10,
         "points": 46,
-        "form": "WWWLD"
+        "form": "LWWWL"
       },
       {
         "position": 14,
         "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
         "team": "Orense",
-        "played": 39,
-        "wins": 11,
+        "played": 40,
+        "wins": 12,
         "draws": 9,
         "losses": 19,
-        "goals_for": 48,
+        "goals_for": 52,
         "goals_against": 57,
-        "goal_difference": -9,
-        "points": 42,
-        "form": "LWLLD"
+        "goal_difference": -5,
+        "points": 45,
+        "form": "WLWLL"
       },
       {
         "position": 15,
         "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
         "team": "Delfin",
-        "played": 39,
-        "wins": 10,
+        "played": 40,
+        "wins": 11,
         "draws": 9,
         "losses": 20,
-        "goals_for": 33,
+        "goals_for": 34,
         "goals_against": 49,
-        "goal_difference": -16,
-        "points": 39,
-        "form": "LLDLW"
+        "goal_difference": -15,
+        "points": 42,
+        "form": "WLLDL"
       },
       {
         "position": 16,
         "team_id": "ast_7d7851a20cff48739670bd26567661a4",
         "team": "Manta",
-        "played": 39,
+        "played": 40,
         "wins": 9,
         "draws": 7,
-        "losses": 23,
+        "losses": 24,
         "goals_for": 32,
-        "goals_against": 61,
-        "goal_difference": -29,
+        "goals_against": 65,
+        "goal_difference": -33,
         "points": 34,
-        "form": "LLDWW"
+        "form": "LLLDW"
       }
     ],
     "zh": [
@@ -572,61 +572,61 @@
         "position": 13,
         "team_id": "ast_879e96bef6454562ab9ff79246715ed7",
         "team": "技术大学队",
-        "played": 39,
+        "played": 40,
         "wins": 14,
         "draws": 4,
-        "losses": 21,
+        "losses": 22,
         "goals_for": 41,
-        "goals_against": 50,
-        "goal_difference": -9,
+        "goals_against": 51,
+        "goal_difference": -10,
         "points": 46,
-        "form": "WWWLD",
-        "form_label": "胜胜胜负平"
+        "form": "LWWWL",
+        "form_label": "负胜胜胜负"
       },
       {
         "position": 14,
         "team_id": "ast_f084cf0aec8147b1b442003952c33c47",
         "team": "奥伦塞",
-        "played": 39,
-        "wins": 11,
+        "played": 40,
+        "wins": 12,
         "draws": 9,
         "losses": 19,
-        "goals_for": 48,
+        "goals_for": 52,
         "goals_against": 57,
-        "goal_difference": -9,
-        "points": 42,
-        "form": "LWLLD",
-        "form_label": "负胜负负平"
+        "goal_difference": -5,
+        "points": 45,
+        "form": "WLWLL",
+        "form_label": "胜负胜负负"
       },
       {
         "position": 15,
         "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d",
         "team": "德尔芬",
-        "played": 39,
-        "wins": 10,
+        "played": 40,
+        "wins": 11,
         "draws": 9,
         "losses": 20,
-        "goals_for": 33,
+        "goals_for": 34,
         "goals_against": 49,
-        "goal_difference": -16,
-        "points": 39,
-        "form": "LLDLW",
-        "form_label": "负负平负胜"
+        "goal_difference": -15,
+        "points": 42,
+        "form": "WLLDL",
+        "form_label": "胜负负平负"
       },
       {
         "position": 16,
         "team_id": "ast_7d7851a20cff48739670bd26567661a4",
         "team": "曼塔",
-        "played": 39,
+        "played": 40,
         "wins": 9,
         "draws": 7,
-        "losses": 23,
+        "losses": 24,
         "goals_for": 32,
-        "goals_against": 61,
-        "goal_difference": -29,
+        "goals_against": 65,
+        "goal_difference": -33,
         "points": 34,
-        "form": "LLDWW",
-        "form_label": "负负平胜胜"
+        "form": "LLLDW",
+        "form_label": "负负负平胜"
       }
     ]
   },
@@ -3111,7 +3111,7 @@
         "match_id": "as_2a0df5e35b7140208bc937e597576a50",
         "date": "2026-12-12",
         "time": "21:30",
-        "status": "21:30",
+        "status": "FT",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3123,13 +3123,16 @@
           "name": "技术大学队",
           "team_id": "ast_879e96bef6454562ab9ff79246715ed7"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_b34efadf797549beb99f96e484604356",
         "date": "2026-12-12",
         "time": "21:30",
-        "status": "21:30",
+        "status": "FT",
         "league": "厄瓜多尔职业联赛",
         "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
         "season": "2026",
@@ -3141,7 +3144,10 @@
           "name": "曼塔",
           "team_id": "ast_7d7851a20cff48739670bd26567661a4"
         },
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "4-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_cdb65d895e184c0ca5f840415e3b66fb",
@@ -9645,42 +9651,6 @@
           "team_id": "ast_92f7b4620b7e477d8d5eb57eb8f036e6"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_b34efadf797549beb99f96e484604356",
-        "date": "2026-12-12",
-        "time": "21:30",
-        "status": "21:30",
-        "league": "厄瓜多尔职业联赛",
-        "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
-        "season": "2026",
-        "home": {
-          "name": "奥伦塞",
-          "team_id": "ast_f084cf0aec8147b1b442003952c33c47"
-        },
-        "away": {
-          "name": "曼塔",
-          "team_id": "ast_7d7851a20cff48739670bd26567661a4"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_2a0df5e35b7140208bc937e597576a50",
-        "date": "2026-12-12",
-        "time": "21:30",
-        "status": "21:30",
-        "league": "厄瓜多尔职业联赛",
-        "league_id": "asl_d92d453bc7284a2aae91b2b988518ea7",
-        "season": "2026",
-        "home": {
-          "name": "德尔芬",
-          "team_id": "ast_fa769caa8fc049b884e6d19f59bb3a7d"
-        },
-        "away": {
-          "name": "技术大学队",
-          "team_id": "ast_879e96bef6454562ab9ff79246715ed7"
-        },
-        "venue": ""
       }
     ]
   },
@@ -14358,13 +14328,13 @@
     }
   },
   "stats": {
-    "matches_completed": 307,
-    "total_goals": 723,
+    "matches_completed": 309,
+    "total_goals": 728,
     "avg_goals_per_match": 2.36,
-    "home_wins": 139,
+    "home_wins": 141,
     "draws": 76,
     "away_wins": 92,
-    "home_win_pct": 45.3,
+    "home_win_pct": 45.6,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -15180,7 +15150,7 @@
     "teams_all_time": 32,
     "standings_rows_current": 16,
     "matches_current_season": 312,
-    "upcoming_matches": 5
+    "upcoming_matches": 3
   },
-  "updated_at": "2026/12/12"
+  "updated_at": "2026/12/13"
 }

@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
@@ -3525,7 +3525,7 @@
         "match_id": "as_53fae1e9b26d47da93808fd3281fbf9a",
         "date": "2026-12-12",
         "time": "22:00",
-        "status": "22:00",
+        "status": "Pen.",
         "league": "阿根廷甲级联赛",
         "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
         "season": "2026",
@@ -3537,7 +3537,12 @@
           "name": "河床",
           "team_id": "ast_a21ae05042084a41849a463746b31db6"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-0",
+        "et_score": "0-0",
+        "penalty_score": "2-4",
+        "venue": "",
+        "status_label": "点球决胜"
       },
       {
         "match_id": "as_77236f850e104670a46be6a0236fe6bf",
@@ -14237,26 +14242,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_53fae1e9b26d47da93808fd3281fbf9a",
-        "date": "2026-12-12",
-        "time": "22:00",
-        "status": "22:00",
-        "league": "阿根廷甲级联赛",
-        "league_id": "asl_feda5bb98ffa451788eba5c86add450a",
-        "season": "2026",
-        "home": {
-          "name": "罗萨里奥中央",
-          "team_id": "ast_6758f53a77794af895fc91a41278ee27"
-        },
-        "away": {
-          "name": "河床",
-          "team_id": "ast_a21ae05042084a41849a463746b31db6"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -21871,13 +21857,13 @@
     }
   },
   "stats": {
-    "matches_completed": 509,
+    "matches_completed": 510,
     "total_goals": 1125,
     "avg_goals_per_match": 2.21,
     "home_wins": 217,
-    "draws": 149,
+    "draws": 150,
     "away_wins": 143,
-    "home_win_pct": 42.6,
+    "home_win_pct": 42.5,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -22700,7 +22686,7 @@
     "teams_all_time": 45,
     "standings_rows_current": 30,
     "matches_current_season": 510,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/12"
+  "updated_at": "2026/12/13"
 }

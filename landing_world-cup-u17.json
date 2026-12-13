@@ -4923,7 +4923,7 @@
         "match_id": "as_e1ddb2190d274d03915084390fab62ba",
         "date": "2026-12-13",
         "time": "16:00",
-        "status": "16:00",
+        "status": "39",
         "league": "世界杯U17",
         "league_id": "asl_5298ee57d4fe4e31af4b1b3e35950f99",
         "season": "2026",
@@ -4935,13 +4935,15 @@
           "name": "意大利U17",
           "team_id": "ast_43dec64f64d64c00b05c0bee778486dc"
         },
+        "ht_score": "1-1",
+        "reg_score": "1-1",
         "venue": ""
       },
       {
         "match_id": "as_b1834503046448efbee6cc07052bdf95",
         "date": "2026-12-13",
         "time": "12:30",
-        "status": "12:30",
+        "status": "FT",
         "league": "世界杯U17",
         "league_id": "asl_5298ee57d4fe4e31af4b1b3e35950f99",
         "season": "2026",
@@ -4953,7 +4955,10 @@
           "name": "法国U17",
           "team_id": "ast_2998f0d2e85441bba0efb4922963e75e"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -7424,5 +7429,5 @@
     "matches_current_season": 164,
     "upcoming_matches": 2
   },
-  "updated_at": "2026/12/12"
+  "updated_at": "2026/12/13"
 }

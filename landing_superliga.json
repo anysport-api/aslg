@@ -4247,7 +4247,7 @@
         "match_id": "as_4b1909078fca498990aa4a859f0ca055",
         "date": "2026-12-19",
         "time": "12:00",
-        "status": "Not Started",
+        "status": "12:00",
         "league": "科索沃超级联赛",
         "league_id": "asl_f0e4759c152a4105ac0d81cdb7dfa60c",
         "season": "2026/2027",
@@ -4259,15 +4259,13 @@
           "name": "杜卡吉尼",
           "team_id": "ast_bd371799564a481785924d924d92b1c4"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_89637dcf14b14b1c8c30c31b71c2a61d",
         "date": "2026-12-19",
         "time": "12:00",
-        "status": "Not Started",
+        "status": "12:00",
         "league": "科索沃超级联赛",
         "league_id": "asl_f0e4759c152a4105ac0d81cdb7dfa60c",
         "season": "2026/2027",
@@ -4279,9 +4277,7 @@
           "name": "吉拉尼",
           "team_id": "ast_0080a19e5d9a4ad887ba342107c79e87"
         },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_cfaf469beb454519927eba20332859dc",
@@ -4305,7 +4301,7 @@
         "match_id": "as_0ce93b008a684956b3f0454306f37472",
         "date": "2026-12-13",
         "time": "12:00",
-        "status": "12:00",
+        "status": "FT",
         "league": "科索沃超级联赛",
         "league_id": "asl_f0e4759c152a4105ac0d81cdb7dfa60c",
         "season": "2026/2027",
@@ -4317,13 +4313,16 @@
           "name": "德里塔",
           "team_id": "ast_a5e53008d0ea416192a29f79463a82f3"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_b80360a707a74c3389f2c4b91bbf66c0",
         "date": "2026-12-13",
         "time": "12:00",
-        "status": "12:00",
+        "status": "FT",
         "league": "科索沃超级联赛",
         "league_id": "asl_f0e4759c152a4105ac0d81cdb7dfa60c",
         "season": "2026/2027",
@@ -4335,47 +4334,8 @@
           "name": "普里什蒂纳",
           "team_id": "ast_e422aaeeee324aadb7d3b6864375afba"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_bdfb8c28624c4bc785241a63e4ea2b3c",
-        "date": "2026-12-12",
-        "time": "13:00",
-        "status": "FT",
-        "league": "科索沃超级联赛",
-        "league_id": "asl_f0e4759c152a4105ac0d81cdb7dfa60c",
-        "season": "2026/2027",
-        "home": {
-          "name": "吉拉尼",
-          "team_id": "ast_0080a19e5d9a4ad887ba342107c79e87"
-        },
-        "away": {
-          "name": "武什特里亚",
-          "team_id": "ast_fd41ceb6da0c48989d96f25648f8875e"
-        },
-        "ht_score": "1-0",
-        "reg_score": "4-0",
-        "venue": "",
-        "status_label": "完场"
-      },
-      {
-        "match_id": "as_c1c0c3cfa78745578c6b22ad05f2548f",
-        "date": "2026-12-12",
-        "time": "12:00",
-        "status": "FT",
-        "league": "科索沃超级联赛",
-        "league_id": "asl_f0e4759c152a4105ac0d81cdb7dfa60c",
-        "season": "2026/2027",
-        "home": {
-          "name": "巴尔坎",
-          "team_id": "ast_4588bcdf9c6743749e58a3260c19c6ea"
-        },
-        "away": {
-          "name": "KF 利拉皮",
-          "team_id": "ast_74a7a58d6f01407e80a34dbdf4db2aa8"
-        },
-        "ht_score": "1-0",
-        "reg_score": "4-0",
+        "ht_score": "0-0",
+        "reg_score": "1-1",
         "venue": "",
         "status_label": "完场"
       }
@@ -6399,7 +6359,7 @@
     "teams_all_time": 19,
     "standings_rows_current": 10,
     "matches_current_season": 182,
-    "upcoming_matches": 9
+    "upcoming_matches": 7
   },
-  "updated_at": "2026/12/12"
+  "updated_at": "2026/12/13"
 }

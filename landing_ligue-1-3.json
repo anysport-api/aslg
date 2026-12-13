@@ -6801,7 +6801,7 @@
         "match_id": "as_17d253a0fe1f48179c648eaa221ebea3",
         "date": "2026-12-19",
         "time": "13:00",
-        "status": "Not Started",
+        "status": "13:00",
         "league": "突尼斯甲级联赛",
         "league_id": "asl_fc1b7ecd8ef04964ac640b817134add0",
         "season": "2026/2027",
@@ -6813,15 +6813,13 @@
           "name": "比泽尔廷",
           "team_id": "ast_020ca36fb79740b7856df0d5d230c1cd"
         },
-        "ht_score": "-",
-        "venue": "Metlaoui Municipal stadium",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_d557dbe14f81445db4db6bb29779effa",
         "date": "2026-12-13",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "突尼斯甲级联赛",
         "league_id": "asl_fc1b7ecd8ef04964ac640b817134add0",
         "season": "2026/2027",
@@ -6833,13 +6831,16 @@
           "name": "突尼斯",
           "team_id": "ast_5ebed0f2bfd245228aa4149022b9924e"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_6ccf665419c34312aab6beac74b684e3",
         "date": "2026-12-13",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "突尼斯甲级联赛",
         "league_id": "asl_fc1b7ecd8ef04964ac640b817134add0",
         "season": "2026/2027",
@@ -6851,26 +6852,8 @@
           "name": "哈马姆-利夫",
           "team_id": "ast_3dd2878411dd4ec4ae0bf726e1d695de"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_69f5142ab12c4205b3252dcd0ae62074",
-        "date": "2026-12-12",
-        "time": "13:00",
-        "status": "FT",
-        "league": "突尼斯甲级联赛",
-        "league_id": "asl_fc1b7ecd8ef04964ac640b817134add0",
-        "season": "2026/2027",
-        "home": {
-          "name": "非洲俱乐部",
-          "team_id": "ast_9e5749288153412491152dec99fe429d"
-        },
-        "away": {
-          "name": "奥姆兰",
-          "team_id": "ast_33b33fd78ee647239f9f3e318a0adb0b"
-        },
         "ht_score": "1-0",
-        "reg_score": "2-0",
+        "reg_score": "1-0",
         "venue": "",
         "status_label": "完场"
       }
@@ -9640,7 +9623,7 @@
     "teams_all_time": 24,
     "standings_rows_current": 16,
     "matches_current_season": 240,
-    "upcoming_matches": 43
+    "upcoming_matches": 42
   },
-  "updated_at": "2026/12/12"
+  "updated_at": "2026/12/13"
 }
