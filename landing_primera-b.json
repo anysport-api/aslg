@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_cdead360d3674c78a3ae77db31577405",
@@ -563,7 +563,7 @@
         "match_id": "as_cb0f5da298f24c668acc5433be080a07",
         "date": "2026-12-13",
         "time": "23:30",
-        "status": "23:30",
+        "status": "FT",
         "league": "智利B级联赛",
         "league_id": "asl_cdead360d3674c78a3ae77db31577405",
         "season": "2026",
@@ -575,7 +575,10 @@
           "name": "安托法加斯塔",
           "team_id": "ast_86faf5a093c04da5a07943234315037a"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_39dc9ffaee14498fb052d625c2291090",
@@ -5872,26 +5875,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_cb0f5da298f24c668acc5433be080a07",
-        "date": "2026-12-13",
-        "time": "23:30",
-        "status": "23:30",
-        "league": "智利B级联赛",
-        "league_id": "asl_cdead360d3674c78a3ae77db31577405",
-        "season": "2026",
-        "home": {
-          "name": "圣路易斯",
-          "team_id": "ast_def3eed8eb6b4522934c849bef7b482b"
-        },
-        "away": {
-          "name": "安托法加斯塔",
-          "team_id": "ast_86faf5a093c04da5a07943234315037a"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -8000,13 +7984,13 @@
     }
   },
   "stats": {
-    "matches_completed": 252,
+    "matches_completed": 253,
     "total_goals": 669,
-    "avg_goals_per_match": 2.65,
+    "avg_goals_per_match": 2.64,
     "home_wins": 109,
-    "draws": 74,
+    "draws": 75,
     "away_wins": 69,
-    "home_win_pct": 43.3,
+    "home_win_pct": 43.1,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -8804,7 +8788,7 @@
     "teams_all_time": 27,
     "standings_rows_current": 16,
     "matches_current_season": 253,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/13"
+  "updated_at": "2026/12/14"
 }

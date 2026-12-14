@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_4b04d7a821fd40dfaaa9053c24929f9b",
@@ -3101,7 +3101,7 @@
         "match_id": "as_f154d5b781ac4414a65afffeb1660871",
         "date": "2026-12-13",
         "time": "22:00",
-        "status": "22:00",
+        "status": "Pen.",
         "league": "秘鲁甲级联赛",
         "league_id": "asl_4b04d7a821fd40dfaaa9053c24929f9b",
         "season": "2026",
@@ -3113,7 +3113,12 @@
           "name": "大学生队",
           "team_id": "ast_edb7d3d8538946b68c5810c45c96b0f1"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "0-1",
+        "et_score": "0-0",
+        "penalty_score": "6-5",
+        "venue": "",
+        "status_label": "点球决胜"
       },
       {
         "match_id": "as_1c95e18b34ba4584971a720cdcc496b2",
@@ -9605,26 +9610,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_f154d5b781ac4414a65afffeb1660871",
-        "date": "2026-12-13",
-        "time": "22:00",
-        "status": "22:00",
-        "league": "秘鲁甲级联赛",
-        "league_id": "asl_4b04d7a821fd40dfaaa9053c24929f9b",
-        "season": "2026",
-        "home": {
-          "name": "阿利安萨利马",
-          "team_id": "ast_f26de23628014607a355311be3e4723a"
-        },
-        "away": {
-          "name": "大学生队",
-          "team_id": "ast_edb7d3d8538946b68c5810c45c96b0f1"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -15087,13 +15073,13 @@
     }
   },
   "stats": {
-    "matches_completed": 309,
-    "total_goals": 874,
-    "avg_goals_per_match": 2.83,
+    "matches_completed": 310,
+    "total_goals": 875,
+    "avg_goals_per_match": 2.82,
     "home_wins": 159,
     "draws": 77,
-    "away_wins": 73,
-    "home_win_pct": 51.5,
+    "away_wins": 74,
+    "home_win_pct": 51.3,
     "biggest_win": {
       "margin": 8,
       "match": {
@@ -15898,7 +15884,7 @@
     "teams_all_time": 48,
     "standings_rows_current": 18,
     "matches_current_season": 310,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/13"
+  "updated_at": "2026/12/14"
 }

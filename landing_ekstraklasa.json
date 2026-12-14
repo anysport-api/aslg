@@ -276,6 +276,20 @@
       },
       {
         "position": 5,
+        "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
+        "team": "GKS Katowice",
+        "played": 18,
+        "wins": 9,
+        "draws": 1,
+        "losses": 8,
+        "goals_for": 34,
+        "goals_against": 25,
+        "goal_difference": 9,
+        "points": 28,
+        "form": "WDWLL"
+      },
+      {
+        "position": 6,
         "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
         "team": "Piast Gliwice",
         "played": 17,
@@ -289,7 +303,7 @@
         "form": "LWWDD"
       },
       {
-        "position": 6,
+        "position": 7,
         "team_id": "ast_fd8dbd7427c945e991540fd5d719becc",
         "team": "Pogon Szczecin",
         "played": 17,
@@ -303,7 +317,7 @@
         "form": "DLWLL"
       },
       {
-        "position": 7,
+        "position": 8,
         "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
         "team": "Jagiellonia",
         "played": 17,
@@ -317,32 +331,18 @@
         "form": "LWWLW"
       },
       {
-        "position": 8,
+        "position": 9,
         "team_id": "ast_d567c027da1646688ca1e8946a92e588",
         "team": "Wisla",
-        "played": 17,
+        "played": 18,
         "wins": 7,
         "draws": 5,
-        "losses": 5,
-        "goals_for": 23,
-        "goals_against": 21,
-        "goal_difference": 2,
+        "losses": 6,
+        "goals_for": 26,
+        "goals_against": 26,
+        "goal_difference": 0,
         "points": 26,
-        "form": "LDDWL"
-      },
-      {
-        "position": 9,
-        "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
-        "team": "GKS Katowice",
-        "played": 17,
-        "wins": 8,
-        "draws": 1,
-        "losses": 8,
-        "goals_for": 29,
-        "goals_against": 22,
-        "goal_difference": 7,
-        "points": 25,
-        "form": "DWLLW"
+        "form": "LLDDW"
       },
       {
         "position": 10,
@@ -534,6 +534,21 @@
       },
       {
         "position": 5,
+        "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
+        "team": "GKS卡托维兹",
+        "played": 18,
+        "wins": 9,
+        "draws": 1,
+        "losses": 8,
+        "goals_for": 34,
+        "goals_against": 25,
+        "goal_difference": 9,
+        "points": 28,
+        "form": "WDWLL",
+        "form_label": "胜平胜负负"
+      },
+      {
+        "position": 6,
         "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
         "team": "皮亚斯特格利维采",
         "played": 17,
@@ -548,7 +563,7 @@
         "form_label": "负胜胜平平"
       },
       {
-        "position": 6,
+        "position": 7,
         "team_id": "ast_fd8dbd7427c945e991540fd5d719becc",
         "team": "波贡什切青",
         "played": 17,
@@ -563,7 +578,7 @@
         "form_label": "平负胜负负"
       },
       {
-        "position": 7,
+        "position": 8,
         "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
         "team": "雅吉隆尼亚",
         "played": 17,
@@ -578,34 +593,19 @@
         "form_label": "负胜胜负胜"
       },
       {
-        "position": 8,
+        "position": 9,
         "team_id": "ast_d567c027da1646688ca1e8946a92e588",
         "team": "维斯瓦",
-        "played": 17,
+        "played": 18,
         "wins": 7,
         "draws": 5,
-        "losses": 5,
-        "goals_for": 23,
-        "goals_against": 21,
-        "goal_difference": 2,
+        "losses": 6,
+        "goals_for": 26,
+        "goals_against": 26,
+        "goal_difference": 0,
         "points": 26,
-        "form": "LDDWL",
-        "form_label": "负平平胜负"
-      },
-      {
-        "position": 9,
-        "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
-        "team": "GKS卡托维兹",
-        "played": 17,
-        "wins": 8,
-        "draws": 1,
-        "losses": 8,
-        "goals_for": 29,
-        "goals_against": 22,
-        "goal_difference": 7,
-        "points": 25,
-        "form": "DWLLW",
-        "form_label": "平胜负负胜"
+        "form": "LLDDW",
+        "form_label": "负负平平胜"
       },
       {
         "position": 10,
@@ -753,7 +753,7 @@
           "player_name": "Makuch Patryk",
           "team_id": "ast_f941d165bdac43c89d122929837beddc",
           "team_name": "Rakow Czestochowa",
-          "value": 9
+          "value": 11
         },
         {
           "rank": 2,
@@ -761,7 +761,7 @@
           "player_name": "Shkurin Ilya",
           "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
           "team_name": "GKS Katowice",
-          "value": 8
+          "value": 9
         },
         {
           "rank": 3,
@@ -781,6 +781,14 @@
         },
         {
           "rank": 5,
+          "player_id": "asp_ee81b56f60c5422cbbb9564ead6b725e",
+          "player_name": "Lamine Mohamed",
+          "team_id": "ast_f941d165bdac43c89d122929837beddc",
+          "team_name": "Rakow Czestochowa",
+          "value": 7
+        },
+        {
+          "rank": 6,
           "player_id": "asp_f525653594c142e59df02ee6690563ca",
           "player_name": "Nowak Bartosz",
           "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
@@ -788,7 +796,7 @@
           "value": 7
         },
         {
-          "rank": 7,
+          "rank": 8,
           "player_id": "asp_c2c22aa28c634a7e989bf39f209daf76",
           "player_name": "Patrik Walemark",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
@@ -796,7 +804,7 @@
           "value": 7
         },
         {
-          "rank": 8,
+          "rank": 9,
           "player_id": "asp_f7f92d9e08614651befbc776e394e9d2",
           "player_name": "K. Urbański",
           "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
@@ -804,7 +812,15 @@
           "value": 6
         },
         {
-          "rank": 9,
+          "rank": 10,
+          "player_id": "asp_ec719a2fda274e3fb935cb81ba7bcc7b",
+          "player_name": "Andrés Camilo",
+          "team_id": "ast_e3648d94e27e400388c1b93e35caabb5",
+          "team_name": "Korona Kielce",
+          "value": 6
+        },
+        {
+          "rank": 11,
           "player_id": "asp_c01ec007b7a54d7ba3d167c5fcaa03c7",
           "player_name": "Sánchez Jordi",
           "team_id": "ast_d567c027da1646688ca1e8946a92e588",
@@ -812,7 +828,15 @@
           "value": 6
         },
         {
-          "rank": 10,
+          "rank": 12,
+          "player_id": "asp_847634ecd8da47f3897d76eab5baaf05",
+          "player_name": "Rodado Ángel",
+          "team_id": "ast_d567c027da1646688ca1e8946a92e588",
+          "team_name": "Wisla Krakow",
+          "value": 6
+        },
+        {
+          "rank": 13,
           "player_id": "asp_f5f318f1e6b04392a0a8f285bd267298",
           "player_name": "Pablo Rodriguez",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
@@ -820,7 +844,7 @@
           "value": 6
         },
         {
-          "rank": 11,
+          "rank": 14,
           "player_id": "asp_d1369b9e04914be9844745350224a716",
           "player_name": "Mariusz Stepinski",
           "team_id": "ast_e3648d94e27e400388c1b93e35caabb5",
@@ -828,7 +852,7 @@
           "value": 6
         },
         {
-          "rank": 12,
+          "rank": 15,
           "player_id": "asp_03c94e25c37647e684043dfc434e487f",
           "player_name": "Grzesik Jan",
           "team_id": "ast_80da1517b1ae4b11998706c465b50ae7",
@@ -836,7 +860,15 @@
           "value": 5
         },
         {
-          "rank": 13,
+          "rank": 16,
+          "player_id": "asp_171dc3d3030c43f19ab7bdd9e0f3f505",
+          "player_name": "Karol Swiderski",
+          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
+          "team_name": "Widzew Lodz",
+          "value": 5
+        },
+        {
+          "rank": 17,
           "player_id": "asp_23a72e6e53a2498d8d41fcf4fbefce8d",
           "player_name": "A. Sayyadmanesh",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
@@ -844,23 +876,7 @@
           "value": 5
         },
         {
-          "rank": 14,
-          "player_id": "asp_0d7a9405edd74b31899d0857506318cf",
-          "player_name": "Nik Prelec",
-          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
-          "team_name": "Jagiellonia Bialystok",
-          "value": 5
-        },
-        {
-          "rank": 15,
-          "player_id": "asp_d134434db46247e2b79ed2b99f6d2c83",
-          "player_name": "Vallejo Hugo",
-          "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
-          "team_name": "Piast Gliwice",
-          "value": 5
-        },
-        {
-          "rank": 16,
+          "rank": 18,
           "player_id": "asp_fb7ddeddc39b465bab252e0224342c3c",
           "player_name": "Wojciech Marcel",
           "team_id": "ast_0ee15c3c1b5040ad87a2e620f567611b",
@@ -868,7 +884,55 @@
           "value": 5
         },
         {
-          "rank": 17,
+          "rank": 19,
+          "player_id": "asp_1ff634ab7d434b319262447ac61b42ac",
+          "player_name": "Jędrych Arkadiusz",
+          "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
+          "team_name": "GKS Katowice",
+          "value": 5
+        },
+        {
+          "rank": 20,
+          "player_id": "asp_0d7a9405edd74b31899d0857506318cf",
+          "player_name": "Nik Prelec",
+          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
+          "team_name": "Jagiellonia Bialystok",
+          "value": 5
+        },
+        {
+          "rank": 21,
+          "player_id": "asp_d134434db46247e2b79ed2b99f6d2c83",
+          "player_name": "Vallejo Hugo",
+          "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
+          "team_name": "Piast Gliwice",
+          "value": 5
+        },
+        {
+          "rank": 22,
+          "player_id": "asp_3eee5e75b1314d02bf4c4d6077409002",
+          "player_name": "Jesus Imaz",
+          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
+          "team_name": "Jagiellonia Bialystok",
+          "value": 5
+        },
+        {
+          "rank": 23,
+          "player_id": "asp_fb298e040f3b4c01ad2304f9f97c02a1",
+          "player_name": "D. Churlinov",
+          "team_id": "ast_fd8dbd7427c945e991540fd5d719becc",
+          "team_name": "Pogon Szczecin",
+          "value": 5
+        },
+        {
+          "rank": 24,
+          "player_id": "asp_e4e5764f16c44f5b9b4ff20302cec720",
+          "player_name": "M. Emreli",
+          "team_id": "ast_f941d165bdac43c89d122929837beddc",
+          "team_name": "Rakow Czestochowa",
+          "value": 5
+        },
+        {
+          "rank": 25,
           "player_id": "asp_b54ed7493e7f4b0388a9931c42d34a52",
           "player_name": "Yannick Agnero",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
@@ -876,7 +940,7 @@
           "value": 5
         },
         {
-          "rank": 18,
+          "rank": 26,
           "player_id": "asp_d2f886e7f3d1402ea15d5b8ac759ed34",
           "player_name": "P. Banaszak",
           "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc",
@@ -884,7 +948,7 @@
           "value": 5
         },
         {
-          "rank": 19,
+          "rank": 27,
           "player_id": "asp_a1e2217adbf7491a8afd359f448cad8e",
           "player_name": "Sanca Leandro",
           "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
@@ -892,15 +956,31 @@
           "value": 5
         },
         {
-          "rank": 20,
-          "player_id": "asp_ec719a2fda274e3fb935cb81ba7bcc7b",
-          "player_name": "Andrés Camilo",
-          "team_id": "ast_e3648d94e27e400388c1b93e35caabb5",
-          "team_name": "Korona Kielce",
+          "rank": 28,
+          "player_id": "asp_9b1837cef13a41e0957061a98c5babf4",
+          "player_name": "Mikael Ishak",
+          "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
+          "team_name": "Lech Poznan",
           "value": 5
         },
         {
-          "rank": 21,
+          "rank": 29,
+          "player_id": "asp_1fe6f9aab30d4bef87a5542ac8d90c78",
+          "player_name": "P. González",
+          "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
+          "team_name": "Gornik Zabrze",
+          "value": 5
+        },
+        {
+          "rank": 30,
+          "player_id": "asp_469dc382a897492d95a9d4b2d0dc892d",
+          "player_name": "Piła Dominik",
+          "team_id": "ast_180fd5148a9745248aaf213054447853",
+          "team_name": "Cracovia Krakow",
+          "value": 5
+        },
+        {
+          "rank": 31,
           "player_id": "asp_a0f2f046540345569d056aa2503f11bb",
           "player_name": "Ł. Zjawiński",
           "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
@@ -908,15 +988,7 @@
           "value": 5
         },
         {
-          "rank": 22,
-          "player_id": "asp_469dc382a897492d95a9d4b2d0dc892d",
-          "player_name": "Piła Dominik",
-          "team_id": "ast_180fd5148a9745248aaf213054447853",
-          "team_name": "Cracovia Krakow",
-          "value": 4
-        },
-        {
-          "rank": 23,
+          "rank": 32,
           "player_id": "asp_c75707afa418470ea12bc8f1fe841023",
           "player_name": "P. Samiec-Talar",
           "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc",
@@ -924,15 +996,15 @@
           "value": 4
         },
         {
-          "rank": 24,
-          "player_id": "asp_1fe6f9aab30d4bef87a5542ac8d90c78",
-          "player_name": "P. González",
-          "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
-          "team_name": "Gornik Zabrze",
+          "rank": 33,
+          "player_id": "asp_a52babfab46a41828881686f59c26e4f",
+          "player_name": "Javier Francisco",
+          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
+          "team_name": "Widzew Lodz",
           "value": 4
         },
         {
-          "rank": 25,
+          "rank": 34,
           "player_id": "asp_15ed889157664c9baf06b4ea6f50591b",
           "player_name": "Jacques Mbaye",
           "team_id": "ast_3adc6c4f521b428dad8754ddff739085",
@@ -940,7 +1012,7 @@
           "value": 4
         },
         {
-          "rank": 26,
+          "rank": 35,
           "player_id": "asp_4a5ced2bc78d4a46a79dad09f6b34460",
           "player_name": "R. Adamski",
           "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
@@ -948,55 +1020,15 @@
           "value": 4
         },
         {
-          "rank": 27,
-          "player_id": "asp_fb298e040f3b4c01ad2304f9f97c02a1",
-          "player_name": "D. Churlinov",
-          "team_id": "ast_fd8dbd7427c945e991540fd5d719becc",
-          "team_name": "Pogon Szczecin",
+          "rank": 36,
+          "player_id": "asp_4b38bd2f61004d779fef36f648562832",
+          "player_name": "Christensen Tobias",
+          "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
+          "team_name": "Wieczysta Krakow",
           "value": 4
         },
         {
-          "rank": 28,
-          "player_id": "asp_e4e5764f16c44f5b9b4ff20302cec720",
-          "player_name": "M. Emreli",
-          "team_id": "ast_f941d165bdac43c89d122929837beddc",
-          "team_name": "Rakow Czestochowa",
-          "value": 4
-        },
-        {
-          "rank": 29,
-          "player_id": "asp_847634ecd8da47f3897d76eab5baaf05",
-          "player_name": "Rodado Ángel",
-          "team_id": "ast_d567c027da1646688ca1e8946a92e588",
-          "team_name": "Wisla Krakow",
-          "value": 4
-        },
-        {
-          "rank": 30,
-          "player_id": "asp_4a591ef892394285b979c2f8c48e18cc",
-          "player_name": "Sylwester Rafał",
-          "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
-          "team_name": "Legia Warsaw",
-          "value": 4
-        },
-        {
-          "rank": 31,
-          "player_id": "asp_1ff634ab7d434b319262447ac61b42ac",
-          "player_name": "Jędrych Arkadiusz",
-          "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
-          "team_name": "GKS Katowice",
-          "value": 4
-        },
-        {
-          "rank": 32,
-          "player_id": "asp_b64e939cc3034ed8a5ac2a0a59d6f616",
-          "player_name": "Katsantonis Andreas",
-          "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
-          "team_name": "Piast Gliwice",
-          "value": 4
-        },
-        {
-          "rank": 33,
+          "rank": 37,
           "player_id": "asp_dd30e5e9e10e4a788096cd9a66f1ea92",
           "player_name": "M. Ševčík",
           "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
@@ -1004,31 +1036,39 @@
           "value": 4
         },
         {
-          "rank": 34,
-          "player_id": "asp_ee81b56f60c5422cbbb9564ead6b725e",
-          "player_name": "Lamine Mohamed",
-          "team_id": "ast_f941d165bdac43c89d122929837beddc",
-          "team_name": "Rakow Czestochowa",
+          "rank": 38,
+          "player_id": "asp_4a591ef892394285b979c2f8c48e18cc",
+          "player_name": "Sylwester Rafał",
+          "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
+          "team_name": "Legia Warsaw",
           "value": 4
         },
         {
-          "rank": 35,
-          "player_id": "asp_3eee5e75b1314d02bf4c4d6077409002",
-          "player_name": "Jesus Imaz",
-          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
-          "team_name": "Jagiellonia Bialystok",
+          "rank": 39,
+          "player_id": "asp_06c704bd8bce43488a7bf49cbc9d3ab2",
+          "player_name": "Erik Prekop",
+          "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
+          "team_name": "Gornik Zabrze",
           "value": 4
         },
         {
-          "rank": 36,
-          "player_id": "asp_171dc3d3030c43f19ab7bdd9e0f3f505",
-          "player_name": "Karol Swiderski",
-          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
-          "team_name": "Widzew Lodz",
+          "rank": 40,
+          "player_id": "asp_b64e939cc3034ed8a5ac2a0a59d6f616",
+          "player_name": "Katsantonis Andreas",
+          "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
+          "team_name": "Piast Gliwice",
           "value": 4
         },
         {
-          "rank": 37,
+          "rank": 41,
+          "player_id": "asp_9ac7192f6a564a9684a1adb43223a730",
+          "player_name": "Piazón Lucas",
+          "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
+          "team_name": "Wieczysta Krakow",
+          "value": 4
+        },
+        {
+          "rank": 42,
           "player_id": "asp_1f2581b329d54b54972dfeac4045772e",
           "player_name": "L. Nordås",
           "team_id": "ast_180fd5148a9745248aaf213054447853",
@@ -1036,7 +1076,7 @@
           "value": 4
         },
         {
-          "rank": 38,
+          "rank": 43,
           "player_id": "asp_f4b5e521c1d14c079ebc20d2656a184f",
           "player_name": "Semedo Lisandro",
           "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
@@ -1044,23 +1084,15 @@
           "value": 4
         },
         {
-          "rank": 39,
-          "player_id": "asp_9ac7192f6a564a9684a1adb43223a730",
-          "player_name": "Piazón Lucas",
-          "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
-          "team_name": "Wieczysta Krakow",
-          "value": 3
+          "rank": 44,
+          "player_id": "asp_8322505e554d4c36a6f963d1cc36ab35",
+          "player_name": "E. Marković",
+          "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
+          "team_name": "GKS Katowice",
+          "value": 4
         },
         {
-          "rank": 40,
-          "player_id": "asp_1da7fe538d234c37809ec70f249bdf8a",
-          "player_name": "Lopes Rony",
-          "team_id": "ast_3adc6c4f521b428dad8754ddff739085",
-          "team_name": "Motor Lublin",
-          "value": 3
-        },
-        {
-          "rank": 41,
+          "rank": 45,
           "player_id": "asp_dfbcb649ec954844a483f03f7380dd2a",
           "player_name": "Akere Samuel",
           "team_id": "ast_e258b9347f564406b4561d953601e8ed",
@@ -1068,7 +1100,7 @@
           "value": 3
         },
         {
-          "rank": 42,
+          "rank": 46,
           "player_id": "asp_fe2fc7c5f93246539eb3ab05a191c2cc",
           "player_name": "M. Dembélé",
           "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc",
@@ -1076,15 +1108,23 @@
           "value": 3
         },
         {
-          "rank": 43,
-          "player_id": "asp_c5e5c615b5dd4db2abb02a5c64c97c85",
-          "player_name": "Božić Marko",
-          "team_id": "ast_d567c027da1646688ca1e8946a92e588",
-          "team_name": "Wisla Krakow",
+          "rank": 47,
+          "player_id": "asp_469365197cab4163ba25cfb24a9d756f",
+          "player_name": "Bergier Sebastian",
+          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
+          "team_name": "Widzew Lodz",
           "value": 3
         },
         {
-          "rank": 44,
+          "rank": 48,
+          "player_id": "asp_1da7fe538d234c37809ec70f249bdf8a",
+          "player_name": "Lopes Rony",
+          "team_id": "ast_3adc6c4f521b428dad8754ddff739085",
+          "team_name": "Motor Lublin",
+          "value": 3
+        },
+        {
+          "rank": 49,
           "player_id": "asp_b3983ccf77f1427b8deb7d83f5a320c7",
           "player_name": "Sow Ousmane",
           "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
@@ -1092,51 +1132,11 @@
           "value": 3
         },
         {
-          "rank": 45,
+          "rank": 50,
           "player_id": "asp_7c6370b03a82421ab27535cf111b94d8",
           "player_name": "Kwasi Morgan",
           "team_id": "ast_e3648d94e27e400388c1b93e35caabb5",
           "team_name": "Korona Kielce",
-          "value": 3
-        },
-        {
-          "rank": 46,
-          "player_id": "asp_4b38bd2f61004d779fef36f648562832",
-          "player_name": "Christensen Tobias",
-          "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
-          "team_name": "Wieczysta Krakow",
-          "value": 3
-        },
-        {
-          "rank": 47,
-          "player_id": "asp_d5cbea18538f491897dacd9a63593054",
-          "player_name": "Janicki Rafał",
-          "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
-          "team_name": "Gornik Zabrze",
-          "value": 3
-        },
-        {
-          "rank": 48,
-          "player_id": "asp_9b1837cef13a41e0957061a98c5babf4",
-          "player_name": "Mikael Ishak",
-          "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
-          "team_name": "Lech Poznan",
-          "value": 3
-        },
-        {
-          "rank": 49,
-          "player_id": "asp_a52babfab46a41828881686f59c26e4f",
-          "player_name": "Javier Francisco",
-          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
-          "team_name": "Widzew Lodz",
-          "value": 3
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_523e55de9d3e41fd8a2f59ac507ffe4b",
-          "player_name": "Yankov Martin",
-          "team_id": "ast_180fd5148a9745248aaf213054447853",
-          "team_name": "Cracovia Krakow",
           "value": 3
         }
       ],
@@ -1147,7 +1147,7 @@
           "player_name": "帕特里克·马库赫",
           "team_id": "ast_f941d165bdac43c89d122929837beddc",
           "team_name": "拉科夫",
-          "value": 9
+          "value": 11
         },
         {
           "rank": 2,
@@ -1155,7 +1155,7 @@
           "player_name": "伊利亚·什库林",
           "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
           "team_name": "GKS卡托维兹",
-          "value": 8
+          "value": 9
         },
         {
           "rank": 3,
@@ -1175,6 +1175,14 @@
         },
         {
           "rank": 5,
+          "player_id": "asp_ee81b56f60c5422cbbb9564ead6b725e",
+          "player_name": "拉敏·迪亚比-法迪加",
+          "team_id": "ast_f941d165bdac43c89d122929837beddc",
+          "team_name": "拉科夫",
+          "value": 7
+        },
+        {
+          "rank": 6,
           "player_id": "asp_f525653594c142e59df02ee6690563ca",
           "player_name": "巴尔托什·诺瓦克",
           "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
@@ -1182,7 +1190,7 @@
           "value": 7
         },
         {
-          "rank": 7,
+          "rank": 8,
           "player_id": "asp_c2c22aa28c634a7e989bf39f209daf76",
           "player_name": "帕特里克·瓦莱马克",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
@@ -1190,7 +1198,7 @@
           "value": 7
         },
         {
-          "rank": 8,
+          "rank": 9,
           "player_id": "asp_f7f92d9e08614651befbc776e394e9d2",
           "player_name": "卡斯珀·乌尔班斯基",
           "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
@@ -1198,7 +1206,15 @@
           "value": 6
         },
         {
-          "rank": 9,
+          "rank": 10,
+          "player_id": "asp_ec719a2fda274e3fb935cb81ba7bcc7b",
+          "player_name": "卡米洛·梅纳",
+          "team_id": "ast_e3648d94e27e400388c1b93e35caabb5",
+          "team_name": "科罗纳基尔采",
+          "value": 6
+        },
+        {
+          "rank": 11,
           "player_id": "asp_c01ec007b7a54d7ba3d167c5fcaa03c7",
           "player_name": "乔尔迪·桑切斯·里巴斯",
           "team_id": "ast_d567c027da1646688ca1e8946a92e588",
@@ -1206,7 +1222,15 @@
           "value": 6
         },
         {
-          "rank": 10,
+          "rank": 12,
+          "player_id": "asp_847634ecd8da47f3897d76eab5baaf05",
+          "player_name": "安赫尔·罗达多",
+          "team_id": "ast_d567c027da1646688ca1e8946a92e588",
+          "team_name": "维斯瓦",
+          "value": 6
+        },
+        {
+          "rank": 13,
           "player_id": "asp_f5f318f1e6b04392a0a8f285bd267298",
           "player_name": "巴勃罗·罗德里格斯",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
@@ -1214,7 +1238,7 @@
           "value": 6
         },
         {
-          "rank": 11,
+          "rank": 14,
           "player_id": "asp_d1369b9e04914be9844745350224a716",
           "player_name": "马里乌什·斯特平斯基",
           "team_id": "ast_e3648d94e27e400388c1b93e35caabb5",
@@ -1222,7 +1246,7 @@
           "value": 6
         },
         {
-          "rank": 12,
+          "rank": 15,
           "player_id": "asp_03c94e25c37647e684043dfc434e487f",
           "player_name": "扬·格热西克",
           "team_id": "ast_80da1517b1ae4b11998706c465b50ae7",
@@ -1230,7 +1254,15 @@
           "value": 5
         },
         {
-          "rank": 13,
+          "rank": 16,
+          "player_id": "asp_171dc3d3030c43f19ab7bdd9e0f3f505",
+          "player_name": "卡罗尔·斯维德尔斯基",
+          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
+          "team_name": "维兹德夫洛兹",
+          "value": 5
+        },
+        {
+          "rank": 17,
           "player_id": "asp_23a72e6e53a2498d8d41fcf4fbefce8d",
           "player_name": "阿拉亚尔·赛亚德曼尼什",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
@@ -1238,23 +1270,7 @@
           "value": 5
         },
         {
-          "rank": 14,
-          "player_id": "asp_0d7a9405edd74b31899d0857506318cf",
-          "player_name": "尼克·普雷莱克",
-          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
-          "team_name": "雅吉隆尼亚",
-          "value": 5
-        },
-        {
-          "rank": 15,
-          "player_id": "asp_d134434db46247e2b79ed2b99f6d2c83",
-          "player_name": "雨果·瓦列霍",
-          "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
-          "team_name": "皮亚斯特格利维采",
-          "value": 5
-        },
-        {
-          "rank": 16,
+          "rank": 18,
           "player_id": "asp_fb7ddeddc39b465bab252e0224342c3c",
           "player_name": "马塞尔·雷古拉",
           "team_id": "ast_0ee15c3c1b5040ad87a2e620f567611b",
@@ -1262,7 +1278,55 @@
           "value": 5
         },
         {
-          "rank": 17,
+          "rank": 19,
+          "player_id": "asp_1ff634ab7d434b319262447ac61b42ac",
+          "player_name": "阿尔卡迪乌斯·耶德里赫",
+          "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
+          "team_name": "GKS卡托维兹",
+          "value": 5
+        },
+        {
+          "rank": 20,
+          "player_id": "asp_0d7a9405edd74b31899d0857506318cf",
+          "player_name": "尼克·普雷莱克",
+          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
+          "team_name": "雅吉隆尼亚",
+          "value": 5
+        },
+        {
+          "rank": 21,
+          "player_id": "asp_d134434db46247e2b79ed2b99f6d2c83",
+          "player_name": "雨果·瓦列霍",
+          "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
+          "team_name": "皮亚斯特格利维采",
+          "value": 5
+        },
+        {
+          "rank": 22,
+          "player_id": "asp_3eee5e75b1314d02bf4c4d6077409002",
+          "player_name": "耶稣·伊马兹",
+          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
+          "team_name": "雅吉隆尼亚",
+          "value": 5
+        },
+        {
+          "rank": 23,
+          "player_id": "asp_fb298e040f3b4c01ad2304f9f97c02a1",
+          "player_name": "达尔科·丘尔利诺夫",
+          "team_id": "ast_fd8dbd7427c945e991540fd5d719becc",
+          "team_name": "波贡什切青",
+          "value": 5
+        },
+        {
+          "rank": 24,
+          "player_id": "asp_e4e5764f16c44f5b9b4ff20302cec720",
+          "player_name": "马希尔·埃姆雷利",
+          "team_id": "ast_f941d165bdac43c89d122929837beddc",
+          "team_name": "拉科夫",
+          "value": 5
+        },
+        {
+          "rank": 25,
           "player_id": "asp_b54ed7493e7f4b0388a9931c42d34a52",
           "player_name": "扬尼克·阿涅罗",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
@@ -1270,7 +1334,7 @@
           "value": 5
         },
         {
-          "rank": 18,
+          "rank": 26,
           "player_id": "asp_d2f886e7f3d1402ea15d5b8ac759ed34",
           "player_name": "普热梅斯瓦夫·巴纳沙克",
           "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc",
@@ -1278,7 +1342,7 @@
           "value": 5
         },
         {
-          "rank": 19,
+          "rank": 27,
           "player_id": "asp_a1e2217adbf7491a8afd359f448cad8e",
           "player_name": "莱安德罗·桑卡",
           "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
@@ -1286,15 +1350,31 @@
           "value": 5
         },
         {
-          "rank": 20,
-          "player_id": "asp_ec719a2fda274e3fb935cb81ba7bcc7b",
-          "player_name": "卡米洛·梅纳",
-          "team_id": "ast_e3648d94e27e400388c1b93e35caabb5",
-          "team_name": "科罗纳基尔采",
+          "rank": 28,
+          "player_id": "asp_9b1837cef13a41e0957061a98c5babf4",
+          "player_name": "米凯尔·伊沙克",
+          "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
+          "team_name": "勒赫波兹南",
           "value": 5
         },
         {
-          "rank": 21,
+          "rank": 29,
+          "player_id": "asp_1fe6f9aab30d4bef87a5542ac8d90c78",
+          "player_name": "费德里科·彼得",
+          "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
+          "team_name": "戈尔尼克扎布热",
+          "value": 5
+        },
+        {
+          "rank": 30,
+          "player_id": "asp_469dc382a897492d95a9d4b2d0dc892d",
+          "player_name": "多米尼克·皮拉",
+          "team_id": "ast_180fd5148a9745248aaf213054447853",
+          "team_name": "克拉科维亚",
+          "value": 5
+        },
+        {
+          "rank": 31,
           "player_id": "asp_a0f2f046540345569d056aa2503f11bb",
           "player_name": "卢卡什·兹瓦因斯基",
           "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
@@ -1302,15 +1382,7 @@
           "value": 5
         },
         {
-          "rank": 22,
-          "player_id": "asp_469dc382a897492d95a9d4b2d0dc892d",
-          "player_name": "多米尼克·皮拉",
-          "team_id": "ast_180fd5148a9745248aaf213054447853",
-          "team_name": "克拉科维亚",
-          "value": 4
-        },
-        {
-          "rank": 23,
+          "rank": 32,
           "player_id": "asp_c75707afa418470ea12bc8f1fe841023",
           "player_name": "皮奥特·萨梅克-塔拉尔",
           "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc",
@@ -1318,15 +1390,15 @@
           "value": 4
         },
         {
-          "rank": 24,
-          "player_id": "asp_1fe6f9aab30d4bef87a5542ac8d90c78",
-          "player_name": "费德里科·彼得",
-          "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
-          "team_name": "戈尔尼克扎布热",
+          "rank": 33,
+          "player_id": "asp_a52babfab46a41828881686f59c26e4f",
+          "player_name": "弗朗西斯科·阿尔瓦雷斯",
+          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
+          "team_name": "维兹德夫洛兹",
           "value": 4
         },
         {
-          "rank": 25,
+          "rank": 34,
           "player_id": "asp_15ed889157664c9baf06b4ea6f50591b",
           "player_name": "姆巴耶·恩迪亚耶",
           "team_id": "ast_3adc6c4f521b428dad8754ddff739085",
@@ -1334,7 +1406,7 @@
           "value": 4
         },
         {
-          "rank": 26,
+          "rank": 35,
           "player_id": "asp_4a5ced2bc78d4a46a79dad09f6b34460",
           "player_name": "拉法尔·亚当斯基",
           "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
@@ -1342,55 +1414,15 @@
           "value": 4
         },
         {
-          "rank": 27,
-          "player_id": "asp_fb298e040f3b4c01ad2304f9f97c02a1",
-          "player_name": "达尔科·丘尔利诺夫",
-          "team_id": "ast_fd8dbd7427c945e991540fd5d719becc",
-          "team_name": "波贡什切青",
+          "rank": 36,
+          "player_id": "asp_4b38bd2f61004d779fef36f648562832",
+          "player_name": "托比亚斯·克里斯滕森",
+          "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
+          "team_name": "维耶奇斯塔克拉科夫",
           "value": 4
         },
         {
-          "rank": 28,
-          "player_id": "asp_e4e5764f16c44f5b9b4ff20302cec720",
-          "player_name": "马希尔·埃姆雷利",
-          "team_id": "ast_f941d165bdac43c89d122929837beddc",
-          "team_name": "拉科夫",
-          "value": 4
-        },
-        {
-          "rank": 29,
-          "player_id": "asp_847634ecd8da47f3897d76eab5baaf05",
-          "player_name": "安赫尔·罗达多",
-          "team_id": "ast_d567c027da1646688ca1e8946a92e588",
-          "team_name": "维斯瓦",
-          "value": 4
-        },
-        {
-          "rank": 30,
-          "player_id": "asp_4a591ef892394285b979c2f8c48e18cc",
-          "player_name": "拉法尔·奥古斯丁尼亚克",
-          "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
-          "team_name": "莱吉亚",
-          "value": 4
-        },
-        {
-          "rank": 31,
-          "player_id": "asp_1ff634ab7d434b319262447ac61b42ac",
-          "player_name": "阿尔卡迪乌斯·耶德里赫",
-          "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
-          "team_name": "GKS卡托维兹",
-          "value": 4
-        },
-        {
-          "rank": 32,
-          "player_id": "asp_b64e939cc3034ed8a5ac2a0a59d6f616",
-          "player_name": "安德烈亚斯·卡赞托尼斯",
-          "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
-          "team_name": "皮亚斯特格利维采",
-          "value": 4
-        },
-        {
-          "rank": 33,
+          "rank": 37,
           "player_id": "asp_dd30e5e9e10e4a788096cd9a66f1ea92",
           "player_name": "米哈尔·塞夫奇克",
           "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
@@ -1398,31 +1430,39 @@
           "value": 4
         },
         {
-          "rank": 34,
-          "player_id": "asp_ee81b56f60c5422cbbb9564ead6b725e",
-          "player_name": "拉敏·迪亚比-法迪加",
-          "team_id": "ast_f941d165bdac43c89d122929837beddc",
-          "team_name": "拉科夫",
+          "rank": 38,
+          "player_id": "asp_4a591ef892394285b979c2f8c48e18cc",
+          "player_name": "拉法尔·奥古斯丁尼亚克",
+          "team_id": "ast_95be57eba45a4ce299c428d305ff967e",
+          "team_name": "莱吉亚",
           "value": 4
         },
         {
-          "rank": 35,
-          "player_id": "asp_3eee5e75b1314d02bf4c4d6077409002",
-          "player_name": "耶稣·伊马兹",
-          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
-          "team_name": "雅吉隆尼亚",
+          "rank": 39,
+          "player_id": "asp_06c704bd8bce43488a7bf49cbc9d3ab2",
+          "player_name": "埃里克·普雷科普",
+          "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
+          "team_name": "戈尔尼克扎布热",
           "value": 4
         },
         {
-          "rank": 36,
-          "player_id": "asp_171dc3d3030c43f19ab7bdd9e0f3f505",
-          "player_name": "卡罗尔·斯维德尔斯基",
-          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
-          "team_name": "维兹德夫洛兹",
+          "rank": 40,
+          "player_id": "asp_b64e939cc3034ed8a5ac2a0a59d6f616",
+          "player_name": "安德烈亚斯·卡赞托尼斯",
+          "team_id": "ast_bb2f9497a0a54997a1a4bfed8852fcfa",
+          "team_name": "皮亚斯特格利维采",
           "value": 4
         },
         {
-          "rank": 37,
+          "rank": 41,
+          "player_id": "asp_9ac7192f6a564a9684a1adb43223a730",
+          "player_name": "卢卡斯·皮亚宗",
+          "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
+          "team_name": "维耶奇斯塔克拉科夫",
+          "value": 4
+        },
+        {
+          "rank": 42,
           "player_id": "asp_1f2581b329d54b54972dfeac4045772e",
           "player_name": "L. 诺尔达斯",
           "team_id": "ast_180fd5148a9745248aaf213054447853",
@@ -1430,7 +1470,7 @@
           "value": 4
         },
         {
-          "rank": 38,
+          "rank": 43,
           "player_id": "asp_f4b5e521c1d14c079ebc20d2656a184f",
           "player_name": "利桑德罗·塞梅多",
           "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
@@ -1438,23 +1478,15 @@
           "value": 4
         },
         {
-          "rank": 39,
-          "player_id": "asp_9ac7192f6a564a9684a1adb43223a730",
-          "player_name": "卢卡斯·皮亚宗",
-          "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
-          "team_name": "维耶奇斯塔克拉科夫",
-          "value": 3
+          "rank": 44,
+          "player_id": "asp_8322505e554d4c36a6f963d1cc36ab35",
+          "player_name": "埃曼·马尔科维奇",
+          "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
+          "team_name": "GKS卡托维兹",
+          "value": 4
         },
         {
-          "rank": 40,
-          "player_id": "asp_1da7fe538d234c37809ec70f249bdf8a",
-          "player_name": "洛佩斯 罗尼",
-          "team_id": "ast_3adc6c4f521b428dad8754ddff739085",
-          "team_name": "摩托尔·卢布林",
-          "value": 3
-        },
-        {
-          "rank": 41,
+          "rank": 45,
           "player_id": "asp_dfbcb649ec954844a483f03f7380dd2a",
           "player_name": "塞缪尔·阿克雷",
           "team_id": "ast_e258b9347f564406b4561d953601e8ed",
@@ -1462,7 +1494,7 @@
           "value": 3
         },
         {
-          "rank": 42,
+          "rank": 46,
           "player_id": "asp_fe2fc7c5f93246539eb3ab05a191c2cc",
           "player_name": "马拉利·登贝莱·帕皮斯",
           "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc",
@@ -1470,15 +1502,23 @@
           "value": 3
         },
         {
-          "rank": 43,
-          "player_id": "asp_c5e5c615b5dd4db2abb02a5c64c97c85",
-          "player_name": "马尔科·博兹奇",
-          "team_id": "ast_d567c027da1646688ca1e8946a92e588",
-          "team_name": "维斯瓦",
+          "rank": 47,
+          "player_id": "asp_469365197cab4163ba25cfb24a9d756f",
+          "player_name": "塞巴斯蒂安·贝尔吉尔",
+          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
+          "team_name": "维兹德夫洛兹",
           "value": 3
         },
         {
-          "rank": 44,
+          "rank": 48,
+          "player_id": "asp_1da7fe538d234c37809ec70f249bdf8a",
+          "player_name": "洛佩斯 罗尼",
+          "team_id": "ast_3adc6c4f521b428dad8754ddff739085",
+          "team_name": "摩托尔·卢布林",
+          "value": 3
+        },
+        {
+          "rank": 49,
           "player_id": "asp_b3983ccf77f1427b8deb7d83f5a320c7",
           "player_name": "乌斯曼·索乌",
           "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
@@ -1486,51 +1526,11 @@
           "value": 3
         },
         {
-          "rank": 45,
+          "rank": 50,
           "player_id": "asp_7c6370b03a82421ab27535cf111b94d8",
           "player_name": "摩根·法斯本德",
           "team_id": "ast_e3648d94e27e400388c1b93e35caabb5",
           "team_name": "科罗纳基尔采",
-          "value": 3
-        },
-        {
-          "rank": 46,
-          "player_id": "asp_4b38bd2f61004d779fef36f648562832",
-          "player_name": "托比亚斯·克里斯滕森",
-          "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61",
-          "team_name": "维耶奇斯塔克拉科夫",
-          "value": 3
-        },
-        {
-          "rank": 47,
-          "player_id": "asp_d5cbea18538f491897dacd9a63593054",
-          "player_name": "拉法尔·雅尼茨基",
-          "team_id": "ast_cdfa51e6560a403ea7357dbef60d2c64",
-          "team_name": "戈尔尼克扎布热",
-          "value": 3
-        },
-        {
-          "rank": 48,
-          "player_id": "asp_9b1837cef13a41e0957061a98c5babf4",
-          "player_name": "米凯尔·伊沙克",
-          "team_id": "ast_77d33034e52d426589c620e52e80a3f5",
-          "team_name": "勒赫波兹南",
-          "value": 3
-        },
-        {
-          "rank": 49,
-          "player_id": "asp_a52babfab46a41828881686f59c26e4f",
-          "player_name": "弗朗西斯科·阿尔瓦雷斯",
-          "team_id": "ast_e5c95276411140149fbccff82c308d6d",
-          "team_name": "维兹德夫洛兹",
-          "value": 3
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_523e55de9d3e41fd8a2f59ac507ffe4b",
-          "player_name": "马丁·敏切夫",
-          "team_id": "ast_180fd5148a9745248aaf213054447853",
-          "team_name": "克拉科维亚",
           "value": 3
         }
       ]
@@ -6035,7 +6035,7 @@
         "match_id": "as_2c0296c4c0d941729c8ef1049a126f51",
         "date": "2026-12-17",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -6047,15 +6047,13 @@
           "name": "勒赫波兹南",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5"
         },
-        "ht_score": "-",
-        "venue": "奥伦体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_4637fec8b6e54be68ab2c0c3f2833df9",
         "date": "2026-12-16",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -6067,15 +6065,13 @@
           "name": "波贡什切青",
           "team_id": "ast_fd8dbd7427c945e991540fd5d719becc"
         },
-        "ht_score": "-",
-        "venue": "霍尔滕竞技场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_4cb6a113e06c4fde897a5f850b68ea30",
         "date": "2026-12-14",
         "time": "18:00",
-        "status": "18:00",
+        "status": "9",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -6087,6 +6083,8 @@
           "name": "扎格尔比",
           "team_id": "ast_0ee15c3c1b5040ad87a2e620f567611b"
         },
+        "ht_score": "0-0",
+        "reg_score": "0-0",
         "venue": ""
       },
       {
@@ -6114,7 +6112,7 @@
         "match_id": "as_162f4cb6194646aa8bfbc276aee7b69b",
         "date": "2026-12-13",
         "time": "16:30",
-        "status": "30",
+        "status": "FT",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -6126,9 +6124,10 @@
           "name": "维斯瓦",
           "team_id": "ast_d567c027da1646688ca1e8946a92e588"
         },
-        "ht_score": "1-0",
-        "reg_score": "1-0",
-        "venue": ""
+        "ht_score": "2-0",
+        "reg_score": "5-3",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_e92efa03f9924cdea01d6a74d0dc747c",
@@ -9433,7 +9432,7 @@
         "match_id": "as_2c0296c4c0d941729c8ef1049a126f51",
         "date": "2026-12-17",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -9445,15 +9444,13 @@
           "name": "勒赫波兹南",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5"
         },
-        "ht_score": "-",
-        "venue": "奥伦体育场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_4637fec8b6e54be68ab2c0c3f2833df9",
         "date": "2026-12-16",
         "time": "19:00",
-        "status": "Not Started",
+        "status": "19:00",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -9465,15 +9462,13 @@
           "name": "波贡什切青",
           "team_id": "ast_fd8dbd7427c945e991540fd5d719becc"
         },
-        "ht_score": "-",
-        "venue": "霍尔滕竞技场",
-        "status_label": "未开赛"
+        "venue": ""
       },
       {
         "match_id": "as_4cb6a113e06c4fde897a5f850b68ea30",
         "date": "2026-12-14",
         "time": "18:00",
-        "status": "18:00",
+        "status": "9",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -9485,69 +9480,9 @@
           "name": "扎格尔比",
           "team_id": "ast_0ee15c3c1b5040ad87a2e620f567611b"
         },
+        "ht_score": "0-0",
+        "reg_score": "0-0",
         "venue": ""
-      },
-      {
-        "match_id": "as_e92efa03f9924cdea01d6a74d0dc747c",
-        "date": "2026-12-13",
-        "time": "11:15",
-        "status": "FT",
-        "league": "波兰甲级联赛",
-        "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
-        "season": "2026/2027",
-        "home": {
-          "name": "科罗纳基尔采",
-          "team_id": "ast_e3648d94e27e400388c1b93e35caabb5"
-        },
-        "away": {
-          "name": "雅吉隆尼亚",
-          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd"
-        },
-        "ht_score": "1-1",
-        "reg_score": "2-1",
-        "venue": "",
-        "status_label": "完场"
-      },
-      {
-        "match_id": "as_162f4cb6194646aa8bfbc276aee7b69b",
-        "date": "2026-12-13",
-        "time": "16:30",
-        "status": "30",
-        "league": "波兰甲级联赛",
-        "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
-        "season": "2026/2027",
-        "home": {
-          "name": "GKS卡托维兹",
-          "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db"
-        },
-        "away": {
-          "name": "维斯瓦",
-          "team_id": "ast_d567c027da1646688ca1e8946a92e588"
-        },
-        "ht_score": "1-0",
-        "reg_score": "1-0",
-        "venue": ""
-      },
-      {
-        "match_id": "as_3330701326e2480aa46d19bf80cf3273",
-        "date": "2026-12-13",
-        "time": "13:45",
-        "status": "FT",
-        "league": "波兰甲级联赛",
-        "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
-        "season": "2026/2027",
-        "home": {
-          "name": "克拉科维亚",
-          "team_id": "ast_180fd5148a9745248aaf213054447853"
-        },
-        "away": {
-          "name": "勒赫波兹南",
-          "team_id": "ast_77d33034e52d426589c620e52e80a3f5"
-        },
-        "ht_score": "1-2",
-        "reg_score": "1-4",
-        "venue": "",
-        "status_label": "完场"
       }
     ]
   },
@@ -15495,13 +15430,13 @@
     }
   },
   "stats": {
-    "matches_completed": 159,
-    "total_goals": 462,
-    "avg_goals_per_match": 2.91,
+    "matches_completed": 160,
+    "total_goals": 469,
+    "avg_goals_per_match": 2.93,
     "home_wins": 76,
-    "draws": 34,
+    "draws": 35,
     "away_wins": 49,
-    "home_win_pct": 47.8,
+    "home_win_pct": 47.5,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -15515,15 +15450,15 @@
       }
     },
     "highest_scoring_match": {
-      "goals": 7,
+      "goals": 8,
       "match": {
-        "match_id": "as_ad440ee8aaf64f13a6a97f9dbd47c389",
-        "date": "2026-10-24",
-        "home_id": "ast_fd8dbd7427c945e991540fd5d719becc",
-        "home": "波贡什切青",
-        "away_id": "ast_80da1517b1ae4b11998706c465b50ae7",
-        "away": "拉多米亚克拉多姆",
-        "score": "4-3"
+        "match_id": "as_162f4cb6194646aa8bfbc276aee7b69b",
+        "date": "2026-12-13",
+        "home_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
+        "home": "GKS卡托维兹",
+        "away_id": "ast_d567c027da1646688ca1e8946a92e588",
+        "away": "维斯瓦",
+        "score": "5-3"
       }
     },
     "leader": {
@@ -15870,7 +15805,7 @@
             "player_name": "Makuch Patryk",
             "team_id": "ast_f941d165bdac43c89d122929837beddc",
             "team_name": "Rakow Czestochowa",
-            "value": 9
+            "value": 11
           },
           {
             "rank": 2,
@@ -15878,7 +15813,7 @@
             "player_name": "Shkurin Ilya",
             "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
             "team_name": "GKS Katowice",
-            "value": 8
+            "value": 9
           },
           {
             "rank": 3,
@@ -16311,7 +16246,7 @@
     "teams_all_time": 38,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 6
+    "upcoming_matches": 3
   },
-  "updated_at": "2026/12/13"
+  "updated_at": "2026/12/14"
 }

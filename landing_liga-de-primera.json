@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_f1704e1fe3bf45abae276b23feb27f83",
@@ -707,19 +707,19 @@
         },
         {
           "rank": 6,
+          "player_id": "asp_e730b8e069264f6bb8ca38ef821d016a",
+          "player_name": "A. Castillo",
+          "team_id": "ast_94b772e32ee8474d9b40db03f67d2fbc",
+          "team_name": "O&apos;Higgins",
+          "value": 11
+        },
+        {
+          "rank": 7,
           "player_id": "asp_66f8af1e5d6b4ec5b8072bf32cf4cf71",
           "player_name": "Samuel Maximiliano",
           "team_id": "ast_d79ce0c9dbe147afa0adff425d68c521",
           "team_name": "Colo-Colo",
           "value": 11
-        },
-        {
-          "rank": 7,
-          "player_id": "asp_e730b8e069264f6bb8ca38ef821d016a",
-          "player_name": "A. Castillo",
-          "team_id": "ast_94b772e32ee8474d9b40db03f67d2fbc",
-          "team_name": "O&apos;Higgins",
-          "value": 10
         },
         {
           "rank": 8,
@@ -779,6 +779,14 @@
         },
         {
           "rank": 15,
+          "player_id": "asp_9b698a7965b34e3c983bac427b082293",
+          "player_name": "J. Brea",
+          "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
+          "team_name": "Cobresal",
+          "value": 7
+        },
+        {
+          "rank": 16,
           "player_id": "asp_334f7793c56d47ffa7e340d0ada9d30c",
           "player_name": "J. Larrivey",
           "team_id": "ast_f7cb2198aabc4d82963c15b33c4b7420",
@@ -786,7 +794,15 @@
           "value": 7
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
+          "player_name": "Giani Justo",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
+          "team_name": "Univ. Catolica",
+          "value": 7
+        },
+        {
+          "rank": 18,
           "player_id": "asp_d8e2a906f1f546e19d0c2d3d02919fe5",
           "player_name": "M. Marín",
           "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
@@ -794,7 +810,7 @@
           "value": 7
         },
         {
-          "rank": 17,
+          "rank": 19,
           "player_id": "asp_d413cdbbe26f4213bea1ed6c415f0b8c",
           "player_name": "Agustin Arce",
           "team_id": "ast_c71badc0640749c381ab85a383b03d6c",
@@ -802,7 +818,7 @@
           "value": 7
         },
         {
-          "rank": 18,
+          "rank": 20,
           "player_id": "asp_ae19fd2bf4084114920d8a8dce150d0d",
           "player_name": "Hernández Leandro",
           "team_id": "ast_d79ce0c9dbe147afa0adff425d68c521",
@@ -810,7 +826,7 @@
           "value": 7
         },
         {
-          "rank": 19,
+          "rank": 21,
           "player_id": "asp_18e0bb8d41dd44409cdb2b02ea7c241c",
           "player_name": "J. Vargas",
           "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
@@ -818,7 +834,7 @@
           "value": 7
         },
         {
-          "rank": 20,
+          "rank": 22,
           "player_id": "asp_27f6fb6a14294cbca338faf905dd5caa",
           "player_name": "Á. Madrid",
           "team_id": "ast_d79ce0c9dbe147afa0adff425d68c521",
@@ -826,7 +842,7 @@
           "value": 6
         },
         {
-          "rank": 21,
+          "rank": 23,
           "player_id": "asp_e29165dd64a14a28b58da44e3f6d2983",
           "player_name": "David Jean",
           "team_id": "ast_145d02521b5145eb83e70e1f0db28647",
@@ -834,27 +850,11 @@
           "value": 6
         },
         {
-          "rank": 22,
+          "rank": 24,
           "player_id": "asp_6bb23a15af0c4552a5213213f64a1a33",
           "player_name": "G. Vadalá",
           "team_id": "ast_e79d2ce6e8e847149187ffc2b7478bf1",
           "team_name": "Coquimbo Unido",
-          "value": 6
-        },
-        {
-          "rank": 23,
-          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
-          "player_name": "Giani Justo",
-          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
-          "team_name": "Univ. Catolica",
-          "value": 6
-        },
-        {
-          "rank": 24,
-          "player_id": "asp_9b698a7965b34e3c983bac427b082293",
-          "player_name": "J. Brea",
-          "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
-          "team_name": "Cobresal",
           "value": 6
         },
         {
@@ -891,18 +891,18 @@
         },
         {
           "rank": 29,
-          "player_id": "asp_854c18284d444b4988bc8b40ed5bcfe8",
-          "player_name": "C. Waterman",
-          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
-          "team_name": "Univ. Conce",
-          "value": 5
-        },
-        {
-          "rank": 30,
           "player_id": "asp_f84e2d17b61e44e2aaee702fe034d0f3",
           "player_name": "Tapia Gonzalo",
           "team_id": "ast_54ce4858a3bc499d87dd68be000de8e0",
           "team_name": "Palestino",
+          "value": 5
+        },
+        {
+          "rank": 30,
+          "player_id": "asp_854c18284d444b4988bc8b40ed5bcfe8",
+          "player_name": "C. Waterman",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "Univ. Conce",
           "value": 5
         },
         {
@@ -971,38 +971,14 @@
         },
         {
           "rank": 39,
-          "player_id": "asp_7075761c13d8455eb9787bb7e50b4254",
-          "player_name": "M. Plaza",
-          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
-          "team_name": "Nublense",
+          "player_id": "asp_91b294982b2541a2aa98111dc5406449",
+          "player_name": "C. Montes",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
+          "team_name": "Univ. Catolica",
           "value": 4
         },
         {
           "rank": 40,
-          "player_id": "asp_ea988b10e7a2480f8720d84078c4e55d",
-          "player_name": "Palacios Cristian",
-          "team_id": "ast_167bb740c70148be9a7093267d16a92e",
-          "team_name": "Everton CD",
-          "value": 4
-        },
-        {
-          "rank": 41,
-          "player_id": "asp_42b92baa7d6e4e1b83a43f9a93097f6d",
-          "player_name": "M. Fuentes",
-          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
-          "team_name": "Audax Italiano",
-          "value": 4
-        },
-        {
-          "rank": 42,
-          "player_id": "asp_e365655ac6dc466cba9717aac9633243",
-          "player_name": "I. Jeraldino",
-          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
-          "team_name": "Nublense",
-          "value": 4
-        },
-        {
-          "rank": 43,
           "player_id": "asp_68c8eea6a21b4e2d8ad6a975159d50f5",
           "player_name": "Ezequiel Franco",
           "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
@@ -1010,7 +986,7 @@
           "value": 4
         },
         {
-          "rank": 44,
+          "rank": 41,
           "player_id": "asp_eaa2172ece5748cf98709bb635c742cc",
           "player_name": "Ezequiel Franco",
           "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
@@ -1018,7 +994,39 @@
           "value": 4
         },
         {
+          "rank": 42,
+          "player_id": "asp_7075761c13d8455eb9787bb7e50b4254",
+          "player_name": "M. Plaza",
+          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
+          "team_name": "Nublense",
+          "value": 4
+        },
+        {
+          "rank": 43,
+          "player_id": "asp_ea988b10e7a2480f8720d84078c4e55d",
+          "player_name": "Palacios Cristian",
+          "team_id": "ast_167bb740c70148be9a7093267d16a92e",
+          "team_name": "Everton CD",
+          "value": 4
+        },
+        {
+          "rank": 44,
+          "player_id": "asp_42b92baa7d6e4e1b83a43f9a93097f6d",
+          "player_name": "M. Fuentes",
+          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
+          "team_name": "Audax Italiano",
+          "value": 4
+        },
+        {
           "rank": 45,
+          "player_id": "asp_e365655ac6dc466cba9717aac9633243",
+          "player_name": "I. Jeraldino",
+          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
+          "team_name": "Nublense",
+          "value": 4
+        },
+        {
+          "rank": 46,
           "player_id": "asp_d157a51e7b194bc39a3b2e00662eee2b",
           "player_name": "F. Hormazábal",
           "team_id": "ast_c71badc0640749c381ab85a383b03d6c",
@@ -1026,7 +1034,7 @@
           "value": 4
         },
         {
-          "rank": 46,
+          "rank": 47,
           "player_id": "asp_c12e421c1304463c98a0837c0361ff53",
           "player_name": "K. Méndez",
           "team_id": "ast_d2a255f475914f6da4c5dc3aa943e8e0",
@@ -1034,7 +1042,7 @@
           "value": 4
         },
         {
-          "rank": 47,
+          "rank": 48,
           "player_id": "asp_e1a5b9ffd8ab4b05af16f6bd2c3a9fe6",
           "player_name": "J. Alfaro",
           "team_id": "ast_167bb740c70148be9a7093267d16a92e",
@@ -1042,7 +1050,7 @@
           "value": 4
         },
         {
-          "rank": 48,
+          "rank": 49,
           "player_id": "asp_29879ebc662541f685c97c9062817565",
           "player_name": "Ovalle Josue",
           "team_id": "ast_167bb740c70148be9a7093267d16a92e",
@@ -1050,19 +1058,11 @@
           "value": 3
         },
         {
-          "rank": 49,
+          "rank": 50,
           "player_id": "asp_fb1fddcdea5b4c7f969db724b38efea9",
           "player_name": "J. Fuentealba",
           "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
           "team_name": "Univ. Conce",
-          "value": 3
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_e990a0f754804331b80bdad3ef13fd20",
-          "player_name": "C. Pinares",
-          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
-          "team_name": "Audax Italiano",
           "value": 3
         }
       ],
@@ -1109,19 +1109,19 @@
         },
         {
           "rank": 6,
+          "player_id": "asp_e730b8e069264f6bb8ca38ef821d016a",
+          "player_name": "阿尔纳尔多·卡斯蒂略",
+          "team_id": "ast_94b772e32ee8474d9b40db03f67d2fbc",
+          "team_name": "奥希金斯",
+          "value": 11
+        },
+        {
+          "rank": 7,
           "player_id": "asp_66f8af1e5d6b4ec5b8072bf32cf4cf71",
           "player_name": "马克西米利亚诺·罗梅罗",
           "team_id": "ast_d79ce0c9dbe147afa0adff425d68c521",
           "team_name": "科洛科洛",
           "value": 11
-        },
-        {
-          "rank": 7,
-          "player_id": "asp_e730b8e069264f6bb8ca38ef821d016a",
-          "player_name": "阿尔纳尔多·卡斯蒂略",
-          "team_id": "ast_94b772e32ee8474d9b40db03f67d2fbc",
-          "team_name": "奥希金斯",
-          "value": 10
         },
         {
           "rank": 8,
@@ -1181,6 +1181,14 @@
         },
         {
           "rank": 15,
+          "player_id": "asp_9b698a7965b34e3c983bac427b082293",
+          "player_name": "朱利安·布雷亚",
+          "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
+          "team_name": "科布雷萨尔",
+          "value": 7
+        },
+        {
+          "rank": 16,
           "player_id": "asp_334f7793c56d47ffa7e340d0ada9d30c",
           "player_name": "华金·拉里维",
           "team_id": "ast_f7cb2198aabc4d82963c15b33c4b7420",
@@ -1188,7 +1196,15 @@
           "value": 7
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
+          "player_name": "胡斯托·吉亚尼",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
+          "team_name": "天主教大学",
+          "value": 7
+        },
+        {
+          "rank": 18,
           "player_id": "asp_d8e2a906f1f546e19d0c2d3d02919fe5",
           "player_name": "尼古拉斯·马林·维加·马蒂亚斯",
           "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
@@ -1196,7 +1212,7 @@
           "value": 7
         },
         {
-          "rank": 17,
+          "rank": 19,
           "player_id": "asp_d413cdbbe26f4213bea1ed6c415f0b8c",
           "player_name": "阿尔塞",
           "team_id": "ast_c71badc0640749c381ab85a383b03d6c",
@@ -1204,7 +1220,7 @@
           "value": 7
         },
         {
-          "rank": 18,
+          "rank": 20,
           "player_id": "asp_ae19fd2bf4084114920d8a8dce150d0d",
           "player_name": "L. 亨南德斯",
           "team_id": "ast_d79ce0c9dbe147afa0adff425d68c521",
@@ -1212,7 +1228,7 @@
           "value": 7
         },
         {
-          "rank": 19,
+          "rank": 21,
           "player_id": "asp_18e0bb8d41dd44409cdb2b02ea7c241c",
           "player_name": "杰伊森·瓦尔加斯",
           "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
@@ -1220,7 +1236,7 @@
           "value": 7
         },
         {
-          "rank": 20,
+          "rank": 22,
           "player_id": "asp_27f6fb6a14294cbca338faf905dd5caa",
           "player_name": "阿尔瓦罗·马德里德",
           "team_id": "ast_d79ce0c9dbe147afa0adff425d68c521",
@@ -1228,7 +1244,7 @@
           "value": 6
         },
         {
-          "rank": 21,
+          "rank": 23,
           "player_id": "asp_e29165dd64a14a28b58da44e3f6d2983",
           "player_name": "大卫·让",
           "team_id": "ast_145d02521b5145eb83e70e1f0db28647",
@@ -1236,27 +1252,11 @@
           "value": 6
         },
         {
-          "rank": 22,
+          "rank": 24,
           "player_id": "asp_6bb23a15af0c4552a5213213f64a1a33",
           "player_name": "圭多·瓦达拉",
           "team_id": "ast_e79d2ce6e8e847149187ffc2b7478bf1",
           "team_name": "科基姆博",
-          "value": 6
-        },
-        {
-          "rank": 23,
-          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
-          "player_name": "胡斯托·吉亚尼",
-          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
-          "team_name": "天主教大学",
-          "value": 6
-        },
-        {
-          "rank": 24,
-          "player_id": "asp_9b698a7965b34e3c983bac427b082293",
-          "player_name": "朱利安·布雷亚",
-          "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
-          "team_name": "科布雷萨尔",
           "value": 6
         },
         {
@@ -1293,18 +1293,18 @@
         },
         {
           "rank": 29,
-          "player_id": "asp_854c18284d444b4988bc8b40ed5bcfe8",
-          "player_name": "塞西里奥·沃特曼",
-          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
-          "team_name": "康塞普西翁大学",
-          "value": 5
-        },
-        {
-          "rank": 30,
           "player_id": "asp_f84e2d17b61e44e2aaee702fe034d0f3",
           "player_name": "冈萨洛·塔皮亚·帕埃斯",
           "team_id": "ast_54ce4858a3bc499d87dd68be000de8e0",
           "team_name": "巴勒斯坦人",
+          "value": 5
+        },
+        {
+          "rank": 30,
+          "player_id": "asp_854c18284d444b4988bc8b40ed5bcfe8",
+          "player_name": "塞西里奥·沃特曼",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "康塞普西翁大学",
           "value": 5
         },
         {
@@ -1373,38 +1373,14 @@
         },
         {
           "rank": 39,
-          "player_id": "asp_7075761c13d8455eb9787bb7e50b4254",
-          "player_name": "马蒂亚斯·普拉萨",
-          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
-          "team_name": "努布伦斯",
+          "player_id": "asp_91b294982b2541a2aa98111dc5406449",
+          "player_name": "克莱门特·蒙特斯",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
+          "team_name": "天主教大学",
           "value": 4
         },
         {
           "rank": 40,
-          "player_id": "asp_ea988b10e7a2480f8720d84078c4e55d",
-          "player_name": "克里斯蒂安·帕拉西奥斯",
-          "team_id": "ast_167bb740c70148be9a7093267d16a92e",
-          "team_name": "埃弗顿",
-          "value": 4
-        },
-        {
-          "rank": 41,
-          "player_id": "asp_42b92baa7d6e4e1b83a43f9a93097f6d",
-          "player_name": "迈克尔·富恩特斯",
-          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
-          "team_name": "A. 意大利人",
-          "value": 4
-        },
-        {
-          "rank": 42,
-          "player_id": "asp_e365655ac6dc466cba9717aac9633243",
-          "player_name": "伊格纳西奥·赫拉尔迪诺",
-          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
-          "team_name": "努布伦斯",
-          "value": 4
-        },
-        {
-          "rank": 43,
           "player_id": "asp_68c8eea6a21b4e2d8ad6a975159d50f5",
           "player_name": "弗朗哥·弗里亚斯",
           "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
@@ -1412,7 +1388,7 @@
           "value": 4
         },
         {
-          "rank": 44,
+          "rank": 41,
           "player_id": "asp_eaa2172ece5748cf98709bb635c742cc",
           "player_name": "弗朗哥·拉米",
           "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
@@ -1420,7 +1396,39 @@
           "value": 4
         },
         {
+          "rank": 42,
+          "player_id": "asp_7075761c13d8455eb9787bb7e50b4254",
+          "player_name": "马蒂亚斯·普拉萨",
+          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
+          "team_name": "努布伦斯",
+          "value": 4
+        },
+        {
+          "rank": 43,
+          "player_id": "asp_ea988b10e7a2480f8720d84078c4e55d",
+          "player_name": "克里斯蒂安·帕拉西奥斯",
+          "team_id": "ast_167bb740c70148be9a7093267d16a92e",
+          "team_name": "埃弗顿",
+          "value": 4
+        },
+        {
+          "rank": 44,
+          "player_id": "asp_42b92baa7d6e4e1b83a43f9a93097f6d",
+          "player_name": "迈克尔·富恩特斯",
+          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
+          "team_name": "A. 意大利人",
+          "value": 4
+        },
+        {
           "rank": 45,
+          "player_id": "asp_e365655ac6dc466cba9717aac9633243",
+          "player_name": "伊格纳西奥·赫拉尔迪诺",
+          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
+          "team_name": "努布伦斯",
+          "value": 4
+        },
+        {
+          "rank": 46,
           "player_id": "asp_d157a51e7b194bc39a3b2e00662eee2b",
           "player_name": "法比安·霍尔马萨巴尔",
           "team_id": "ast_c71badc0640749c381ab85a383b03d6c",
@@ -1428,7 +1436,7 @@
           "value": 4
         },
         {
-          "rank": 46,
+          "rank": 47,
           "player_id": "asp_c12e421c1304463c98a0837c0361ff53",
           "player_name": "凯文·门德斯",
           "team_id": "ast_d2a255f475914f6da4c5dc3aa943e8e0",
@@ -1436,7 +1444,7 @@
           "value": 4
         },
         {
-          "rank": 47,
+          "rank": 48,
           "player_id": "asp_e1a5b9ffd8ab4b05af16f6bd2c3a9fe6",
           "player_name": "J·阿尔法罗",
           "team_id": "ast_167bb740c70148be9a7093267d16a92e",
@@ -1444,7 +1452,7 @@
           "value": 4
         },
         {
-          "rank": 48,
+          "rank": 49,
           "player_id": "asp_29879ebc662541f685c97c9062817565",
           "player_name": "霍苏·奥瓦列",
           "team_id": "ast_167bb740c70148be9a7093267d16a92e",
@@ -1452,19 +1460,11 @@
           "value": 3
         },
         {
-          "rank": 49,
+          "rank": 50,
           "player_id": "asp_fb1fddcdea5b4c7f969db724b38efea9",
           "player_name": "J. 富恩特阿尔巴",
           "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
           "team_name": "康塞普西翁大学",
-          "value": 3
-        },
-        {
-          "rank": 50,
-          "player_id": "asp_e990a0f754804331b80bdad3ef13fd20",
-          "player_name": "塞萨尔·皮纳雷斯",
-          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
-          "team_name": "A. 意大利人",
           "value": 3
         }
       ]
@@ -1577,6 +1577,14 @@
         },
         {
           "rank": 14,
+          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
+          "player_name": "Giani Justo",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
+          "team_name": "Univ. Catolica",
+          "value": 5
+        },
+        {
+          "rank": 15,
           "player_id": "asp_2b5fa05fc798408bb18d5b4efe69eb86",
           "player_name": "M. Briceño",
           "team_id": "ast_6bbd5e59ca6540809ae159e40a1dbacf",
@@ -1584,7 +1592,7 @@
           "value": 5
         },
         {
-          "rank": 15,
+          "rank": 16,
           "player_id": "asp_91b294982b2541a2aa98111dc5406449",
           "player_name": "C. Montes",
           "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
@@ -1592,7 +1600,15 @@
           "value": 4
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "player_id": "asp_ccf1f3f59ec54df4ab393429c422a250",
+          "player_name": "J. Cornejo",
+          "team_id": "ast_e79d2ce6e8e847149187ffc2b7478bf1",
+          "team_name": "Coquimbo Unido",
+          "value": 4
+        },
+        {
+          "rank": 18,
           "player_id": "asp_d413cdbbe26f4213bea1ed6c415f0b8c",
           "player_name": "Agustin Arce",
           "team_id": "ast_c71badc0640749c381ab85a383b03d6c",
@@ -1600,27 +1616,11 @@
           "value": 4
         },
         {
-          "rank": 17,
+          "rank": 19,
           "player_id": "asp_e21af0921ada48c2850f32d807c3ac7a",
           "player_name": "J. Villagra",
           "team_id": "ast_d79ce0c9dbe147afa0adff425d68c521",
           "team_name": "Colo-Colo",
-          "value": 4
-        },
-        {
-          "rank": 18,
-          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
-          "player_name": "Giani Justo",
-          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
-          "team_name": "Univ. Catolica",
-          "value": 4
-        },
-        {
-          "rank": 19,
-          "player_id": "asp_ccf1f3f59ec54df4ab393429c422a250",
-          "player_name": "J. Cornejo",
-          "team_id": "ast_e79d2ce6e8e847149187ffc2b7478bf1",
-          "team_name": "Coquimbo Unido",
           "value": 4
         },
         {
@@ -1979,6 +1979,14 @@
         },
         {
           "rank": 14,
+          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
+          "player_name": "胡斯托·吉亚尼",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
+          "team_name": "天主教大学",
+          "value": 5
+        },
+        {
+          "rank": 15,
           "player_id": "asp_2b5fa05fc798408bb18d5b4efe69eb86",
           "player_name": "奥斯敏·布里塞诺·波尔蒂利亚·马里奥·克里斯蒂安",
           "team_id": "ast_6bbd5e59ca6540809ae159e40a1dbacf",
@@ -1986,7 +1994,7 @@
           "value": 5
         },
         {
-          "rank": 15,
+          "rank": 16,
           "player_id": "asp_91b294982b2541a2aa98111dc5406449",
           "player_name": "克莱门特·蒙特斯",
           "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
@@ -1994,7 +2002,15 @@
           "value": 4
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "player_id": "asp_ccf1f3f59ec54df4ab393429c422a250",
+          "player_name": "弗朗西斯科·科尔内霍·帕尔马·胡安",
+          "team_id": "ast_e79d2ce6e8e847149187ffc2b7478bf1",
+          "team_name": "科基姆博",
+          "value": 4
+        },
+        {
+          "rank": 18,
           "player_id": "asp_d413cdbbe26f4213bea1ed6c415f0b8c",
           "player_name": "阿尔塞",
           "team_id": "ast_c71badc0640749c381ab85a383b03d6c",
@@ -2002,27 +2018,11 @@
           "value": 4
         },
         {
-          "rank": 17,
+          "rank": 19,
           "player_id": "asp_e21af0921ada48c2850f32d807c3ac7a",
           "player_name": "J. 维拉格拉",
           "team_id": "ast_d79ce0c9dbe147afa0adff425d68c521",
           "team_name": "科洛科洛",
-          "value": 4
-        },
-        {
-          "rank": 18,
-          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
-          "player_name": "胡斯托·吉亚尼",
-          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
-          "team_name": "天主教大学",
-          "value": 4
-        },
-        {
-          "rank": 19,
-          "player_id": "asp_ccf1f3f59ec54df4ab393429c422a250",
-          "player_name": "弗朗西斯科·科尔内霍·帕尔马·胡安",
-          "team_id": "ast_e79d2ce6e8e847149187ffc2b7478bf1",
-          "team_name": "科基姆博",
           "value": 4
         },
         {
@@ -2303,11 +2303,11 @@
         },
         {
           "rank": 4,
-          "player_id": "asp_a2009eeb763a46619fd5155ac3541e0c",
-          "player_name": "M. Collao",
-          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
-          "team_name": "Audax Italiano",
-          "value": 9
+          "player_id": "asp_45323260af774f6ca946b072e163567b",
+          "player_name": "C. Mesías",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "Univ. Conce",
+          "value": 10
         },
         {
           "rank": 5,
@@ -2327,10 +2327,10 @@
         },
         {
           "rank": 7,
-          "player_id": "asp_45323260af774f6ca946b072e163567b",
-          "player_name": "C. Mesías",
-          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
-          "team_name": "Univ. Conce",
+          "player_id": "asp_a2009eeb763a46619fd5155ac3541e0c",
+          "player_name": "M. Collao",
+          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
+          "team_name": "Audax Italiano",
           "value": 9
         },
         {
@@ -2367,30 +2367,6 @@
         },
         {
           "rank": 12,
-          "player_id": "asp_a27d023f26dc41eca68f71223684a52b",
-          "player_name": "Ogaz Bryan",
-          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
-          "team_name": "Univ. Conce",
-          "value": 8
-        },
-        {
-          "rank": 13,
-          "player_id": "asp_98dcb949c69e40078dfd827f4a74f7f4",
-          "player_name": "B. Gutiérrez",
-          "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
-          "team_name": "La Serena",
-          "value": 8
-        },
-        {
-          "rank": 14,
-          "player_id": "asp_55499cd94a764660baa4e10b9002aae7",
-          "player_name": "Pavez Luis",
-          "team_id": "ast_94b772e32ee8474d9b40db03f67d2fbc",
-          "team_name": "O&apos;Higgins",
-          "value": 8
-        },
-        {
-          "rank": 15,
           "player_id": "asp_b7f72dce3db44874a41fda61d02cbfed",
           "player_name": "Barrera Lucas",
           "team_id": "ast_c71badc0640749c381ab85a383b03d6c",
@@ -2398,7 +2374,7 @@
           "value": 8
         },
         {
-          "rank": 16,
+          "rank": 13,
           "player_id": "asp_bc7d3fc6a0bb43338138fba55e2dc23b",
           "player_name": "J. Fuentes",
           "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
@@ -2406,7 +2382,7 @@
           "value": 8
         },
         {
-          "rank": 17,
+          "rank": 14,
           "player_id": "asp_38e9a0d270294bbab092d531d40b6953",
           "player_name": "L. Soto",
           "team_id": "ast_167bb740c70148be9a7093267d16a92e",
@@ -2414,7 +2390,7 @@
           "value": 8
         },
         {
-          "rank": 18,
+          "rank": 15,
           "player_id": "asp_e1a5b9ffd8ab4b05af16f6bd2c3a9fe6",
           "player_name": "J. Alfaro",
           "team_id": "ast_167bb740c70148be9a7093267d16a92e",
@@ -2422,39 +2398,39 @@
           "value": 8
         },
         {
+          "rank": 16,
+          "player_id": "asp_98dcb949c69e40078dfd827f4a74f7f4",
+          "player_name": "B. Gutiérrez",
+          "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
+          "team_name": "La Serena",
+          "value": 8
+        },
+        {
+          "rank": 17,
+          "player_id": "asp_55499cd94a764660baa4e10b9002aae7",
+          "player_name": "Pavez Luis",
+          "team_id": "ast_94b772e32ee8474d9b40db03f67d2fbc",
+          "team_name": "O&apos;Higgins",
+          "value": 8
+        },
+        {
+          "rank": 18,
+          "player_id": "asp_a27d023f26dc41eca68f71223684a52b",
+          "player_name": "Ogaz Bryan",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "Univ. Conce",
+          "value": 8
+        },
+        {
           "rank": 19,
-          "player_id": "asp_441280c1f5fb4173b4cd522c9627f29e",
-          "player_name": "Moreno Chirstian",
-          "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
-          "team_name": "Cobresal",
+          "player_id": "asp_68d3b5d92824448dac7f0a1990834fc5",
+          "player_name": "F. Zampedri",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
+          "team_name": "Univ. Catolica",
           "value": 7
         },
         {
           "rank": 20,
-          "player_id": "asp_da51aeeaca3b4e75b74467bf5be80275",
-          "player_name": "J. Espejo",
-          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
-          "team_name": "Univ. Conce",
-          "value": 7
-        },
-        {
-          "rank": 21,
-          "player_id": "asp_6c637b39e4664052a8779439988cd75d",
-          "player_name": "P. Calderón",
-          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
-          "team_name": "Nublense",
-          "value": 7
-        },
-        {
-          "rank": 22,
-          "player_id": "asp_263734ac75014b28bee8b9cd12103eff",
-          "player_name": "J. Campusano",
-          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
-          "team_name": "Nublense",
-          "value": 7
-        },
-        {
-          "rank": 23,
           "player_id": "asp_6b1a742890654932a7c40fd0f516d2f5",
           "player_name": "D. Castro",
           "team_id": "ast_145d02521b5145eb83e70e1f0db28647",
@@ -2462,7 +2438,7 @@
           "value": 7
         },
         {
-          "rank": 24,
+          "rank": 21,
           "player_id": "asp_573749e29a524890bf8c1041c7c84743",
           "player_name": "S. Gallegos",
           "team_id": "ast_54ce4858a3bc499d87dd68be000de8e0",
@@ -2470,7 +2446,7 @@
           "value": 7
         },
         {
-          "rank": 25,
+          "rank": 22,
           "player_id": "asp_b650a2d21bd2405684418a14711fa2af",
           "player_name": "M. Fernández",
           "team_id": "ast_e79d2ce6e8e847149187ffc2b7478bf1",
@@ -2478,11 +2454,35 @@
           "value": 7
         },
         {
+          "rank": 23,
+          "player_id": "asp_441280c1f5fb4173b4cd522c9627f29e",
+          "player_name": "Moreno Chirstian",
+          "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
+          "team_name": "Cobresal",
+          "value": 7
+        },
+        {
+          "rank": 24,
+          "player_id": "asp_da51aeeaca3b4e75b74467bf5be80275",
+          "player_name": "J. Espejo",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "Univ. Conce",
+          "value": 7
+        },
+        {
+          "rank": 25,
+          "player_id": "asp_6c637b39e4664052a8779439988cd75d",
+          "player_name": "P. Calderón",
+          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
+          "team_name": "Nublense",
+          "value": 7
+        },
+        {
           "rank": 26,
-          "player_id": "asp_68d3b5d92824448dac7f0a1990834fc5",
-          "player_name": "F. Zampedri",
-          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
-          "team_name": "Univ. Catolica",
+          "player_id": "asp_263734ac75014b28bee8b9cd12103eff",
+          "player_name": "J. Campusano",
+          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
+          "team_name": "Nublense",
           "value": 7
         },
         {
@@ -2655,26 +2655,26 @@
         },
         {
           "rank": 48,
-          "player_id": "asp_b8ed3402f92848869fabfcac8e9c04ac",
-          "player_name": "M. Sandoval",
+          "player_id": "asp_ed4ca531078f4a6d97ee5d6ee8f27786",
+          "player_name": "O. González",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "Univ. Conce",
+          "value": 6
+        },
+        {
+          "rank": 49,
+          "player_id": "asp_9dce27d394724576b35208fbc2811a2b",
+          "player_name": "A. Cáceres",
           "team_id": "ast_f7cb2198aabc4d82963c15b33c4b7420",
           "team_name": "Concepcion",
           "value": 6
         },
         {
-          "rank": 49,
-          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
-          "player_name": "Giani Justo",
-          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
-          "team_name": "Univ. Catolica",
-          "value": 6
-        },
-        {
           "rank": 50,
-          "player_id": "asp_d8e2a906f1f546e19d0c2d3d02919fe5",
-          "player_name": "M. Marín",
-          "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
-          "team_name": "La Serena",
+          "player_id": "asp_589a28312e9c4d87929f3927404c6f1e",
+          "player_name": "Altamirano Lionel",
+          "team_id": "ast_6bbd5e59ca6540809ae159e40a1dbacf",
+          "team_name": "Huachipato",
           "value": 6
         }
       ],
@@ -2705,11 +2705,11 @@
         },
         {
           "rank": 4,
-          "player_id": "asp_a2009eeb763a46619fd5155ac3541e0c",
-          "player_name": "安东尼奥·科拉奥·拉莫斯·马尔科",
-          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
-          "team_name": "A. 意大利人",
-          "value": 9
+          "player_id": "asp_45323260af774f6ca946b072e163567b",
+          "player_name": "克里斯托弗·梅西亚斯",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "康塞普西翁大学",
+          "value": 10
         },
         {
           "rank": 5,
@@ -2729,10 +2729,10 @@
         },
         {
           "rank": 7,
-          "player_id": "asp_45323260af774f6ca946b072e163567b",
-          "player_name": "克里斯托弗·梅西亚斯",
-          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
-          "team_name": "康塞普西翁大学",
+          "player_id": "asp_a2009eeb763a46619fd5155ac3541e0c",
+          "player_name": "安东尼奥·科拉奥·拉莫斯·马尔科",
+          "team_id": "ast_eb4d4e6412df41b28c511a5c7f07a0a2",
+          "team_name": "A. 意大利人",
           "value": 9
         },
         {
@@ -2769,30 +2769,6 @@
         },
         {
           "rank": 12,
-          "player_id": "asp_a27d023f26dc41eca68f71223684a52b",
-          "player_name": "布莱恩·奥加斯",
-          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
-          "team_name": "康塞普西翁大学",
-          "value": 8
-        },
-        {
-          "rank": 13,
-          "player_id": "asp_98dcb949c69e40078dfd827f4a74f7f4",
-          "player_name": "布鲁诺·古铁雷斯",
-          "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
-          "team_name": "拉塞雷纳",
-          "value": 8
-        },
-        {
-          "rank": 14,
-          "player_id": "asp_55499cd94a764660baa4e10b9002aae7",
-          "player_name": "路易斯·帕维斯",
-          "team_id": "ast_94b772e32ee8474d9b40db03f67d2fbc",
-          "team_name": "奥希金斯",
-          "value": 8
-        },
-        {
-          "rank": 15,
           "player_id": "asp_b7f72dce3db44874a41fda61d02cbfed",
           "player_name": "卢卡斯·巴雷拉",
           "team_id": "ast_c71badc0640749c381ab85a383b03d6c",
@@ -2800,7 +2776,7 @@
           "value": 8
         },
         {
-          "rank": 16,
+          "rank": 13,
           "player_id": "asp_bc7d3fc6a0bb43338138fba55e2dc23b",
           "player_name": "胡安·富恩特斯",
           "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
@@ -2808,7 +2784,7 @@
           "value": 8
         },
         {
-          "rank": 17,
+          "rank": 14,
           "player_id": "asp_38e9a0d270294bbab092d531d40b6953",
           "player_name": "卢卡斯·索托",
           "team_id": "ast_167bb740c70148be9a7093267d16a92e",
@@ -2816,7 +2792,7 @@
           "value": 8
         },
         {
-          "rank": 18,
+          "rank": 15,
           "player_id": "asp_e1a5b9ffd8ab4b05af16f6bd2c3a9fe6",
           "player_name": "J·阿尔法罗",
           "team_id": "ast_167bb740c70148be9a7093267d16a92e",
@@ -2824,39 +2800,39 @@
           "value": 8
         },
         {
+          "rank": 16,
+          "player_id": "asp_98dcb949c69e40078dfd827f4a74f7f4",
+          "player_name": "布鲁诺·古铁雷斯",
+          "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
+          "team_name": "拉塞雷纳",
+          "value": 8
+        },
+        {
+          "rank": 17,
+          "player_id": "asp_55499cd94a764660baa4e10b9002aae7",
+          "player_name": "路易斯·帕维斯",
+          "team_id": "ast_94b772e32ee8474d9b40db03f67d2fbc",
+          "team_name": "奥希金斯",
+          "value": 8
+        },
+        {
+          "rank": 18,
+          "player_id": "asp_a27d023f26dc41eca68f71223684a52b",
+          "player_name": "布莱恩·奥加斯",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "康塞普西翁大学",
+          "value": 8
+        },
+        {
           "rank": 19,
-          "player_id": "asp_441280c1f5fb4173b4cd522c9627f29e",
-          "player_name": "克里斯蒂安·莫雷诺",
-          "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
-          "team_name": "科布雷萨尔",
+          "player_id": "asp_68d3b5d92824448dac7f0a1990834fc5",
+          "player_name": "费尔南多·赞佩德里",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
+          "team_name": "天主教大学",
           "value": 7
         },
         {
           "rank": 20,
-          "player_id": "asp_da51aeeaca3b4e75b74467bf5be80275",
-          "player_name": "豪尔赫·埃斯佩霍",
-          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
-          "team_name": "康塞普西翁大学",
-          "value": 7
-        },
-        {
-          "rank": 21,
-          "player_id": "asp_6c637b39e4664052a8779439988cd75d",
-          "player_name": "巴勃罗·卡尔德隆",
-          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
-          "team_name": "努布伦斯",
-          "value": 7
-        },
-        {
-          "rank": 22,
-          "player_id": "asp_263734ac75014b28bee8b9cd12103eff",
-          "player_name": "约万尼·坎普萨诺",
-          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
-          "team_name": "努布伦斯",
-          "value": 7
-        },
-        {
-          "rank": 23,
           "player_id": "asp_6b1a742890654932a7c40fd0f516d2f5",
           "player_name": "丹尼尔·卡斯特罗",
           "team_id": "ast_145d02521b5145eb83e70e1f0db28647",
@@ -2864,7 +2840,7 @@
           "value": 7
         },
         {
-          "rank": 24,
+          "rank": 21,
           "player_id": "asp_573749e29a524890bf8c1041c7c84743",
           "player_name": "塞巴斯蒂安·加列戈斯",
           "team_id": "ast_54ce4858a3bc499d87dd68be000de8e0",
@@ -2872,7 +2848,7 @@
           "value": 7
         },
         {
-          "rank": 25,
+          "rank": 22,
           "player_id": "asp_b650a2d21bd2405684418a14711fa2af",
           "player_name": "曼努埃尔·费尔南德斯",
           "team_id": "ast_e79d2ce6e8e847149187ffc2b7478bf1",
@@ -2880,11 +2856,35 @@
           "value": 7
         },
         {
+          "rank": 23,
+          "player_id": "asp_441280c1f5fb4173b4cd522c9627f29e",
+          "player_name": "克里斯蒂安·莫雷诺",
+          "team_id": "ast_5f5057accd6e45d2ba035764ff0fe111",
+          "team_name": "科布雷萨尔",
+          "value": 7
+        },
+        {
+          "rank": 24,
+          "player_id": "asp_da51aeeaca3b4e75b74467bf5be80275",
+          "player_name": "豪尔赫·埃斯佩霍",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "康塞普西翁大学",
+          "value": 7
+        },
+        {
+          "rank": 25,
+          "player_id": "asp_6c637b39e4664052a8779439988cd75d",
+          "player_name": "巴勃罗·卡尔德隆",
+          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
+          "team_name": "努布伦斯",
+          "value": 7
+        },
+        {
           "rank": 26,
-          "player_id": "asp_68d3b5d92824448dac7f0a1990834fc5",
-          "player_name": "费尔南多·赞佩德里",
-          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
-          "team_name": "天主教大学",
+          "player_id": "asp_263734ac75014b28bee8b9cd12103eff",
+          "player_name": "约万尼·坎普萨诺",
+          "team_id": "ast_6a554c4c3ac04dfd92b6a2227b734d41",
+          "team_name": "努布伦斯",
           "value": 7
         },
         {
@@ -3057,26 +3057,26 @@
         },
         {
           "rank": 48,
-          "player_id": "asp_b8ed3402f92848869fabfcac8e9c04ac",
-          "player_name": "马里奥·桑多瓦尔",
+          "player_id": "asp_ed4ca531078f4a6d97ee5d6ee8f27786",
+          "player_name": "奥斯瓦尔多·冈萨雷斯",
+          "team_id": "ast_65563238ed814209a08eccd0d5d08a61",
+          "team_name": "康塞普西翁大学",
+          "value": 6
+        },
+        {
+          "rank": 49,
+          "player_id": "asp_9dce27d394724576b35208fbc2811a2b",
+          "player_name": "阿里尔·卡塞雷斯",
           "team_id": "ast_f7cb2198aabc4d82963c15b33c4b7420",
           "team_name": "康塞普西翁体育",
           "value": 6
         },
         {
-          "rank": 49,
-          "player_id": "asp_53f61238a1bf4b05874ddfdb50dfd83d",
-          "player_name": "胡斯托·吉亚尼",
-          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3",
-          "team_name": "天主教大学",
-          "value": 6
-        },
-        {
           "rank": 50,
-          "player_id": "asp_d8e2a906f1f546e19d0c2d3d02919fe5",
-          "player_name": "尼古拉斯·马林·维加·马蒂亚斯",
-          "team_id": "ast_88cd4a929ea7468a97cdbea871c597b4",
-          "team_name": "拉塞雷纳",
+          "player_id": "asp_589a28312e9c4d87929f3927404c6f1e",
+          "player_name": "利昂内尔·阿尔塔米拉诺",
+          "team_id": "ast_6bbd5e59ca6540809ae159e40a1dbacf",
+          "team_name": "瓦奇帕托",
           "value": 6
         }
       ]
@@ -3085,6 +3085,24 @@
   "fixtures": {
     "season": "2026",
     "matches": [
+      {
+        "match_id": "as_6b7c7a615bac4d81acb5cc50a65bbfd8",
+        "date": "2026-12-14",
+        "time": "23:00",
+        "status": "23:00",
+        "league": "智利甲级联赛",
+        "league_id": "asl_f1704e1fe3bf45abae276b23feb27f83",
+        "season": "2026",
+        "home": {
+          "name": "天主教大学",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3"
+        },
+        "away": {
+          "name": "埃弗顿",
+          "team_id": "ast_167bb740c70148be9a7093267d16a92e"
+        },
+        "venue": ""
+      },
       {
         "match_id": "as_610f2b6ae62d42c59c559397169a8fc4",
         "date": "2026-12-06",
@@ -8126,7 +8144,26 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "match_id": "as_6b7c7a615bac4d81acb5cc50a65bbfd8",
+        "date": "2026-12-14",
+        "time": "23:00",
+        "status": "23:00",
+        "league": "智利甲级联赛",
+        "league_id": "asl_f1704e1fe3bf45abae276b23feb27f83",
+        "season": "2026",
+        "home": {
+          "name": "天主教大学",
+          "team_id": "ast_b7866919dfc4473ea3b7c5396e2ee4a3"
+        },
+        "away": {
+          "name": "埃弗顿",
+          "team_id": "ast_167bb740c70148be9a7093267d16a92e"
+        },
+        "venue": ""
+      }
+    ]
   },
   "champions": [
     {
@@ -14638,8 +14675,8 @@
     "distinct_title_holders": 7,
     "teams_all_time": 35,
     "standings_rows_current": 16,
-    "matches_current_season": 240,
-    "upcoming_matches": 0
+    "matches_current_season": 241,
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/08"
+  "updated_at": "2026/12/14"
 }

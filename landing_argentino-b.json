@@ -1227,7 +1227,7 @@
         "match_id": "as_16b7253611bf4075acecd26e23823496",
         "date": "2026-12-13",
         "time": "23:00",
-        "status": "23:00",
+        "status": "FT",
         "league": "阿根廷甲级联赛B组",
         "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
         "season": "2026",
@@ -1239,7 +1239,10 @@
           "name": "马德林体育",
           "team_id": "ast_714b91db9ed840fdba583d4aeae1ae26"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_47b3637be525435590169cad4f87c893",
@@ -15288,24 +15291,6 @@
           "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_16b7253611bf4075acecd26e23823496",
-        "date": "2026-12-13",
-        "time": "23:00",
-        "status": "23:00",
-        "league": "阿根廷甲级联赛B组",
-        "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
-        "season": "2026",
-        "home": {
-          "name": "科隆",
-          "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
-        },
-        "away": {
-          "name": "马德林体育",
-          "team_id": "ast_714b91db9ed840fdba583d4aeae1ae26"
-        },
-        "venue": ""
       }
     ]
   },
@@ -19086,13 +19071,13 @@
     }
   },
   "stats": {
-    "matches_completed": 668,
-    "total_goals": 1302,
+    "matches_completed": 669,
+    "total_goals": 1304,
     "avg_goals_per_match": 1.95,
     "home_wins": 310,
-    "draws": 213,
+    "draws": 214,
     "away_wins": 145,
-    "home_win_pct": 46.4,
+    "home_win_pct": 46.3,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -19890,7 +19875,7 @@
     "teams_all_time": 59,
     "standings_rows_current": 36,
     "matches_current_season": 670,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/13"
+  "updated_at": "2026/12/14"
 }

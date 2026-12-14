@@ -206,15 +206,15 @@
         "position": 2,
         "team_id": "ast_75d40ce70cd048f9929711ef9c2de0c3",
         "team": "LKS Lodz",
-        "played": 17,
+        "played": 18,
         "wins": 8,
-        "draws": 6,
+        "draws": 7,
         "losses": 3,
-        "goals_for": 21,
-        "goals_against": 15,
+        "goals_for": 22,
+        "goals_against": 16,
         "goal_difference": 6,
-        "points": 30,
-        "form": "DWDWD"
+        "points": 31,
+        "form": "DDWDW"
       },
       {
         "position": 3,
@@ -372,6 +372,20 @@
       },
       {
         "position": 14,
+        "team_id": "ast_b0a7b0c541d24169a32822a292c4ae4e",
+        "team": "Pogon Siedlce",
+        "played": 18,
+        "wins": 5,
+        "draws": 6,
+        "losses": 7,
+        "goals_for": 18,
+        "goals_against": 22,
+        "goal_difference": -4,
+        "points": 21,
+        "form": "DLLDW"
+      },
+      {
+        "position": 15,
         "team_id": "ast_6b8b03e9b2be4608b2d4ac9bf665be86",
         "team": "Puszcza",
         "played": 18,
@@ -385,7 +399,7 @@
         "form": "LWLWD"
       },
       {
-        "position": 15,
+        "position": 16,
         "team_id": "ast_dcde9807eb584f138abe0b3efec3166d",
         "team": "Skierniewice",
         "played": 18,
@@ -397,20 +411,6 @@
         "goal_difference": -4,
         "points": 20,
         "form": "DDWDW"
-      },
-      {
-        "position": 16,
-        "team_id": "ast_b0a7b0c541d24169a32822a292c4ae4e",
-        "team": "Pogon Siedlce",
-        "played": 17,
-        "wins": 5,
-        "draws": 5,
-        "losses": 7,
-        "goals_for": 17,
-        "goals_against": 21,
-        "goal_difference": -4,
-        "points": 20,
-        "form": "LLDWD"
       },
       {
         "position": 17,
@@ -461,16 +461,16 @@
         "position": 2,
         "team_id": "ast_75d40ce70cd048f9929711ef9c2de0c3",
         "team": "LKS 罗兹",
-        "played": 17,
+        "played": 18,
         "wins": 8,
-        "draws": 6,
+        "draws": 7,
         "losses": 3,
-        "goals_for": 21,
-        "goals_against": 15,
+        "goals_for": 22,
+        "goals_against": 16,
         "goal_difference": 6,
-        "points": 30,
-        "form": "DWDWD",
-        "form_label": "平胜平胜平"
+        "points": 31,
+        "form": "DDWDW",
+        "form_label": "平平胜平胜"
       },
       {
         "position": 3,
@@ -639,6 +639,21 @@
       },
       {
         "position": 14,
+        "team_id": "ast_b0a7b0c541d24169a32822a292c4ae4e",
+        "team": "波贡谢德尔采",
+        "played": 18,
+        "wins": 5,
+        "draws": 6,
+        "losses": 7,
+        "goals_for": 18,
+        "goals_against": 22,
+        "goal_difference": -4,
+        "points": 21,
+        "form": "DLLDW",
+        "form_label": "平负负平胜"
+      },
+      {
+        "position": 15,
         "team_id": "ast_6b8b03e9b2be4608b2d4ac9bf665be86",
         "team": "普斯恰",
         "played": 18,
@@ -653,7 +668,7 @@
         "form_label": "负胜负胜平"
       },
       {
-        "position": 15,
+        "position": 16,
         "team_id": "ast_dcde9807eb584f138abe0b3efec3166d",
         "team": "斯基尔涅维采",
         "played": 18,
@@ -666,21 +681,6 @@
         "points": 20,
         "form": "DDWDW",
         "form_label": "平平胜平胜"
-      },
-      {
-        "position": 16,
-        "team_id": "ast_b0a7b0c541d24169a32822a292c4ae4e",
-        "team": "波贡谢德尔采",
-        "played": 17,
-        "wins": 5,
-        "draws": 5,
-        "losses": 7,
-        "goals_for": 17,
-        "goals_against": 21,
-        "goal_difference": -4,
-        "points": 20,
-        "form": "LLDWD",
-        "form_label": "负负平胜平"
       },
       {
         "position": 17,
@@ -3615,7 +3615,7 @@
         "match_id": "as_972ef5c6d21c4feb90223dffccb54a22",
         "date": "2026-12-14",
         "time": "17:00",
-        "status": "17:00",
+        "status": "45",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3627,13 +3627,15 @@
           "name": "热什佐夫",
           "team_id": "ast_609d1cae7af64f06a63d7c8870bbf51a"
         },
+        "ht_score": "0-0",
+        "reg_score": "0-0",
         "venue": ""
       },
       {
         "match_id": "as_2a57e4293e01469caf768b939f2b797a",
         "date": "2026-12-13",
         "time": "16:00",
-        "status": "47",
+        "status": "FT",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3647,7 +3649,8 @@
         },
         "ht_score": "1-1",
         "reg_score": "1-1",
-        "venue": ""
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_58bcd2b792254525b9a03f192ed68bb4",
@@ -7015,7 +7018,7 @@
         "match_id": "as_972ef5c6d21c4feb90223dffccb54a22",
         "date": "2026-12-14",
         "time": "17:00",
-        "status": "17:00",
+        "status": "45",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -7027,68 +7030,8 @@
           "name": "热什佐夫",
           "team_id": "ast_609d1cae7af64f06a63d7c8870bbf51a"
         },
-        "venue": ""
-      },
-      {
-        "match_id": "as_d67565199bc54781b0493b329c94eb50",
-        "date": "2026-12-13",
-        "time": "11:00",
-        "status": "FT",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
-        "season": "2026/2027",
-        "home": {
-          "name": "斯塔尔米耶莱茨",
-          "team_id": "ast_4da3774d80c54ea19ecf044870b6a262"
-        },
-        "away": {
-          "name": "斯基尔涅维采",
-          "team_id": "ast_dcde9807eb584f138abe0b3efec3166d"
-        },
-        "ht_score": "1-1",
-        "reg_score": "1-1",
-        "venue": "",
-        "status_label": "完场"
-      },
-      {
-        "match_id": "as_58bcd2b792254525b9a03f192ed68bb4",
-        "date": "2026-12-13",
-        "time": "13:30",
-        "status": "FT",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
-        "season": "2026/2027",
-        "home": {
-          "name": "波兰尼亚·华沙",
-          "team_id": "ast_3eb6b1470177483082f57778184dc419"
-        },
-        "away": {
-          "name": "普斯恰",
-          "team_id": "ast_6b8b03e9b2be4608b2d4ac9bf665be86"
-        },
-        "ht_score": "1-1",
-        "reg_score": "2-1",
-        "venue": "",
-        "status_label": "完场"
-      },
-      {
-        "match_id": "as_2a57e4293e01469caf768b939f2b797a",
-        "date": "2026-12-13",
-        "time": "16:00",
-        "status": "47",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
-        "season": "2026/2027",
-        "home": {
-          "name": "LKS 罗兹",
-          "team_id": "ast_75d40ce70cd048f9929711ef9c2de0c3"
-        },
-        "away": {
-          "name": "波贡谢德尔采",
-          "team_id": "ast_b0a7b0c541d24169a32822a292c4ae4e"
-        },
-        "ht_score": "1-1",
-        "reg_score": "1-1",
+        "ht_score": "0-0",
+        "reg_score": "0-0",
         "venue": ""
       }
     ]
@@ -13781,13 +13724,13 @@
     }
   },
   "stats": {
-    "matches_completed": 161,
+    "matches_completed": 162,
     "total_goals": 433,
-    "avg_goals_per_match": 2.69,
+    "avg_goals_per_match": 2.67,
     "home_wins": 68,
-    "draws": 45,
+    "draws": 46,
     "away_wins": 48,
-    "home_win_pct": 42.2,
+    "home_win_pct": 42.0,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -13926,15 +13869,15 @@
             "position": 2,
             "team_id": "ast_75d40ce70cd048f9929711ef9c2de0c3",
             "team": "LKS Lodz",
-            "played": 17,
+            "played": 18,
             "wins": 8,
-            "draws": 6,
+            "draws": 7,
             "losses": 3,
-            "goals_for": 21,
-            "goals_against": 15,
+            "goals_for": 22,
+            "goals_against": 16,
             "goal_difference": 6,
-            "points": 30,
-            "form": "DWDWD"
+            "points": 31,
+            "form": "DDWDW"
           },
           {
             "position": 3,
@@ -14585,7 +14528,7 @@
     "teams_all_time": 78,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 4
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/13"
+  "updated_at": "2026/12/14"
 }
