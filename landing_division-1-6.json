@@ -6144,7 +6144,7 @@
         "match_id": "as_91afe5edf1b1468790f1009293f2f96c",
         "date": "2026-12-17",
         "time": "13:30",
-        "status": "13:30",
+        "status": "Not Started",
         "league": "南非甲级联赛",
         "league_id": "asl_caff1e29a2864a27959f9110a43e5e45",
         "season": "2026/2027",
@@ -6156,7 +6156,9 @@
           "name": "比勒陀利亚U.",
           "team_id": "ast_b2c3a46433004bc0a52f8d1c84b2a160"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "Cape Town Stadium",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_474343340b1443c58f43c95056b8d73d",
@@ -6216,7 +6218,7 @@
         "match_id": "as_ebc0cfcab162494da5904ec1f173cb8b",
         "date": "2026-12-15",
         "time": "13:30",
-        "status": "13:30",
+        "status": "FT",
         "league": "南非甲级联赛",
         "league_id": "asl_caff1e29a2864a27959f9110a43e5e45",
         "season": "2026/2027",
@@ -6228,13 +6230,16 @@
           "name": "Hope FC",
           "team_id": "ast_3a1cb9475a6a4d929dbac30d95249ed9"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_c8878b910c394f73b8421f3de62d5946",
         "date": "2026-12-15",
         "time": "13:30",
-        "status": "13:30",
+        "status": "FT",
         "league": "南非甲级联赛",
         "league_id": "asl_caff1e29a2864a27959f9110a43e5e45",
         "season": "2026/2027",
@@ -6246,13 +6251,16 @@
           "name": "莱斯特福德城",
           "team_id": "ast_d5c20c250677457cade2d77d66ee4476"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "2-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_7c1a257063e941459e79f30a7d3c442e",
         "date": "2026-12-15",
         "time": "13:30",
-        "status": "13:30",
+        "status": "FT",
         "league": "南非甲级联赛",
         "league_id": "asl_caff1e29a2864a27959f9110a43e5e45",
         "season": "2026/2027",
@@ -6264,13 +6272,16 @@
           "name": "卡斯里克之星",
           "team_id": "ast_aca194c6d5124ce2a75f223b24c3a8e3"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "0-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_3648187fa81042dbbfc2a8db62f2de65",
         "date": "2026-12-15",
         "time": "13:30",
-        "status": "13:30",
+        "status": "FT",
         "league": "南非甲级联赛",
         "league_id": "asl_caff1e29a2864a27959f9110a43e5e45",
         "season": "2026/2027",
@@ -6282,7 +6293,10 @@
           "name": "NWU Mafikeng",
           "team_id": "ast_a73f5efdd3d1467d8bcc90148fb25824"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -9274,5 +9288,5 @@
     "matches_current_season": 240,
     "upcoming_matches": 32
   },
-  "updated_at": "2026/12/14"
+  "updated_at": "2026/12/15"
 }

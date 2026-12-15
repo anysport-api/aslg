@@ -216,15 +216,15 @@
         "position": 1,
         "team_id": "ast_7c151e2569fb4f80b474a3a7bf328297",
         "team": "Ferencvaros",
-        "played": 16,
-        "wins": 9,
+        "played": 17,
+        "wins": 10,
         "draws": 5,
         "losses": 2,
-        "goals_for": 28,
+        "goals_for": 29,
         "goals_against": 13,
-        "goal_difference": 15,
-        "points": 32,
-        "form": "WWWLW"
+        "goal_difference": 16,
+        "points": 35,
+        "form": "WWWWL"
       },
       {
         "position": 2,
@@ -272,15 +272,15 @@
         "position": 5,
         "team_id": "ast_beb2b09557624dd092d1e5a5a8702216",
         "team": "Puskas Academy",
-        "played": 16,
+        "played": 17,
         "wins": 8,
         "draws": 1,
-        "losses": 7,
+        "losses": 8,
         "goals_for": 24,
-        "goals_against": 24,
-        "goal_difference": 0,
+        "goals_against": 25,
+        "goal_difference": -1,
         "points": 25,
-        "form": "LDLWL"
+        "form": "LLDLW"
       },
       {
         "position": 6,
@@ -386,16 +386,16 @@
         "position": 1,
         "team_id": "ast_7c151e2569fb4f80b474a3a7bf328297",
         "team": "费伦茨瓦罗斯",
-        "played": 16,
-        "wins": 9,
+        "played": 17,
+        "wins": 10,
         "draws": 5,
         "losses": 2,
-        "goals_for": 28,
+        "goals_for": 29,
         "goals_against": 13,
-        "goal_difference": 15,
-        "points": 32,
-        "form": "WWWLW",
-        "form_label": "胜胜胜负胜"
+        "goal_difference": 16,
+        "points": 35,
+        "form": "WWWWL",
+        "form_label": "胜胜胜胜负"
       },
       {
         "position": 2,
@@ -446,16 +446,16 @@
         "position": 5,
         "team_id": "ast_beb2b09557624dd092d1e5a5a8702216",
         "team": "普斯卡什学院",
-        "played": 16,
+        "played": 17,
         "wins": 8,
         "draws": 1,
-        "losses": 7,
+        "losses": 8,
         "goals_for": 24,
-        "goals_against": 24,
-        "goal_difference": 0,
+        "goals_against": 25,
+        "goal_difference": -1,
         "points": 25,
-        "form": "LDLWL",
-        "form_label": "负平负胜负"
+        "form": "LLDLW",
+        "form_label": "负负平负胜"
       },
       {
         "position": 6,
@@ -2493,7 +2493,7 @@
         "match_id": "as_8eb1931dfc7a4e60846d293a251c2b44",
         "date": "2026-12-14",
         "time": "18:30",
-        "status": "18:30",
+        "status": "FT",
         "league": "匈牙利甲级联赛",
         "league_id": "asl_658d8e45c3ac485db250b9ca1214b3dd",
         "season": "2026/2027",
@@ -2505,7 +2505,10 @@
           "name": "普斯卡什学院",
           "team_id": "ast_beb2b09557624dd092d1e5a5a8702216"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_93e57563b35a42fc8a608ad7e7b81754",
@@ -2567,7 +2570,7 @@
         },
         "ht_score": "1-0",
         "reg_score": "2-0",
-        "venue": "",
+        "venue": "ETO 公园球场",
         "status_label": "完场"
       },
       {
@@ -2609,7 +2612,7 @@
         },
         "ht_score": "0-2",
         "reg_score": "3-3",
-        "venue": "",
+        "venue": "鲁道夫·伊洛夫斯基体育场",
         "status_label": "完场"
       },
       {
@@ -4735,24 +4738,6 @@
         "away": {
           "name": "帕克什",
           "team_id": "ast_4d32b15f3d4a408b9e3afbd4b975d533"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_8eb1931dfc7a4e60846d293a251c2b44",
-        "date": "2026-12-14",
-        "time": "18:30",
-        "status": "18:30",
-        "league": "匈牙利甲级联赛",
-        "league_id": "asl_658d8e45c3ac485db250b9ca1214b3dd",
-        "season": "2026/2027",
-        "home": {
-          "name": "费伦茨瓦罗斯",
-          "team_id": "ast_7c151e2569fb4f80b474a3a7bf328297"
-        },
-        "away": {
-          "name": "普斯卡什学院",
-          "team_id": "ast_beb2b09557624dd092d1e5a5a8702216"
         },
         "venue": ""
       }
@@ -9848,13 +9833,13 @@
     }
   },
   "stats": {
-    "matches_completed": 101,
-    "total_goals": 309,
-    "avg_goals_per_match": 3.06,
-    "home_wins": 43,
+    "matches_completed": 102,
+    "total_goals": 310,
+    "avg_goals_per_match": 3.04,
+    "home_wins": 44,
     "draws": 27,
     "away_wins": 31,
-    "home_win_pct": 42.6,
+    "home_win_pct": 43.1,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -9881,8 +9866,8 @@
     },
     "leader": {
       "team": "Ferencvaros",
-      "points": 32,
-      "played": 16
+      "points": 35,
+      "played": 17
     }
   },
   "coverage": {
@@ -9979,15 +9964,15 @@
             "position": 1,
             "team_id": "ast_7c151e2569fb4f80b474a3a7bf328297",
             "team": "Ferencvaros",
-            "played": 16,
-            "wins": 9,
+            "played": 17,
+            "wins": 10,
             "draws": 5,
             "losses": 2,
-            "goals_for": 28,
+            "goals_for": 29,
             "goals_against": 13,
-            "goal_difference": 15,
-            "points": 32,
-            "form": "WWWLW"
+            "goal_difference": 16,
+            "points": 35,
+            "form": "WWWWL"
           },
           {
             "position": 2,
@@ -10652,7 +10637,7 @@
     "teams_all_time": 33,
     "standings_rows_current": 12,
     "matches_current_season": 198,
-    "upcoming_matches": 7
+    "upcoming_matches": 6
   },
-  "updated_at": "2026/12/14"
+  "updated_at": "2026/12/15"
 }

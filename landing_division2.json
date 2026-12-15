@@ -316,6 +316,20 @@
       },
       {
         "position": 10,
+        "team_id": "ast_609d1cae7af64f06a63d7c8870bbf51a",
+        "team": "S. Rzeszow",
+        "played": 18,
+        "wins": 7,
+        "draws": 4,
+        "losses": 7,
+        "goals_for": 24,
+        "goals_against": 27,
+        "goal_difference": -3,
+        "points": 25,
+        "form": "DWLWL"
+      },
+      {
+        "position": 11,
         "team_id": "ast_4da3774d80c54ea19ecf044870b6a262",
         "team": "Stal Mielec",
         "played": 18,
@@ -329,7 +343,7 @@
         "form": "DDWDW"
       },
       {
-        "position": 11,
+        "position": 12,
         "team_id": "ast_745a03336d2c461c9124d78ed873d3f6",
         "team": "Grodzisk M.",
         "played": 18,
@@ -341,20 +355,6 @@
         "goal_difference": 4,
         "points": 24,
         "form": "WLLLL"
-      },
-      {
-        "position": 12,
-        "team_id": "ast_609d1cae7af64f06a63d7c8870bbf51a",
-        "team": "S. Rzeszow",
-        "played": 17,
-        "wins": 7,
-        "draws": 3,
-        "losses": 7,
-        "goals_for": 24,
-        "goals_against": 27,
-        "goal_difference": -3,
-        "points": 24,
-        "form": "WLWLD"
       },
       {
         "position": 13,
@@ -416,15 +416,15 @@
         "position": 17,
         "team_id": "ast_450d2bdd173e44a79b5084851e7205a1",
         "team": "Chrobry Glogow",
-        "played": 17,
+        "played": 18,
         "wins": 4,
-        "draws": 6,
+        "draws": 7,
         "losses": 7,
         "goals_for": 18,
         "goals_against": 22,
         "goal_difference": -4,
-        "points": 18,
-        "form": "WLLDD"
+        "points": 19,
+        "form": "DWLLD"
       },
       {
         "position": 18,
@@ -579,6 +579,21 @@
       },
       {
         "position": 10,
+        "team_id": "ast_609d1cae7af64f06a63d7c8870bbf51a",
+        "team": "热什佐夫",
+        "played": 18,
+        "wins": 7,
+        "draws": 4,
+        "losses": 7,
+        "goals_for": 24,
+        "goals_against": 27,
+        "goal_difference": -3,
+        "points": 25,
+        "form": "DWLWL",
+        "form_label": "平胜负胜负"
+      },
+      {
+        "position": 11,
         "team_id": "ast_4da3774d80c54ea19ecf044870b6a262",
         "team": "斯塔尔米耶莱茨",
         "played": 18,
@@ -593,7 +608,7 @@
         "form_label": "平平胜平胜"
       },
       {
-        "position": 11,
+        "position": 12,
         "team_id": "ast_745a03336d2c461c9124d78ed873d3f6",
         "team": "格罗兹伊斯克M.",
         "played": 18,
@@ -606,21 +621,6 @@
         "points": 24,
         "form": "WLLLL",
         "form_label": "胜负负负负"
-      },
-      {
-        "position": 12,
-        "team_id": "ast_609d1cae7af64f06a63d7c8870bbf51a",
-        "team": "热什佐夫",
-        "played": 17,
-        "wins": 7,
-        "draws": 3,
-        "losses": 7,
-        "goals_for": 24,
-        "goals_against": 27,
-        "goal_difference": -3,
-        "points": 24,
-        "form": "WLWLD",
-        "form_label": "胜负胜负平"
       },
       {
         "position": 13,
@@ -686,16 +686,16 @@
         "position": 17,
         "team_id": "ast_450d2bdd173e44a79b5084851e7205a1",
         "team": "赫罗布里格沃",
-        "played": 17,
+        "played": 18,
         "wins": 4,
-        "draws": 6,
+        "draws": 7,
         "losses": 7,
         "goals_for": 18,
         "goals_against": 22,
         "goal_difference": -4,
-        "points": 18,
-        "form": "WLLDD",
-        "form_label": "胜负负平平"
+        "points": 19,
+        "form": "DWLLD",
+        "form_label": "平胜负负平"
       },
       {
         "position": 18,
@@ -3615,7 +3615,7 @@
         "match_id": "as_972ef5c6d21c4feb90223dffccb54a22",
         "date": "2026-12-14",
         "time": "17:00",
-        "status": "45",
+        "status": "FT",
         "league": "波兰乙级联赛",
         "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
         "season": "2026/2027",
@@ -3629,7 +3629,8 @@
         },
         "ht_score": "0-0",
         "reg_score": "0-0",
-        "venue": ""
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_2a57e4293e01469caf768b939f2b797a",
@@ -3712,7 +3713,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "3-1",
-        "venue": "",
+        "venue": "城市体育场",
         "status_label": "完场"
       },
       {
@@ -3733,7 +3734,7 @@
         },
         "ht_score": "2-0",
         "reg_score": "5-0",
-        "venue": "",
+        "venue": "Superauto.pl Stadion Slaski",
         "status_label": "完场"
       },
       {
@@ -7013,28 +7014,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_972ef5c6d21c4feb90223dffccb54a22",
-        "date": "2026-12-14",
-        "time": "17:00",
-        "status": "45",
-        "league": "波兰乙级联赛",
-        "league_id": "asl_a23f9a6f9936439da37c2ef8d0a3df79",
-        "season": "2026/2027",
-        "home": {
-          "name": "赫罗布里格沃",
-          "team_id": "ast_450d2bdd173e44a79b5084851e7205a1"
-        },
-        "away": {
-          "name": "热什佐夫",
-          "team_id": "ast_609d1cae7af64f06a63d7c8870bbf51a"
-        },
-        "ht_score": "0-0",
-        "reg_score": "0-0",
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -14528,7 +14508,7 @@
     "teams_all_time": 78,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/14"
+  "updated_at": "2026/12/15"
 }
