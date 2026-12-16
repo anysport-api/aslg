@@ -521,6 +521,46 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_3365569df92c47a3831a39d5e617c0ad",
+        "date": "2027-01-30",
+        "time": "15:00",
+        "status": "Not Started",
+        "league": "刚果（布）甲级联赛",
+        "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
+        "season": "2026/2027",
+        "home": {
+          "name": "维加斯",
+          "team_id": "ast_bff2bcea86f444afa98fd235b7724568"
+        },
+        "away": {
+          "name": "布拉柴维尔CARA",
+          "team_id": "ast_5d49e1014b3a41849683e3bea663d4f1"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_170611ca195649999e1c41d01675f38c",
+        "date": "2027-01-30",
+        "time": "13:00",
+        "status": "Not Started",
+        "league": "刚果（布）甲级联赛",
+        "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
+        "season": "2026/2027",
+        "home": {
+          "name": "黑魔鬼",
+          "team_id": "ast_c087558ad3d949999a4d05a26bfd3d50"
+        },
+        "away": {
+          "name": "RCB",
+          "team_id": "ast_9e30413912b744298c0e932700a52cee"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_cfca28c0603a4bdf8454ea7da1a63a84",
         "date": "2027-01-29",
         "time": "15:00",
@@ -1464,7 +1504,7 @@
         "match_id": "as_32c04098bcf143b2bf04ecbfaf7121e8",
         "date": "2026-12-17",
         "time": "15:00",
-        "status": "Not Started",
+        "status": "15:00",
         "league": "刚果（布）甲级联赛",
         "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
         "season": "2026/2027",
@@ -1475,46 +1515,6 @@
         "away": {
           "name": "KFA",
           "team_id": "ast_6415b7d329024106a43dcd509245f2ef"
-        },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_f86351c1762d4f5cbad98bb2c2b77e21",
-        "date": "2026-12-17",
-        "time": "13:00",
-        "status": "Not Started",
-        "league": "刚果（布）甲级联赛",
-        "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
-        "season": "2026/2027",
-        "home": {
-          "name": "摩坎达V·俱乐部",
-          "team_id": "ast_b900c24fa5e143628679c91964838ac8"
-        },
-        "away": {
-          "name": "Pontenegrine",
-          "team_id": "ast_4b2ec866f3f8442e9c6072828c1c57ac"
-        },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_a741691231054662bfeda07b63648094",
-        "date": "2026-12-16",
-        "time": "14:00",
-        "status": "14:00",
-        "league": "刚果（布）甲级联赛",
-        "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
-        "season": "2026/2027",
-        "home": {
-          "name": "豹子队",
-          "team_id": "ast_a6f19b2161e347db9157057d0e9205e8"
-        },
-        "away": {
-          "name": "铁路工人",
-          "team_id": "ast_38ffc81285dd438c9d6ac8b997da9b67"
         },
         "venue": ""
       }
@@ -2629,5 +2629,5 @@
     "matches_current_season": 1,
     "upcoming_matches": 50
   },
-  "updated_at": "2026/12/15"
+  "updated_at": "2026/12/16"
 }
