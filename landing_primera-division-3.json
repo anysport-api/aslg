@@ -616,8 +616,8 @@
       {
         "match_id": "as_b9bf834e72914b239c6e603adc264660",
         "date": "2026-12-20",
-        "time": "21:00",
-        "status": "21:00",
+        "time": "19:00",
+        "status": "19:00",
         "league": "玻利维亚甲级联赛",
         "league_id": "asl_a343256bd12c4c1482e32ac6f9bfff2d",
         "season": "2026",
@@ -635,7 +635,7 @@
         "match_id": "as_882ddac10469497a924e3d8dadb98602",
         "date": "2026-12-16",
         "time": "23:00",
-        "status": "23:00",
+        "status": "FT",
         "league": "玻利维亚甲级联赛",
         "league_id": "asl_a343256bd12c4c1482e32ac6f9bfff2d",
         "season": "2026",
@@ -647,7 +647,10 @@
           "name": "巴隆皮学院",
           "team_id": "ast_f36065d57014472bb97549fd7953a395"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "1-4",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_bb5f105bb82549679dca42aea8895b72",
@@ -5694,8 +5697,8 @@
       {
         "match_id": "as_b9bf834e72914b239c6e603adc264660",
         "date": "2026-12-20",
-        "time": "21:00",
-        "status": "21:00",
+        "time": "19:00",
+        "status": "19:00",
         "league": "玻利维亚甲级联赛",
         "league_id": "asl_a343256bd12c4c1482e32ac6f9bfff2d",
         "season": "2026",
@@ -5706,24 +5709,6 @@
         "away": {
           "name": "Mineros Potosi",
           "team_id": "ast_7175682429d44c89890afc9f42af40fe"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_882ddac10469497a924e3d8dadb98602",
-        "date": "2026-12-16",
-        "time": "23:00",
-        "status": "23:00",
-        "league": "玻利维亚甲级联赛",
-        "league_id": "asl_a343256bd12c4c1482e32ac6f9bfff2d",
-        "season": "2026",
-        "home": {
-          "name": "Mineros Potosi",
-          "team_id": "ast_7175682429d44c89890afc9f42af40fe"
-        },
-        "away": {
-          "name": "巴隆皮学院",
-          "team_id": "ast_f36065d57014472bb97549fd7953a395"
         },
         "venue": ""
       }
@@ -7764,13 +7749,13 @@
     }
   },
   "stats": {
-    "matches_completed": 240,
-    "total_goals": 739,
-    "avg_goals_per_match": 3.08,
+    "matches_completed": 241,
+    "total_goals": 744,
+    "avg_goals_per_match": 3.09,
     "home_wins": 117,
     "draws": 55,
-    "away_wins": 68,
-    "home_win_pct": 48.8,
+    "away_wins": 69,
+    "home_win_pct": 48.5,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -8586,7 +8571,7 @@
     "teams_all_time": 27,
     "standings_rows_current": 16,
     "matches_current_season": 242,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/16"
+  "updated_at": "2026/12/17"
 }

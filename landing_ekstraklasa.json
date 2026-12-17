@@ -276,6 +276,20 @@
       },
       {
         "position": 5,
+        "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
+        "team": "Jagiellonia",
+        "played": 18,
+        "wins": 10,
+        "draws": 0,
+        "losses": 8,
+        "goals_for": 24,
+        "goals_against": 24,
+        "goal_difference": 0,
+        "points": 30,
+        "form": "WLWWL"
+      },
+      {
+        "position": 6,
         "team_id": "ast_0ee15c3c1b5040ad87a2e620f567611b",
         "team": "Zaglebie",
         "played": 18,
@@ -289,7 +303,7 @@
         "form": "LWLWD"
       },
       {
-        "position": 6,
+        "position": 7,
         "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
         "team": "GKS Katowice",
         "played": 18,
@@ -303,32 +317,18 @@
         "form": "WDWLL"
       },
       {
-        "position": 7,
+        "position": 8,
         "team_id": "ast_fd8dbd7427c945e991540fd5d719becc",
         "team": "Pogon Szczecin",
-        "played": 17,
+        "played": 18,
         "wins": 8,
         "draws": 4,
-        "losses": 5,
+        "losses": 6,
         "goals_for": 25,
-        "goals_against": 20,
-        "goal_difference": 5,
+        "goals_against": 21,
+        "goal_difference": 4,
         "points": 28,
-        "form": "DLWLL"
-      },
-      {
-        "position": 8,
-        "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
-        "team": "Jagiellonia",
-        "played": 17,
-        "wins": 9,
-        "draws": 0,
-        "losses": 8,
-        "goals_for": 23,
-        "goals_against": 24,
-        "goal_difference": -1,
-        "points": 27,
-        "form": "LWWLW"
+        "form": "LDLWL"
       },
       {
         "position": 9,
@@ -534,6 +534,21 @@
       },
       {
         "position": 5,
+        "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
+        "team": "雅吉隆尼亚",
+        "played": 18,
+        "wins": 10,
+        "draws": 0,
+        "losses": 8,
+        "goals_for": 24,
+        "goals_against": 24,
+        "goal_difference": 0,
+        "points": 30,
+        "form": "WLWWL",
+        "form_label": "胜负胜胜负"
+      },
+      {
+        "position": 6,
         "team_id": "ast_0ee15c3c1b5040ad87a2e620f567611b",
         "team": "扎格尔比",
         "played": 18,
@@ -548,7 +563,7 @@
         "form_label": "负胜负胜平"
       },
       {
-        "position": 6,
+        "position": 7,
         "team_id": "ast_472d13fe09a84d20ba0345774aa1c8db",
         "team": "GKS卡托维兹",
         "played": 18,
@@ -563,34 +578,19 @@
         "form_label": "胜平胜负负"
       },
       {
-        "position": 7,
+        "position": 8,
         "team_id": "ast_fd8dbd7427c945e991540fd5d719becc",
         "team": "波贡什切青",
-        "played": 17,
+        "played": 18,
         "wins": 8,
         "draws": 4,
-        "losses": 5,
+        "losses": 6,
         "goals_for": 25,
-        "goals_against": 20,
-        "goal_difference": 5,
+        "goals_against": 21,
+        "goal_difference": 4,
         "points": 28,
-        "form": "DLWLL",
-        "form_label": "平负胜负负"
-      },
-      {
-        "position": 8,
-        "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd",
-        "team": "雅吉隆尼亚",
-        "played": 17,
-        "wins": 9,
-        "draws": 0,
-        "losses": 8,
-        "goals_for": 23,
-        "goals_against": 24,
-        "goal_difference": -1,
-        "points": 27,
-        "form": "LWWLW",
-        "form_label": "负胜胜负胜"
+        "form": "LDLWL",
+        "form_label": "负平负胜负"
       },
       {
         "position": 9,
@@ -6053,7 +6053,7 @@
         "match_id": "as_4637fec8b6e54be68ab2c0c3f2833df9",
         "date": "2026-12-16",
         "time": "19:00",
-        "status": "19:00",
+        "status": "FT",
         "league": "波兰甲级联赛",
         "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
         "season": "2026/2027",
@@ -6065,7 +6065,10 @@
           "name": "波贡什切青",
           "team_id": "ast_fd8dbd7427c945e991540fd5d719becc"
         },
-        "venue": ""
+        "ht_score": "1-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_4cb6a113e06c4fde897a5f850b68ea30",
@@ -6085,7 +6088,7 @@
         },
         "ht_score": "0-0",
         "reg_score": "3-1",
-        "venue": "",
+        "venue": "Stadion Miejski w Gliwicach",
         "status_label": "完场"
       },
       {
@@ -9430,6 +9433,66 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_ccec8c4427fa4b98baeaf3090ad4e5cc",
+        "date": "2027-01-31",
+        "time": "13:45",
+        "status": "Not Started",
+        "league": "波兰甲级联赛",
+        "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
+        "season": "2026/2027",
+        "home": {
+          "name": "维兹德夫洛兹",
+          "team_id": "ast_e5c95276411140149fbccff82c308d6d"
+        },
+        "away": {
+          "name": "维斯瓦普沃",
+          "team_id": "ast_e258b9347f564406b4561d953601e8ed"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_1e03b854b90c408583f4f6c5ccdfa157",
+        "date": "2027-01-31",
+        "time": "11:15",
+        "status": "Not Started",
+        "league": "波兰甲级联赛",
+        "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
+        "season": "2026/2027",
+        "home": {
+          "name": "拉科夫",
+          "team_id": "ast_f941d165bdac43c89d122929837beddc"
+        },
+        "away": {
+          "name": "弗罗茨瓦夫斯拉斯克",
+          "team_id": "ast_3e92af4a090a4544a900cb3913a6ffcc"
+        },
+        "ht_score": "-",
+        "venue": "Miejski Stadion Pilkarski Rakow",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_731b3568f53b488a862f3497981adcf9",
+        "date": "2027-01-31",
+        "time": "16:30",
+        "status": "Not Started",
+        "league": "波兰甲级联赛",
+        "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
+        "season": "2026/2027",
+        "home": {
+          "name": "勒赫波兹南",
+          "team_id": "ast_77d33034e52d426589c620e52e80a3f5"
+        },
+        "away": {
+          "name": "维耶奇斯塔克拉科夫",
+          "team_id": "ast_1a3098c6c17841fcaec349c7f1eafb61"
+        },
+        "ht_score": "-",
+        "venue": "Stadion Poznan",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_2493a902e9d44d708b010dceb0566b67",
         "date": "2027-01-30",
         "time": "19:15",
@@ -9544,24 +9607,6 @@
         "away": {
           "name": "勒赫波兹南",
           "team_id": "ast_77d33034e52d426589c620e52e80a3f5"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_4637fec8b6e54be68ab2c0c3f2833df9",
-        "date": "2026-12-16",
-        "time": "19:00",
-        "status": "19:00",
-        "league": "波兰甲级联赛",
-        "league_id": "asl_892b05fb83144f0fa2b30f7d1579945d",
-        "season": "2026/2027",
-        "home": {
-          "name": "雅吉隆尼亚",
-          "team_id": "ast_5058b1560b6442ac998d26aa05b6cadd"
-        },
-        "away": {
-          "name": "波贡什切青",
-          "team_id": "ast_fd8dbd7427c945e991540fd5d719becc"
         },
         "venue": ""
       }
@@ -15511,13 +15556,13 @@
     }
   },
   "stats": {
-    "matches_completed": 160,
-    "total_goals": 473,
-    "avg_goals_per_match": 2.96,
-    "home_wins": 77,
+    "matches_completed": 161,
+    "total_goals": 474,
+    "avg_goals_per_match": 2.94,
+    "home_wins": 78,
     "draws": 34,
     "away_wins": 49,
-    "home_win_pct": 48.1,
+    "home_win_pct": 48.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -16327,7 +16372,7 @@
     "teams_all_time": 38,
     "standings_rows_current": 18,
     "matches_current_season": 306,
-    "upcoming_matches": 7
+    "upcoming_matches": 9
   },
-  "updated_at": "2026/12/16"
+  "updated_at": "2026/12/17"
 }

@@ -521,6 +521,46 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_628061a9e364444bbbad0c23466569a4",
+        "date": "2027-01-31",
+        "time": "15:00",
+        "status": "Not Started",
+        "league": "刚果（布）甲级联赛",
+        "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
+        "season": "2026/2027",
+        "home": {
+          "name": "刚果星星",
+          "team_id": "ast_15c5d85fecad40ca8cdacc4669963995"
+        },
+        "away": {
+          "name": "尤克",
+          "team_id": "ast_e9cf40ddb9a54071bc0ff36695c58d2b"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_fb5e529d129e4b13a2bf0d83583ae322",
+        "date": "2027-01-31",
+        "time": "13:00",
+        "status": "Not Started",
+        "league": "刚果（布）甲级联赛",
+        "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
+        "season": "2026/2027",
+        "home": {
+          "name": "国际俱乐部",
+          "team_id": "ast_859a3637634746b5b49ec67216176462"
+        },
+        "away": {
+          "name": "孔佐",
+          "team_id": "ast_5fcfce2cc8c24022a835e22ba70d35de"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_3365569df92c47a3831a39d5e617c0ad",
         "date": "2027-01-30",
         "time": "15:00",
@@ -1464,7 +1504,7 @@
         "match_id": "as_fcd2f1eabae84300a198e4a069a55a1e",
         "date": "2026-12-18",
         "time": "15:00",
-        "status": "Not Started",
+        "status": "15:00",
         "league": "刚果（布）甲级联赛",
         "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
         "season": "2026/2027",
@@ -1475,46 +1515,6 @@
         "away": {
           "name": "尤克",
           "team_id": "ast_e9cf40ddb9a54071bc0ff36695c58d2b"
-        },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_d3e8bcf25cdd4acea7efee7bc61452cc",
-        "date": "2026-12-18",
-        "time": "13:00",
-        "status": "Not Started",
-        "league": "刚果（布）甲级联赛",
-        "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
-        "season": "2026/2027",
-        "home": {
-          "name": "奥托霍·多约",
-          "team_id": "ast_86be886b108f444dad119d8973cdb6cb"
-        },
-        "away": {
-          "name": "刚果星星",
-          "team_id": "ast_15c5d85fecad40ca8cdacc4669963995"
-        },
-        "ht_score": "-",
-        "venue": "",
-        "status_label": "未开赛"
-      },
-      {
-        "match_id": "as_32c04098bcf143b2bf04ecbfaf7121e8",
-        "date": "2026-12-17",
-        "time": "15:00",
-        "status": "15:00",
-        "league": "刚果（布）甲级联赛",
-        "league_id": "asl_4e0b35e9eead48409ec72ddb73734d11",
-        "season": "2026/2027",
-        "home": {
-          "name": "Nathalys",
-          "team_id": "ast_ec99a01c582943d8bd9af33a54fd1ea0"
-        },
-        "away": {
-          "name": "KFA",
-          "team_id": "ast_6415b7d329024106a43dcd509245f2ef"
         },
         "venue": ""
       }
@@ -2629,5 +2629,5 @@
     "matches_current_season": 1,
     "upcoming_matches": 50
   },
-  "updated_at": "2026/12/16"
+  "updated_at": "2026/12/17"
 }

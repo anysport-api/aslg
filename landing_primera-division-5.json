@@ -228,7 +228,6 @@
       },
       {
         "position": 5,
-        "team_id": "ast_8846cc907b394f2eae0a5c037109b864",
         "team": "San Carlos",
         "played": 0,
         "wins": 0,
@@ -384,8 +383,7 @@
       },
       {
         "position": 5,
-        "team_id": "ast_8846cc907b394f2eae0a5c037109b864",
-        "team": "圣卡洛斯",
+        "team": "阿帕雷西达",
         "played": 0,
         "wins": 0,
         "draws": 0,
@@ -2321,7 +2319,7 @@
         "match_id": "as_e2ce87e97e7c443db32cfb8bc489f718",
         "date": "2026-12-17",
         "time": "02:00",
-        "status": "02:00",
+        "status": "Postp.",
         "league": "哥斯达黎加甲级联赛",
         "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
         "season": "2026/2027",
@@ -2333,7 +2331,8 @@
           "name": "卡塔吉内斯",
           "team_id": "ast_5747353634c4413e9a37ba92e6cd40d4"
         },
-        "venue": ""
+        "venue": "",
+        "status_label": "延期"
       },
       {
         "match_id": "as_b58944ec751b412b98fb0069cb511ec6",
@@ -4454,6 +4453,106 @@
     ],
     "upcoming": [
       {
+        "match_id": "as_c3fd5addf5d74a4c82ad26130920421b",
+        "date": "2027-01-31",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "哥斯达黎加甲级联赛",
+        "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
+        "season": "2026/2027",
+        "home": {
+          "name": "泽莱东",
+          "team_id": "ast_de8814fb0ed6470f85cec0ddece769a3"
+        },
+        "away": {
+          "name": "卡塔吉内斯",
+          "team_id": "ast_5747353634c4413e9a37ba92e6cd40d4"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_fb054ee3bf7f4612a6493262c67e2338",
+        "date": "2027-01-31",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "哥斯达黎加甲级联赛",
+        "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
+        "season": "2026/2027",
+        "home": {
+          "name": "圣荷西体育",
+          "team_id": "ast_056c40b6a94a4dac992925a91f0448fd"
+        },
+        "away": {
+          "name": "国际圣卡洛斯",
+          "team_id": "ast_90b3a5e006da4d5e90410997d4f5375b"
+        },
+        "ht_score": "-",
+        "venue": "Estadio Puente de Piedra",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_e23c13c0731c44389ac4afa3a011e133",
+        "date": "2027-01-31",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "哥斯达黎加甲级联赛",
+        "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
+        "season": "2026/2027",
+        "home": {
+          "name": "萨普里萨",
+          "team_id": "ast_656ce94db2ed466f92549fb37713fdc2"
+        },
+        "away": {
+          "name": "埃雷迪亚诺",
+          "team_id": "ast_22625c8bf3824c78aa99ba82c98ce8c3"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_8220a084a01247ed8630610367e63144",
+        "date": "2027-01-31",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "哥斯达黎加甲级联赛",
+        "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
+        "season": "2026/2027",
+        "home": {
+          "name": "圣卡洛斯",
+          "team_id": "ast_8846cc907b394f2eae0a5c037109b864"
+        },
+        "away": {
+          "name": "蝎子队",
+          "team_id": "ast_1597eef96b094d129d146452ed150987"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_1ad56e30f5594b3888be8e591873a6d7",
+        "date": "2027-01-31",
+        "time": "21:00",
+        "status": "Not Started",
+        "league": "哥斯达黎加甲级联赛",
+        "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
+        "season": "2026/2027",
+        "home": {
+          "name": "阿拉胡埃伦斯",
+          "team_id": "ast_362ecce906604e098df706316bc6ac47"
+        },
+        "away": {
+          "name": "普恩塔雷纳斯FC",
+          "team_id": "ast_fe1636ce4166499a956d89977011341e"
+        },
+        "ht_score": "-",
+        "venue": "亚历杭德罗·莫雷拉·索托体育场",
+        "status_label": "未开赛"
+      },
+      {
         "match_id": "as_497832f31309424bade4581279fbc745",
         "date": "2027-01-24",
         "time": "21:00",
@@ -4675,7 +4774,7 @@
         "match_id": "as_e2ce87e97e7c443db32cfb8bc489f718",
         "date": "2026-12-17",
         "time": "02:00",
-        "status": "02:00",
+        "status": "Postp.",
         "league": "哥斯达黎加甲级联赛",
         "league_id": "asl_3b3038a91d4a4fb7a8c7d421074da58d",
         "season": "2026/2027",
@@ -4687,7 +4786,8 @@
           "name": "卡塔吉内斯",
           "team_id": "ast_5747353634c4413e9a37ba92e6cd40d4"
         },
-        "venue": ""
+        "venue": "",
+        "status_label": "延期"
       }
     ]
   },
@@ -9940,7 +10040,7 @@
     "teams_all_time": 48,
     "standings_rows_current": 11,
     "matches_current_season": 193,
-    "upcoming_matches": 12
+    "upcoming_matches": 17
   },
-  "updated_at": "2026/12/15"
+  "updated_at": "2026/12/17"
 }

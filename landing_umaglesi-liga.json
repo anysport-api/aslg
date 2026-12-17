@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
@@ -569,7 +569,7 @@
         "match_id": "as_99e6bb6824d5436ebd36f29a55dd2c03",
         "date": "2026-12-16",
         "time": "14:00",
-        "status": "14:00",
+        "status": "FT",
         "league": "格鲁吉亚Umaglesi Liga",
         "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
         "season": "2026",
@@ -581,7 +581,10 @@
           "name": "加格拉",
           "team_id": "ast_5925a1faa533405b82ad3cbd23fe06db"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_24e8d35fcfaa446cb3c5225d58680dbc",
@@ -4429,26 +4432,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_99e6bb6824d5436ebd36f29a55dd2c03",
-        "date": "2026-12-16",
-        "time": "14:00",
-        "status": "14:00",
-        "league": "格鲁吉亚Umaglesi Liga",
-        "league_id": "asl_b4caf1170e5147b09ecb57ef0142cecb",
-        "season": "2026",
-        "home": {
-          "name": "什图尔米",
-          "team_id": "ast_9d65846d745f4b45bfcf6b1fe5405aa8"
-        },
-        "away": {
-          "name": "加格拉",
-          "team_id": "ast_5925a1faa533405b82ad3cbd23fe06db"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -7019,13 +7003,13 @@
     }
   },
   "stats": {
-    "matches_completed": 183,
-    "total_goals": 494,
+    "matches_completed": 184,
+    "total_goals": 497,
     "avg_goals_per_match": 2.7,
     "home_wins": 76,
     "draws": 49,
-    "away_wins": 58,
-    "home_win_pct": 41.5,
+    "away_wins": 59,
+    "home_win_pct": 41.3,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -7823,7 +7807,7 @@
     "teams_all_time": 26,
     "standings_rows_current": 10,
     "matches_current_season": 184,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/16"
+  "updated_at": "2026/12/17"
 }
