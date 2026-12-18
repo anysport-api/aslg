@@ -3055,7 +3055,7 @@
         "match_id": "as_482cfaaffd194d30b94a41ea52a3fde9",
         "date": "2026-12-17",
         "time": "17:00",
-        "status": "17:00",
+        "status": "FT",
         "league": "挪威超级联赛",
         "league_id": "asl_f8ab555940a444639795e64518520ed4",
         "season": "2026",
@@ -3067,7 +3067,10 @@
           "name": "哈姆-卡姆",
           "team_id": "ast_34c099cfe9a64daab9e2ffdb47486bd9"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_acbaca97e8bb4682a11245308fe3579e",
@@ -8128,24 +8131,6 @@
           "team_id": "ast_f6f24b311a814eb99fb21fb2d2675b9f"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_482cfaaffd194d30b94a41ea52a3fde9",
-        "date": "2026-12-17",
-        "time": "17:00",
-        "status": "17:00",
-        "league": "挪威超级联赛",
-        "league_id": "asl_f8ab555940a444639795e64518520ed4",
-        "season": "2026",
-        "home": {
-          "name": "孔斯文格尔",
-          "team_id": "ast_f6f24b311a814eb99fb21fb2d2675b9f"
-        },
-        "away": {
-          "name": "哈姆-卡姆",
-          "team_id": "ast_34c099cfe9a64daab9e2ffdb47486bd9"
-        },
-        "venue": ""
       }
     ]
   },
@@ -9722,13 +9707,13 @@
     }
   },
   "stats": {
-    "matches_completed": 240,
-    "total_goals": 823,
-    "avg_goals_per_match": 3.43,
+    "matches_completed": 241,
+    "total_goals": 825,
+    "avg_goals_per_match": 3.42,
     "home_wins": 120,
-    "draws": 48,
+    "draws": 49,
     "away_wins": 72,
-    "home_win_pct": 50.0,
+    "home_win_pct": 49.8,
     "biggest_win": {
       "margin": 7,
       "match": {
@@ -10546,7 +10531,7 @@
     "teams_all_time": 24,
     "standings_rows_current": 16,
     "matches_current_season": 242,
-    "upcoming_matches": 2
+    "upcoming_matches": 1
   },
-  "updated_at": "2026/12/17"
+  "updated_at": "2026/12/18"
 }
