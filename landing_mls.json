@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
@@ -388,20 +388,6 @@
       },
       {
         "position": 10,
-        "team_id": "ast_41b140f49fb241d99ddd748dc5716d18",
-        "team": "Minnesota United",
-        "played": 34,
-        "wins": 11,
-        "draws": 11,
-        "losses": 12,
-        "goals_for": 56,
-        "goals_against": 58,
-        "goal_difference": -2,
-        "points": 44,
-        "form": "WWWDW"
-      },
-      {
-        "position": 10,
         "team_id": "ast_65c26eece9d549e3b9fb4a572276a84b",
         "team": "New York Red Bulls",
         "played": 34,
@@ -415,18 +401,18 @@
         "form": "WLLWL"
       },
       {
-        "position": 11,
-        "team_id": "ast_a89535db6eec450496e7a5089c2b812c",
-        "team": "Los Angeles Galaxy",
+        "position": 10,
+        "team_id": "ast_41b140f49fb241d99ddd748dc5716d18",
+        "team": "Minnesota United",
         "played": 34,
         "wins": 11,
         "draws": 11,
         "losses": 12,
-        "goals_for": 50,
-        "goals_against": 57,
-        "goal_difference": -7,
+        "goals_for": 56,
+        "goals_against": 58,
+        "goal_difference": -2,
         "points": 44,
-        "form": "LWDDW"
+        "form": "WWWDW"
       },
       {
         "position": 11,
@@ -443,18 +429,18 @@
         "form": "WDWDD"
       },
       {
-        "position": 12,
-        "team_id": "ast_5302bff67bef4df5b5fb8468125b98e4",
-        "team": "Colorado Rapids",
+        "position": 11,
+        "team_id": "ast_a89535db6eec450496e7a5089c2b812c",
+        "team": "Los Angeles Galaxy",
         "played": 34,
-        "wins": 12,
-        "draws": 7,
-        "losses": 15,
-        "goals_for": 47,
-        "goals_against": 50,
-        "goal_difference": -3,
-        "points": 43,
-        "form": "LLDWD"
+        "wins": 11,
+        "draws": 11,
+        "losses": 12,
+        "goals_for": 50,
+        "goals_against": 57,
+        "goal_difference": -7,
+        "points": 44,
+        "form": "LWDDW"
       },
       {
         "position": 12,
@@ -471,18 +457,18 @@
         "form": "LLWLW"
       },
       {
-        "position": 13,
-        "team_id": "ast_8574840e1eb344d797d4e807284b20a1",
-        "team": "San Diego FC",
+        "position": 12,
+        "team_id": "ast_5302bff67bef4df5b5fb8468125b98e4",
+        "team": "Colorado Rapids",
         "played": 34,
-        "wins": 9,
-        "draws": 11,
-        "losses": 14,
-        "goals_for": 57,
-        "goals_against": 63,
-        "goal_difference": -6,
-        "points": 38,
-        "form": "LWLDD"
+        "wins": 12,
+        "draws": 7,
+        "losses": 15,
+        "goals_for": 47,
+        "goals_against": 50,
+        "goal_difference": -3,
+        "points": 43,
+        "form": "LLDWD"
       },
       {
         "position": 13,
@@ -499,18 +485,18 @@
         "form": "LWLLL"
       },
       {
-        "position": 14,
-        "team_id": "ast_9a06dd913242488a943789bdf01317f6",
-        "team": "Austin FC",
+        "position": 13,
+        "team_id": "ast_8574840e1eb344d797d4e807284b20a1",
+        "team": "San Diego FC",
         "played": 34,
-        "wins": 8,
-        "draws": 10,
-        "losses": 16,
-        "goals_for": 42,
-        "goals_against": 65,
-        "goal_difference": -23,
-        "points": 34,
-        "form": "LLLWL"
+        "wins": 9,
+        "draws": 11,
+        "losses": 14,
+        "goals_for": 57,
+        "goals_against": 63,
+        "goal_difference": -6,
+        "points": 38,
+        "form": "LWLDD"
       },
       {
         "position": 14,
@@ -527,18 +513,18 @@
         "form": "LLLLL"
       },
       {
-        "position": 15,
-        "team_id": "ast_f8ef4b14398d47818d1b0d0f5660d090",
-        "team": "Sporting Kansas City",
+        "position": 14,
+        "team_id": "ast_9a06dd913242488a943789bdf01317f6",
+        "team": "Austin FC",
         "played": 34,
-        "wins": 7,
-        "draws": 5,
-        "losses": 22,
-        "goals_for": 40,
-        "goals_against": 81,
-        "goal_difference": -41,
-        "points": 26,
-        "form": "WDLLL"
+        "wins": 8,
+        "draws": 10,
+        "losses": 16,
+        "goals_for": 42,
+        "goals_against": 65,
+        "goal_difference": -23,
+        "points": 34,
+        "form": "LLLWL"
       },
       {
         "position": 15,
@@ -553,6 +539,20 @@
         "goal_difference": -32,
         "points": 26,
         "form": "LDLLD"
+      },
+      {
+        "position": 15,
+        "team_id": "ast_f8ef4b14398d47818d1b0d0f5660d090",
+        "team": "Sporting Kansas City",
+        "played": 34,
+        "wins": 7,
+        "draws": 5,
+        "losses": 22,
+        "goals_for": 40,
+        "goals_against": 81,
+        "goal_difference": -41,
+        "points": 26,
+        "form": "WDLLL"
       }
     ],
     "zh": [
@@ -828,21 +828,6 @@
       },
       {
         "position": 10,
-        "team_id": "ast_41b140f49fb241d99ddd748dc5716d18",
-        "team": "明尼苏达联",
-        "played": 34,
-        "wins": 11,
-        "draws": 11,
-        "losses": 12,
-        "goals_for": 56,
-        "goals_against": 58,
-        "goal_difference": -2,
-        "points": 44,
-        "form": "WWWDW",
-        "form_label": "胜胜胜平胜"
-      },
-      {
-        "position": 10,
         "team_id": "ast_65c26eece9d549e3b9fb4a572276a84b",
         "team": "纽约红牛",
         "played": 34,
@@ -857,19 +842,19 @@
         "form_label": "胜负负胜负"
       },
       {
-        "position": 11,
-        "team_id": "ast_a89535db6eec450496e7a5089c2b812c",
-        "team": "洛杉矶银河",
+        "position": 10,
+        "team_id": "ast_41b140f49fb241d99ddd748dc5716d18",
+        "team": "明尼苏达联",
         "played": 34,
         "wins": 11,
         "draws": 11,
         "losses": 12,
-        "goals_for": 50,
-        "goals_against": 57,
-        "goal_difference": -7,
+        "goals_for": 56,
+        "goals_against": 58,
+        "goal_difference": -2,
         "points": 44,
-        "form": "LWDDW",
-        "form_label": "负胜平平胜"
+        "form": "WWWDW",
+        "form_label": "胜胜胜平胜"
       },
       {
         "position": 11,
@@ -887,19 +872,19 @@
         "form_label": "胜平胜平平"
       },
       {
-        "position": 12,
-        "team_id": "ast_5302bff67bef4df5b5fb8468125b98e4",
-        "team": "科罗拉多急流",
+        "position": 11,
+        "team_id": "ast_a89535db6eec450496e7a5089c2b812c",
+        "team": "洛杉矶银河",
         "played": 34,
-        "wins": 12,
-        "draws": 7,
-        "losses": 15,
-        "goals_for": 47,
-        "goals_against": 50,
-        "goal_difference": -3,
-        "points": 43,
-        "form": "LLDWD",
-        "form_label": "负负平胜平"
+        "wins": 11,
+        "draws": 11,
+        "losses": 12,
+        "goals_for": 50,
+        "goals_against": 57,
+        "goal_difference": -7,
+        "points": 44,
+        "form": "LWDDW",
+        "form_label": "负胜平平胜"
       },
       {
         "position": 12,
@@ -917,19 +902,19 @@
         "form_label": "负负胜负胜"
       },
       {
-        "position": 13,
-        "team_id": "ast_8574840e1eb344d797d4e807284b20a1",
-        "team": "圣地亚哥FC",
+        "position": 12,
+        "team_id": "ast_5302bff67bef4df5b5fb8468125b98e4",
+        "team": "科罗拉多急流",
         "played": 34,
-        "wins": 9,
-        "draws": 11,
-        "losses": 14,
-        "goals_for": 57,
-        "goals_against": 63,
-        "goal_difference": -6,
-        "points": 38,
-        "form": "LWLDD",
-        "form_label": "负胜负平平"
+        "wins": 12,
+        "draws": 7,
+        "losses": 15,
+        "goals_for": 47,
+        "goals_against": 50,
+        "goal_difference": -3,
+        "points": 43,
+        "form": "LLDWD",
+        "form_label": "负负平胜平"
       },
       {
         "position": 13,
@@ -947,19 +932,19 @@
         "form_label": "负胜负负负"
       },
       {
-        "position": 14,
-        "team_id": "ast_9a06dd913242488a943789bdf01317f6",
-        "team": "奥斯丁FC",
+        "position": 13,
+        "team_id": "ast_8574840e1eb344d797d4e807284b20a1",
+        "team": "圣地亚哥FC",
         "played": 34,
-        "wins": 8,
-        "draws": 10,
-        "losses": 16,
-        "goals_for": 42,
-        "goals_against": 65,
-        "goal_difference": -23,
-        "points": 34,
-        "form": "LLLWL",
-        "form_label": "负负负胜负"
+        "wins": 9,
+        "draws": 11,
+        "losses": 14,
+        "goals_for": 57,
+        "goals_against": 63,
+        "goal_difference": -6,
+        "points": 38,
+        "form": "LWLDD",
+        "form_label": "负胜负平平"
       },
       {
         "position": 14,
@@ -977,19 +962,19 @@
         "form_label": "负负负负负"
       },
       {
-        "position": 15,
-        "team_id": "ast_f8ef4b14398d47818d1b0d0f5660d090",
-        "team": "堪萨斯城体育",
+        "position": 14,
+        "team_id": "ast_9a06dd913242488a943789bdf01317f6",
+        "team": "奥斯丁FC",
         "played": 34,
-        "wins": 7,
-        "draws": 5,
-        "losses": 22,
-        "goals_for": 40,
-        "goals_against": 81,
-        "goal_difference": -41,
-        "points": 26,
-        "form": "WDLLL",
-        "form_label": "胜平负负负"
+        "wins": 8,
+        "draws": 10,
+        "losses": 16,
+        "goals_for": 42,
+        "goals_against": 65,
+        "goal_difference": -23,
+        "points": 34,
+        "form": "LLLWL",
+        "form_label": "负负负胜负"
       },
       {
         "position": 15,
@@ -1005,6 +990,21 @@
         "points": 26,
         "form": "LDLLD",
         "form_label": "负平负负平"
+      },
+      {
+        "position": 15,
+        "team_id": "ast_f8ef4b14398d47818d1b0d0f5660d090",
+        "team": "堪萨斯城体育",
+        "played": 34,
+        "wins": 7,
+        "draws": 5,
+        "losses": 22,
+        "goals_for": 40,
+        "goals_against": 81,
+        "goal_difference": -41,
+        "points": 26,
+        "form": "WDLLL",
+        "form_label": "胜平负负负"
       }
     ]
   },
@@ -3419,7 +3419,7 @@
         "match_id": "as_1d4770a0145041a1860944cfd2988400",
         "date": "2026-12-19",
         "time": "02:00",
-        "status": "02:00",
+        "status": "FT",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -3431,7 +3431,10 @@
           "name": "新英格兰革命",
           "team_id": "ast_c83cf9fa7bd646a6976a29b2bad70c29"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_99ae16a4b75846a79640b6b7e768824d",
@@ -3451,7 +3454,7 @@
         },
         "ht_score": "1-0",
         "reg_score": "2-0",
-        "venue": "",
+        "venue": "BC Place（卑诗体育馆）",
         "status_label": "完场"
       },
       {
@@ -3472,7 +3475,7 @@
         },
         "ht_score": "2-0",
         "reg_score": "2-0",
-        "venue": "",
+        "venue": "吉列体育场",
         "status_label": "完场"
       },
       {
@@ -14741,7 +14744,7 @@
         "match_id": "as_1d4770a0145041a1860944cfd2988400",
         "date": "2026-12-19",
         "time": "02:00",
-        "status": "02:00",
+        "status": "FT",
         "league": "美国职业大联盟",
         "league_id": "asl_2ff06aca11d042e09f218ce6e487f358",
         "season": "2026",
@@ -14753,7 +14756,10 @@
           "name": "新英格兰革命",
           "team_id": "ast_c83cf9fa7bd646a6976a29b2bad70c29"
         },
-        "venue": ""
+        "ht_score": "0-0",
+        "reg_score": "1-0",
+        "venue": "",
+        "status_label": "完场"
       }
     ]
   },
@@ -17845,13 +17851,13 @@
     }
   },
   "stats": {
-    "matches_completed": 538,
-    "total_goals": 1742,
-    "avg_goals_per_match": 3.24,
-    "home_wins": 254,
+    "matches_completed": 539,
+    "total_goals": 1743,
+    "avg_goals_per_match": 3.23,
+    "home_wins": 255,
     "draws": 130,
     "away_wins": 154,
-    "home_win_pct": 47.2,
+    "home_win_pct": 47.3,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -18670,5 +18676,5 @@
     "matches_current_season": 539,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/12/15"
+  "updated_at": "2026/12/19"
 }

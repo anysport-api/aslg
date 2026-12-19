@@ -743,6 +743,22 @@
         },
         {
           "rank": 16,
+          "player_id": "asp_5692544ca44b48a7810d4782fe0106d7",
+          "player_name": "A. Aghou",
+          "team_id": "ast_a0f7276f19fb47ba8f33c94d81aafb1a",
+          "team_name": "Dcheira",
+          "value": 2
+        },
+        {
+          "rank": 16,
+          "player_id": "asp_5faf452599c340af98b59e4aeeb3c37b",
+          "player_name": "S. Allouch",
+          "team_id": "ast_5c3e373907934797afd00fa0aed810e3",
+          "team_name": "Maghreb Fez",
+          "value": 2
+        },
+        {
+          "rank": 16,
           "player_id": "asp_90b75746fe21422bb35058e3c6ca50df",
           "player_name": "A. Benkassou",
           "team_id": "ast_38fed311e2c640b294bf7f48d46bf240",
@@ -763,22 +779,6 @@
           "player_name": "H. El Bahja",
           "team_id": "ast_72ae2ad99d4f4678805da2da061cfe5f",
           "team_name": "IR Tanger",
-          "value": 2
-        },
-        {
-          "rank": 16,
-          "player_id": "asp_5692544ca44b48a7810d4782fe0106d7",
-          "player_name": "A. Aghou",
-          "team_id": "ast_a0f7276f19fb47ba8f33c94d81aafb1a",
-          "team_name": "Dcheira",
-          "value": 2
-        },
-        {
-          "rank": 16,
-          "player_id": "asp_5faf452599c340af98b59e4aeeb3c37b",
-          "player_name": "S. Allouch",
-          "team_id": "ast_5c3e373907934797afd00fa0aed810e3",
-          "team_name": "Maghreb Fez",
           "value": 2
         }
       ],
@@ -903,6 +903,22 @@
         },
         {
           "rank": 16,
+          "player_id": "asp_5692544ca44b48a7810d4782fe0106d7",
+          "player_name": "阿敏·阿古",
+          "team_id": "ast_a0f7276f19fb47ba8f33c94d81aafb1a",
+          "team_name": "德赫拉",
+          "value": 2
+        },
+        {
+          "rank": 16,
+          "player_id": "asp_5faf452599c340af98b59e4aeeb3c37b",
+          "player_name": "苏莱曼·阿卢什",
+          "team_id": "ast_5c3e373907934797afd00fa0aed810e3",
+          "team_name": "马格里布费斯",
+          "value": 2
+        },
+        {
+          "rank": 16,
           "player_id": "asp_90b75746fe21422bb35058e3c6ca50df",
           "player_name": "阿卜德拉提夫·本卡苏",
           "team_id": "ast_38fed311e2c640b294bf7f48d46bf240",
@@ -923,22 +939,6 @@
           "player_name": "海萨姆·埃尔·巴赫贾",
           "team_id": "ast_72ae2ad99d4f4678805da2da061cfe5f",
           "team_name": "坦杰尔",
-          "value": 2
-        },
-        {
-          "rank": 16,
-          "player_id": "asp_5692544ca44b48a7810d4782fe0106d7",
-          "player_name": "阿敏·阿古",
-          "team_id": "ast_a0f7276f19fb47ba8f33c94d81aafb1a",
-          "team_name": "德赫拉",
-          "value": 2
-        },
-        {
-          "rank": 16,
-          "player_id": "asp_5faf452599c340af98b59e4aeeb3c37b",
-          "player_name": "苏莱曼·阿卢什",
-          "team_id": "ast_5c3e373907934797afd00fa0aed810e3",
-          "team_name": "马格里布费斯",
           "value": 2
         }
       ]
@@ -6305,7 +6305,7 @@
         "match_id": "as_27a4dc1967284f028353db967c475e05",
         "date": "2026-12-25",
         "time": "20:00",
-        "status": "20:00",
+        "status": "Not Started",
         "league": "摩洛哥一级联赛",
         "league_id": "asl_cd3a7a3705a74499b704cf93f12cd152",
         "season": "2026/2027",
@@ -6317,13 +6317,15 @@
           "name": "拉巴特FUS足球俱乐部",
           "team_id": "ast_922201ae781c46edb55c52e9a448a074"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "El Harti Stadium",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_6abd76877f194ed997dd919fa751219e",
         "date": "2026-12-24",
         "time": "18:00",
-        "status": "18:00",
+        "status": "Not Started",
         "league": "摩洛哥一级联赛",
         "league_id": "asl_cd3a7a3705a74499b704cf93f12cd152",
         "season": "2026/2027",
@@ -6335,13 +6337,15 @@
           "name": "维达德",
           "team_id": "ast_c42eb9748417421885a996dd955235f3"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "穆罕默德五世体育场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_5d291ae08d224379be3c61fc1aac8fd1",
         "date": "2026-12-23",
         "time": "20:00",
-        "status": "20:00",
+        "status": "Not Started",
         "league": "摩洛哥一级联赛",
         "league_id": "asl_cd3a7a3705a74499b704cf93f12cd152",
         "season": "2026/2027",
@@ -6353,13 +6357,15 @@
           "name": "阿马尔·提兹尼特",
           "team_id": "ast_7f83686a60cd4ff182d00f3d6cbfedc7"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "穆莱·阿卜杜拉亲王体育场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_dac1e0082e784ddf8a29f7158ebaa0d6",
         "date": "2026-12-23",
         "time": "18:00",
-        "status": "18:00",
+        "status": "Not Started",
         "league": "摩洛哥一级联赛",
         "league_id": "asl_cd3a7a3705a74499b704cf93f12cd152",
         "season": "2026/2027",
@@ -6371,13 +6377,15 @@
           "name": "摩洛哥特图安",
           "team_id": "ast_f42e801e7b134829bb19fdd5d421ef47"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_e1faf4499417483bba9d13b15ff1431c",
         "date": "2026-12-23",
         "time": "16:00",
-        "status": "16:00",
+        "status": "Not Started",
         "league": "摩洛哥一级联赛",
         "league_id": "asl_cd3a7a3705a74499b704cf93f12cd152",
         "season": "2026/2027",
@@ -6389,7 +6397,9 @@
           "name": "特梅拉维达",
           "team_id": "ast_b78203c83cf840abb77f6d86553e4552"
         },
-        "venue": ""
+        "ht_score": "-",
+        "venue": "贝尔卡内市政体育场",
+        "status_label": "未开赛"
       },
       {
         "match_id": "as_55f9e3b0b642487dac985d6003466ee2",
@@ -6442,24 +6452,6 @@
         "away": {
           "name": "图阿尔加联合",
           "team_id": "ast_10752f8be6c543c89e821e59447405e1"
-        },
-        "venue": ""
-      },
-      {
-        "match_id": "as_895f532ceba74a80877b7f2b646a81cf",
-        "date": "2026-12-18",
-        "time": "20:00",
-        "status": "20:00",
-        "league": "摩洛哥一级联赛",
-        "league_id": "asl_cd3a7a3705a74499b704cf93f12cd152",
-        "season": "2026/2027",
-        "home": {
-          "name": "拉巴特FUS足球俱乐部",
-          "team_id": "ast_922201ae781c46edb55c52e9a448a074"
-        },
-        "away": {
-          "name": "迪法埃尔哈迪",
-          "team_id": "ast_47d7994657454f49a277e8deaa22e265"
         },
         "venue": ""
       }
@@ -12833,7 +12825,7 @@
     "teams_all_time": 33,
     "standings_rows_current": 16,
     "matches_current_season": 244,
-    "upcoming_matches": 20
+    "upcoming_matches": 19
   },
-  "updated_at": "2026/12/18"
+  "updated_at": "2026/12/19"
 }
