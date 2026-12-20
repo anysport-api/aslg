@@ -1155,7 +1155,7 @@
         "match_id": "as_816cc2febb8042538253a866e3e3d2c2",
         "date": "2026-12-19",
         "time": "13:00",
-        "status": "13:00",
+        "status": "FT",
         "league": "荷兰女子甲级联赛",
         "league_id": "asl_555641d354974b8faee0e37f76791520",
         "season": "2026/2027",
@@ -1167,7 +1167,10 @@
           "name": "PEC兹沃勒女足",
           "team_id": "ast_21bdb6718dea451094497e9cdd251ec1"
         },
-        "venue": ""
+        "ht_score": "0-3",
+        "reg_score": "1-5",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_4964e463bcf542deb96956a83e38f739",
@@ -2697,24 +2700,6 @@
           "team_id": "ast_5d407e54c6004ef3a8b4b09c6427fec7"
         },
         "venue": ""
-      },
-      {
-        "match_id": "as_816cc2febb8042538253a866e3e3d2c2",
-        "date": "2026-12-19",
-        "time": "13:00",
-        "status": "13:00",
-        "league": "荷兰女子甲级联赛",
-        "league_id": "asl_555641d354974b8faee0e37f76791520",
-        "season": "2026/2027",
-        "home": {
-          "name": "海牙女足",
-          "team_id": "ast_48eeb4c93a5d45e7b5e1423390e13948"
-        },
-        "away": {
-          "name": "PEC兹沃勒女足",
-          "team_id": "ast_21bdb6718dea451094497e9cdd251ec1"
-        },
-        "venue": ""
       }
     ]
   },
@@ -3330,13 +3315,13 @@
     }
   },
   "stats": {
-    "matches_completed": 55,
-    "total_goals": 183,
-    "avg_goals_per_match": 3.33,
+    "matches_completed": 56,
+    "total_goals": 189,
+    "avg_goals_per_match": 3.38,
     "home_wins": 22,
     "draws": 8,
-    "away_wins": 25,
-    "home_win_pct": 40.0,
+    "away_wins": 26,
+    "home_win_pct": 39.3,
     "biggest_win": {
       "margin": 6,
       "match": {
@@ -4133,7 +4118,7 @@
     "teams_all_time": 13,
     "standings_rows_current": 12,
     "matches_current_season": 90,
-    "upcoming_matches": 20
+    "upcoming_matches": 19
   },
-  "updated_at": "2026/12/19"
+  "updated_at": "2026/12/20"
 }

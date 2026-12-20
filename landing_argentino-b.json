@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
@@ -1209,7 +1209,7 @@
         "match_id": "as_b2aa4ecc76544ab580908f77f3e1d1cf",
         "date": "2026-12-19",
         "time": "20:30",
-        "status": "20:30",
+        "status": "FT",
         "league": "阿根廷甲级联赛B组",
         "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
         "season": "2026",
@@ -1221,7 +1221,10 @@
           "name": "科隆",
           "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "3-2",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_16b7253611bf4075acecd26e23823496",
@@ -15273,26 +15276,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_b2aa4ecc76544ab580908f77f3e1d1cf",
-        "date": "2026-12-19",
-        "time": "20:30",
-        "status": "20:30",
-        "league": "阿根廷甲级联赛B组",
-        "league_id": "asl_a797e1532e1a4a63b0a8b50480f38715",
-        "season": "2026",
-        "home": {
-          "name": "马德林体育",
-          "team_id": "ast_714b91db9ed840fdba583d4aeae1ae26"
-        },
-        "away": {
-          "name": "科隆",
-          "team_id": "ast_4b602894c4924ef4b8656e5ea898f18b"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -19071,13 +19055,13 @@
     }
   },
   "stats": {
-    "matches_completed": 669,
-    "total_goals": 1304,
+    "matches_completed": 670,
+    "total_goals": 1309,
     "avg_goals_per_match": 1.95,
-    "home_wins": 310,
+    "home_wins": 311,
     "draws": 214,
     "away_wins": 145,
-    "home_win_pct": 46.3,
+    "home_win_pct": 46.4,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -19875,7 +19859,7 @@
     "teams_all_time": 59,
     "standings_rows_current": 36,
     "matches_current_season": 670,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/19"
+  "updated_at": "2026/12/20"
 }

@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2025-2026",
-  "current_season_in_progress": false,
+  "current_season_in_progress": true,
   "seasons": [
     {
       "league_id": "asl_d238e26bae1841df913eb53662f4a768",
@@ -853,6 +853,46 @@
   "fixtures": {
     "season": "2025-2026",
     "matches": [
+      {
+        "match_id": "as_b304da1e878d4f2d9716b5767a382cc7",
+        "date": "2027-01-16",
+        "time": "15:00",
+        "status": "Not Started",
+        "league": "英格兰非联赛超级联赛",
+        "league_id": "asl_d238e26bae1841df913eb53662f4a768",
+        "season": "2025/2026",
+        "home": {
+          "name": "利瑟黑德",
+          "team_id": "ast_e6b5c7a02e3b49dab38caadaac702f59"
+        },
+        "away": {
+          "name": "克雷流浪者",
+          "team_id": "ast_4b72070ff0bd400fb9ff5b3e97b1649e"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
+      {
+        "match_id": "as_f201723b346f4a58af6a88b8a8c8d7e2",
+        "date": "2026-09-19",
+        "time": "14:00",
+        "status": "Not Started",
+        "league": "英格兰非联赛超级联赛",
+        "league_id": "asl_d238e26bae1841df913eb53662f4a768",
+        "season": "2025/2026",
+        "home": {
+          "name": "斯坦威",
+          "team_id": "ast_f492cb2d465240f785320b8f10ac9eba"
+        },
+        "away": {
+          "name": "克雷流浪者",
+          "team_id": "ast_4b72070ff0bd400fb9ff5b3e97b1649e"
+        },
+        "ht_score": "-",
+        "venue": "",
+        "status_label": "未开赛"
+      },
       {
         "match_id": "as_c134aadc36804393823c5453732a31eb",
         "date": "2026-05-04",
@@ -58701,8 +58741,8 @@
     "distinct_title_holders": 14,
     "teams_all_time": 232,
     "standings_rows_current": 22,
-    "matches_current_season": 1818,
+    "matches_current_season": 1820,
     "upcoming_matches": 50
   },
-  "updated_at": "2026/12/19"
+  "updated_at": "2026/12/20"
 }

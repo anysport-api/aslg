@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026-2027",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
@@ -248,29 +248,29 @@
         "position": 5,
         "team_id": "ast_fca8ce4dd0dc46c3b0618e71e296b2b9",
         "team": "Xamax",
-        "played": 17,
+        "played": 18,
         "wins": 7,
         "draws": 4,
-        "losses": 6,
-        "goals_for": 20,
-        "goals_against": 22,
-        "goal_difference": -2,
+        "losses": 7,
+        "goals_for": 21,
+        "goals_against": 24,
+        "goal_difference": -3,
         "points": 25,
-        "form": "DDWWD"
+        "form": "LDDWW"
       },
       {
         "position": 6,
         "team_id": "ast_4b41e604443646059bca14daa382d07b",
         "team": "Kriens",
-        "played": 17,
-        "wins": 5,
+        "played": 18,
+        "wins": 6,
         "draws": 5,
         "losses": 7,
-        "goals_for": 26,
-        "goals_against": 31,
-        "goal_difference": -5,
-        "points": 20,
-        "form": "LDLLW"
+        "goals_for": 28,
+        "goals_against": 32,
+        "goal_difference": -4,
+        "points": 23,
+        "form": "WLDLL"
       },
       {
         "position": 7,
@@ -394,31 +394,31 @@
         "position": 5,
         "team_id": "ast_fca8ce4dd0dc46c3b0618e71e296b2b9",
         "team": "夏马克",
-        "played": 17,
+        "played": 18,
         "wins": 7,
         "draws": 4,
-        "losses": 6,
-        "goals_for": 20,
-        "goals_against": 22,
-        "goal_difference": -2,
+        "losses": 7,
+        "goals_for": 21,
+        "goals_against": 24,
+        "goal_difference": -3,
         "points": 25,
-        "form": "DDWWD",
-        "form_label": "平平胜胜平"
+        "form": "LDDWW",
+        "form_label": "负平平胜胜"
       },
       {
         "position": 6,
         "team_id": "ast_4b41e604443646059bca14daa382d07b",
         "team": "克里恩斯",
-        "played": 17,
-        "wins": 5,
+        "played": 18,
+        "wins": 6,
         "draws": 5,
         "losses": 7,
-        "goals_for": 26,
-        "goals_against": 31,
-        "goal_difference": -5,
-        "points": 20,
-        "form": "LDLLW",
-        "form_label": "负平负负胜"
+        "goals_for": 28,
+        "goals_against": 32,
+        "goal_difference": -4,
+        "points": 23,
+        "form": "WLDLL",
+        "form_label": "胜负平负负"
       },
       {
         "position": 7,
@@ -503,7 +503,7 @@
         "match_id": "as_007e5b7e4f4b42feab02bbdbe07b4814",
         "date": "2026-12-19",
         "time": "17:00",
-        "status": "17:00",
+        "status": "FT",
         "league": "瑞士挑战联赛",
         "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
         "season": "2026/2027",
@@ -515,7 +515,10 @@
           "name": "夏马克",
           "team_id": "ast_fca8ce4dd0dc46c3b0618e71e296b2b9"
         },
-        "venue": ""
+        "ht_score": "1-1",
+        "reg_score": "2-1",
+        "venue": "",
+        "status_label": "完场"
       },
       {
         "match_id": "as_d3292321d190434794bafc06521d2e1e",
@@ -2387,26 +2390,7 @@
         "status_label": "完场"
       }
     ],
-    "upcoming": [
-      {
-        "match_id": "as_007e5b7e4f4b42feab02bbdbe07b4814",
-        "date": "2026-12-19",
-        "time": "17:00",
-        "status": "17:00",
-        "league": "瑞士挑战联赛",
-        "league_id": "asl_70003de48bdc4801b518927b6f4aeed9",
-        "season": "2026/2027",
-        "home": {
-          "name": "克里恩斯",
-          "team_id": "ast_4b41e604443646059bca14daa382d07b"
-        },
-        "away": {
-          "name": "夏马克",
-          "team_id": "ast_fca8ce4dd0dc46c3b0618e71e296b2b9"
-        },
-        "venue": ""
-      }
-    ]
+    "upcoming": []
   },
   "champions": [
     {
@@ -5763,13 +5747,13 @@
     }
   },
   "stats": {
-    "matches_completed": 89,
-    "total_goals": 273,
+    "matches_completed": 90,
+    "total_goals": 276,
     "avg_goals_per_match": 3.07,
-    "home_wins": 38,
+    "home_wins": 39,
     "draws": 23,
     "away_wins": 28,
-    "home_win_pct": 42.7,
+    "home_win_pct": 43.3,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -6567,7 +6551,7 @@
     "teams_all_time": 30,
     "standings_rows_current": 10,
     "matches_current_season": 90,
-    "upcoming_matches": 1
+    "upcoming_matches": 0
   },
-  "updated_at": "2026/12/19"
+  "updated_at": "2026/12/20"
 }

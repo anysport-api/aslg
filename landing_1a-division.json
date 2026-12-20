@@ -14,7 +14,7 @@
     "is_cup": false
   },
   "current_season": "2026-2027",
-  "current_season_in_progress": true,
+  "current_season_in_progress": false,
   "seasons": [
     {
       "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
@@ -238,7 +238,6 @@
       },
       {
         "position": 7,
-        "team_id": "ast_657001f610c14f49b5af5e28679a27cc",
         "team": "San Marcos",
         "played": 18,
         "wins": 5,
@@ -386,8 +385,7 @@
       },
       {
         "position": 7,
-        "team_id": "ast_657001f610c14f49b5af5e28679a27cc",
-        "team": "圣马尔科斯",
+        "team": "阿帕雷西达",
         "played": 18,
         "wins": 5,
         "draws": 3,
@@ -467,7 +465,7 @@
         "match_id": "as_e91fe6532f274bb9ad0278ba9f7db0e1",
         "date": "2026-12-20",
         "time": "01:00",
-        "status": "01:00",
+        "status": "Pen.",
         "league": "尼加拉瓜甲级联赛",
         "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
         "season": "2026/2027",
@@ -479,7 +477,12 @@
           "name": "皇家埃斯特利",
           "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-2",
+        "et_score": "0-0",
+        "penalty_score": "3-4",
+        "venue": "",
+        "status_label": "点球决胜"
       },
       {
         "match_id": "as_c1bafe9ef0544bfbb5e711829f81c2af",
@@ -2524,7 +2527,7 @@
         "match_id": "as_e91fe6532f274bb9ad0278ba9f7db0e1",
         "date": "2026-12-20",
         "time": "01:00",
-        "status": "01:00",
+        "status": "Pen.",
         "league": "尼加拉瓜甲级联赛",
         "league_id": "asl_1bf922b1d0394c75880ee4068581a33c",
         "season": "2026/2027",
@@ -2536,7 +2539,12 @@
           "name": "皇家埃斯特利",
           "team_id": "ast_954430cf29394cc9b9f7e28f39156229"
         },
-        "venue": ""
+        "ht_score": "0-1",
+        "reg_score": "1-2",
+        "et_score": "0-0",
+        "penalty_score": "3-4",
+        "venue": "",
+        "status_label": "点球决胜"
       }
     ]
   },
@@ -4068,13 +4076,13 @@
     }
   },
   "stats": {
-    "matches_completed": 97,
-    "total_goals": 287,
+    "matches_completed": 98,
+    "total_goals": 290,
     "avg_goals_per_match": 2.96,
     "home_wins": 39,
     "draws": 16,
-    "away_wins": 42,
-    "home_win_pct": 40.2,
+    "away_wins": 43,
+    "home_win_pct": 39.8,
     "biggest_win": {
       "margin": 5,
       "match": {
@@ -4874,5 +4882,5 @@
     "matches_current_season": 98,
     "upcoming_matches": 1
   },
-  "updated_at": "2026/12/15"
+  "updated_at": "2026/12/20"
 }
